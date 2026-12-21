@@ -1,83 +1,34 @@
-name: Morgenavisen
+name: Udgiv morgenavisen
 
+# Claude skriver avisen hver morgen og lægger den i site/. Hvert push til site/ udgiver siden på GitHub Pages.
 on:
-  schedule:
-    # GitHub bruger UTC. 04:00 UTC er kl. 6 dansk sommertid, 05:00 UTC er kl. 6 dansk vintertid.
-    # Scriptet springer kørslen over, hvis klokken er før 6 i København, eller dagens udgave findes.
-    - cron: "0 4 * * *"
-    - cron: "0 5 * * *"
-  workflow_dispatch:
-    inputs:
-      force:
-        description: "Lav en ny udgave nu, også hvis dagens allerede findes"
-        type: boolean
-        default: false
   push:
     branches: [main]
     paths:
-      - "pipeline/render.py"
-      - "pipeline/design/**"
+      - "site/**"
       - ".github/workflows/morgenavis.yml"
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: morgenavis
+  group: pages
   cancel-in-progress: false
 
 jobs:
-  udgave:
-    # Et push opdaterer kun siden; avisen laves efter tidsplanen eller ved klik.
-    if: github.event_name != 'push'
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
-    steps:
-      - uses: actions/checkout@v6
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
-      - run: pip install -r pipeline/requirements.txt
-
-      - name: Lav dagens udgave
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
-        run: python pipeline/run.py ${{ inputs.force && '--force' || '' }}
-
-      - name: Gem udgaven i repoet
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A site/
-          if git diff --cached --quiet; then
-            echo "Ingen ny udgave."
-          else
-            git commit -m "Morgenavisen $(TZ=Europe/Copenhagen date +%Y-%m-%d)"
-            git push
-          fi
-
   udgiv:
-    needs: udgave
-    if: always() && (needs.udgave.result == 'success' || needs.udgave.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-        with:
-          ref: main
-
       - uses: actions/configure-pages@v5
-
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
-
       - id: deployment
         uses: actions/deploy-pages@v4

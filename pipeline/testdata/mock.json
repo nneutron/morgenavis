@@ -1,76 +1,407 @@
 {
-  "_note": "Testdata til --mock. Teksterne er fra Nr. 48 (21. december 2026), forkortet.",
-  "nr": 49,
-  "dato": "2026-12-22",
-  "navn": "Beirut-Telegrafen",
+ "_note": "Testdata til --mock. Teksterne er fra Nr. 48 (21. december 2026), forkortet.",
+ "dato": "2026-12-22",
+ "forside": "A",
+ "motto": "Verden set fra Norden",
+ "dagens_tal": "13 mistænkte i sagen om et halvt ton sprængstof",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "overset": false,
+   "kicker": "Libanon · Magtkamp",
+   "rubrik": "Hizbollah fylder Beiruts centrum i største protest mod regeringen",
+   "sted": "Beirut",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Titusinder af Hizbollahs tilhængere samledes søndag i Beiruts centrum til den største demonstration mod Libanons regering, siden protesterne begyndte for knap tre uger siden. Få timer senere åbnede en maskeret mand ild mod demonstranter, der var på vej hjem."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Demonstranterne fyldte pladserne ved regeringens hovedsæde og råbte slagord mod premierminister Nawaf Salam og præsident Joseph Aoun. Hæren siger, at gerningsmanden er anholdt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Striden handler om en beslaglagt sending på omkring et halvt ton sprængstof. 1. december sendte regeringen sagen mod 13 mistænkte til Retsrådet, Libanons højeste domstol for sager om national sikkerhed."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Hizbollahs leder, Naim Qassem, kalder sendingen »modstandens ærefulde sending«. Premierminister Salam siger, at regeringen er klar til dialog, men ikke vil gå tilbage på sine beslutninger."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klart, om skyderiet havde forbindelse til demonstrationen. Antallet af deltagere er også usikkert."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Det kræver Hizbollah",
+    "punkter": [
+     "At de anholdte i sprængstofsagen løslades.",
+     "At regeringen omgør forbuddet fra marts.",
+     "At USA's ambassadør bliver udvist."
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Fra forbud til gadekamp: sådan er striden vokset",
+    "note": "Vigtige skridt i 2026.",
+    "kilder": "Euronews, AP",
+    "punkter": [
+     {
+      "etiket": "Marts",
+      "tekst": "Regeringen forbyder Hizbollahs militære aktiviteter"
+     },
+     {
+      "etiket": "1. dec.",
+      "tekst": "Sprængstofsagen sendes til Retsrådet"
+     },
+     {
+      "etiket": "18. dec.",
+      "tekst": "Brand nær regeringens hovedsæde"
+     },
+     {
+      "etiket": "20. dec.",
+      "tekst": "Største demonstration – skud efter mødet"
+     }
+    ]
+   },
+   "tegning": null,
+   "kilder": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+    }
+   ],
+   "omraade": "verden"
+  },
+  {
+   "niveau": "T2",
+   "sektion": "forside",
+   "overset": false,
+   "kicker": "Irak · Golfen",
+   "rubrik": "Droneangreb standser olieudskibningen i Basra",
+   "sted": "Basra",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Iraks statslige olieselskab standsede søndag midlertidigt pumpningen af råolie ved Basra, efter at en drone ramte tankskibet SHT2."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Det er mindst tredje gang på en uge, at tankskibe er ramt ved Basra."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Hvem der sendte dronen, og hvor længe udskibningen lå stille."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    }
+   ],
+   "omraade": "verden"
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "rubrik": "Italien: 19 døde ved Lampedusa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Dødstallet efter et forlis ud for Lampedusa er steget til 19. En gummibåd med 49 om bord ramte klipper natten til fredag."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "rubrik": "Tyskland: ICE-tog afsporet ved Potsdam",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Et højhastighedstog ramte lørdag en bil i en overkørsel og kørte af sporet. De to personer i bilen døde."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "rubrik": "Sverige: ledigheden falder",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Arbejdsløsheden faldt til 8,5 procent i november fra 8,6 procent i oktober."
+    }
+   ],
+   "kildedato": "18. december",
+   "kilder": [
+    {
+     "medie": "The Local",
+     "land": "Sverige",
+     "url": "https://www.thelocal.se/"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "rubrik": "Thailand: 122 migranter fundet på ø",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Politiet har fundet 122 migranter fra Bangladesh og Myanmar på øen Koh Kam ved Krabi."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "norden",
+   "overset": true,
+   "kicker": "Norge · Nordområderne",
+   "rubrik": "Staten vil bruge 400 millioner kroner på at genåbne jernmine ved russisk grænse",
+   "sted": "Kirkenes",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Norges regering overvejer at investere omkring 400 millioner norske kroner for at få jernmalmminen Sydvaranger ved Kirkenes i gang igen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pengene skal kun gives, hvis de faktisk fører til ny minedrift, siger erhvervsminister Cecilie Myrseth."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Om staten ender med at investere hele beløbet, og om minen faktisk åbner igen."
+    }
+   ],
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en dumper lastet med malm i et åbent malmbrud.",
+    "billedtekst": "En dumper i et åbent malmbrud.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-okker\" d=\"M10 60 H80 V92 H140 V122 H200 V150 H290 V200 H10 Z\"/><path class=\"f-graa\" d=\"M118 152 L226 146 L220 182 H124 Z\"/><path class=\"f-roed\" d=\"M226 158 H254 L266 170 V184 H226 Z\"/><circle class=\"f-moerk\" cx=\"148\" cy=\"188\" r=\"12\"/><circle class=\"f-moerk\" cx=\"244\" cy=\"188\" r=\"12\"/></g><g class=\"streg\" filter=\"url(#x)\"><path d=\"M10 60 H80 V92 H140 V122 H200 V150 H290\"/><path d=\"M10 202 H290\"/><path d=\"M118 152 L226 146 L220 182 H124 Z\"/><path d=\"M226 158 H254 L266 170 V184 H226\"/><circle cx=\"148\" cy=\"188\" r=\"12\"/><circle cx=\"244\" cy=\"188\" r=\"12\"/><script>alert(1)</script></g>"
+   },
+   "kilder": [
+    {
+     "medie": "NewsinEnglish.no",
+     "land": "Norge",
+     "url": "https://www.newsinenglish.no/2026/12/20/strategic-iron-mine-near-norways-russian-border-may-reopen/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "overset": true,
+   "kicker": "Estland · Grænse",
+   "rubrik": "Narvas virksomheder tvivler på hjælpen efter lukket grænse",
+   "sted": "Narva",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Hoteller og servicefirmaer i grænsebyen Narva mister kunder, efter at Estland 1. december lukkede sine landgrænseovergange til Rusland."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Turistbranchen siger, at støtten ikke giver hurtig hjælp."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "kicker": "Finland · Forsvar",
+   "rubrik": "Finland køber israelsk kystartilleri trods statsministerens forbehold",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Finlands forsvarsministerium køber artillerisystemet Atmos fra det israelske selskab Elbit Systems til flåden."
+    }
+   ],
+   "kildedato": "18. december",
+   "kilder": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20263065"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "kicker": "Polen · Familieret",
+   "rubrik": "Polsk domstol kræver to mødre anerkendt på fødselsattest",
+   "sted": "Kraków",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En forvaltningsdomstol i Kraków har pålagt byens folkeregister at indføre en spansk fødselsattest, hvor en pige har to mødre."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "kicker": "Frankrig · Terror",
+   "rubrik": "To teenagere sigtet for plan om angreb på venstrefløjsparti",
+   "sted": "Paris",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "To unge på 17 og 18 år sidder fængslet, mistænkt for at forberede angreb på flere mål."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "kicker": "Tyskland · Kulturarv",
+   "rubrik": "Strid om kejserlig ubåd efter 106 år på havbunden",
+   "sted": "Cuxhaven",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Ubåden U 16 fra 1911 sank i Nordsøen i 1919 og blev hævet nær Cuxhaven sidste år."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "kicker": "Japan · Forsvar",
+   "rubrik": "Japan hæver forsvarsbudgettet med 54 procent og får kinesisk protest",
+   "sted": "Tokyo",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Premierminister Sanae Takaichis regering har vedtaget en ny femårsplan for forsvaret."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Kina har protesteret."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "overset": true,
+   "kicker": "DR Congo · Ebola",
+   "rubrik": "WHO-chef beder om våbenhvile, mens ebola spreder sig i Congo",
+   "sted": "Mabalako",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "WHO's generaldirektør besøgte søndag centrum for ebolaudbruddet i provinsen Nordkivu."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "kicker": "Yemen · Saudi-Arabien",
+   "rubrik": "Houthierne siger, at saudiske angreb dræbte ti i Sanaa",
+   "sted": "Sanaa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Houthi-bevægelsens sundhedsministerium siger, at et saudisk angreb dræbte 10."
+    }
+   ],
+   "kilder": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/"
+    }
+   ]
+  }
+ ],
+ "design_forrige": {
   "forside": "A",
-  "forrige_design": {"forside": "A", "hoved": "H1", "fraktur": "cook", "saet": "redaktion", "margen": "venstre"},
-  "motto": "Verden set fra Norden",
-  "dagens_tal": "13 mistænkte i sagen om et halvt ton sprængstof",
-  "kortnyt_titel": "Kort nyt",
-  "historier": [
-    {"niveau": "T1", "sektion": "forside", "overset": false,
-     "kicker": "Libanon · Magtkamp", "rubrik": "Hizbollah fylder Beiruts centrum i største protest mod regeringen", "sted": "Beirut",
-     "afsnit": [
-       {"maerke": null, "tekst": "Titusinder af Hizbollahs tilhængere samledes søndag i Beiruts centrum til den største demonstration mod Libanons regering, siden protesterne begyndte for knap tre uger siden. Få timer senere åbnede en maskeret mand ild mod demonstranter, der var på vej hjem."},
-       {"maerke": "bekraeftet", "tekst": "Demonstranterne fyldte pladserne ved regeringens hovedsæde og råbte slagord mod premierminister Nawaf Salam og præsident Joseph Aoun. Hæren siger, at gerningsmanden er anholdt."},
-       {"maerke": null, "tekst": "Striden handler om en beslaglagt sending på omkring et halvt ton sprængstof. 1. december sendte regeringen sagen mod 13 mistænkte til Retsrådet, Libanons højeste domstol for sager om national sikkerhed."},
-       {"maerke": "paastand", "tekst": "Hizbollahs leder, Naim Qassem, kalder sendingen »modstandens ærefulde sending«. Premierminister Salam siger, at regeringen er klar til dialog, men ikke vil gå tilbage på sine beslutninger."},
-       {"maerke": "uvist", "tekst": "Det er ikke klart, om skyderiet havde forbindelse til demonstrationen. Antallet af deltagere er også usikkert."}
-     ],
-     "faktaboks": {"titel": "Det kræver Hizbollah", "punkter": ["At de anholdte i sprængstofsagen løslades.", "At regeringen omgør forbuddet fra marts.", "At USA's ambassadør bliver udvist."]},
-     "citat": null,
-     "grafik": {"type": "tidslinje", "titel": "Fra forbud til gadekamp: sådan er striden vokset", "note": "Vigtige skridt i 2026.", "kilder": "Euronews, AP",
-       "punkter": [{"etiket": "Marts", "tekst": "Regeringen forbyder Hizbollahs militære aktiviteter"}, {"etiket": "1. dec.", "tekst": "Sprængstofsagen sendes til Retsrådet"}, {"etiket": "18. dec.", "tekst": "Brand nær regeringens hovedsæde"}, {"etiket": "20. dec.", "tekst": "Største demonstration – skud efter mødet"}]},
-     "tegning": null,
-     "kildeliste": [{"medie": "AP via PBS", "land": "USA", "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks"}, {"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"}]},
-    {"niveau": "T2", "sektion": "forside", "overset": false,
-     "kicker": "Irak · Golfen", "rubrik": "Droneangreb standser olieudskibningen i Basra", "sted": "Basra",
-     "afsnit": [
-       {"maerke": null, "tekst": "Iraks statslige olieselskab standsede søndag midlertidigt pumpningen af råolie ved Basra, efter at en drone ramte tankskibet SHT2."},
-       {"maerke": "bekraeftet", "tekst": "Det er mindst tredje gang på en uge, at tankskibe er ramt ved Basra."},
-       {"maerke": "uvist", "tekst": "Hvem der sendte dronen, og hvor længe udskibningen lå stille."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"}]},
-    {"niveau": "T4", "sektion": "kortnyt", "rubrik": "Italien: 19 døde ved Lampedusa", "afsnit": [{"maerke": null, "tekst": "Dødstallet efter et forlis ud for Lampedusa er steget til 19. En gummibåd med 49 om bord ramte klipper natten til fredag."}],
-     "kildeliste": [{"medie": "Al Jazeera", "land": "Qatar", "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"}]},
-    {"niveau": "T4", "sektion": "kortnyt", "rubrik": "Tyskland: ICE-tog afsporet ved Potsdam", "afsnit": [{"maerke": null, "tekst": "Et højhastighedstog ramte lørdag en bil i en overkørsel og kørte af sporet. De to personer i bilen døde."}],
-     "kildeliste": [{"medie": "DW", "land": "Tyskland", "url": "https://www.dw.com/"}]},
-    {"niveau": "T4", "sektion": "kortnyt", "rubrik": "Sverige: ledigheden falder", "afsnit": [{"maerke": null, "tekst": "Arbejdsløsheden faldt til 8,5 procent i november fra 8,6 procent i oktober."}],
-     "kildeliste": [{"medie": "The Local", "land": "Sverige", "url": "https://www.thelocal.se/"}], "kildedato": "18. december"},
-    {"niveau": "T4", "sektion": "kortnyt", "rubrik": "Thailand: 122 migranter fundet på ø", "afsnit": [{"maerke": null, "tekst": "Politiet har fundet 122 migranter fra Bangladesh og Myanmar på øen Koh Kam ved Krabi."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]},
-    {"niveau": "T2", "sektion": "norden", "overset": true,
-     "kicker": "Norge · Nordområderne", "rubrik": "Staten vil bruge 400 millioner kroner på at genåbne jernmine ved russisk grænse", "sted": "Kirkenes",
-     "afsnit": [
-       {"maerke": null, "tekst": "Norges regering overvejer at investere omkring 400 millioner norske kroner for at få jernmalmminen Sydvaranger ved Kirkenes i gang igen."},
-       {"maerke": null, "tekst": "Pengene skal kun gives, hvis de faktisk fører til ny minedrift, siger erhvervsminister Cecilie Myrseth."},
-       {"maerke": "uvist", "tekst": "Om staten ender med at investere hele beløbet, og om minen faktisk åbner igen."}],
-     "tegning": {"viewbox": "0 0 300 220", "beskrivelse": "Tegning af en dumper lastet med malm i et åbent malmbrud.", "billedtekst": "En dumper i et åbent malmbrud.",
-       "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-okker\" d=\"M10 60 H80 V92 H140 V122 H200 V150 H290 V200 H10 Z\"/><path class=\"f-graa\" d=\"M118 152 L226 146 L220 182 H124 Z\"/><path class=\"f-roed\" d=\"M226 158 H254 L266 170 V184 H226 Z\"/><circle class=\"f-moerk\" cx=\"148\" cy=\"188\" r=\"12\"/><circle class=\"f-moerk\" cx=\"244\" cy=\"188\" r=\"12\"/></g><g class=\"streg\" filter=\"url(#x)\"><path d=\"M10 60 H80 V92 H140 V122 H200 V150 H290\"/><path d=\"M10 202 H290\"/><path d=\"M118 152 L226 146 L220 182 H124 Z\"/><path d=\"M226 158 H254 L266 170 V184 H226\"/><circle cx=\"148\" cy=\"188\" r=\"12\"/><circle cx=\"244\" cy=\"188\" r=\"12\"/><script>alert(1)</script></g>"},
-     "kildeliste": [{"medie": "NewsinEnglish.no", "land": "Norge", "url": "https://www.newsinenglish.no/2026/12/20/strategic-iron-mine-near-norways-russian-border-may-reopen/"}]},
-    {"niveau": "T3", "sektion": "norden", "overset": true, "kicker": "Estland · Grænse", "rubrik": "Narvas virksomheder tvivler på hjælpen efter lukket grænse", "sted": "Narva",
-     "afsnit": [{"maerke": null, "tekst": "Hoteller og servicefirmaer i grænsebyen Narva mister kunder, efter at Estland 1. december lukkede sine landgrænseovergange til Rusland."}, {"maerke": "paastand", "tekst": "Turistbranchen siger, at støtten ikke giver hurtig hjælp."}],
-     "kildeliste": [{"medie": "ERR", "land": "Estland", "url": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure"}]},
-    {"niveau": "T3", "sektion": "norden", "kicker": "Finland · Forsvar", "rubrik": "Finland køber israelsk kystartilleri trods statsministerens forbehold", "sted": "Helsinki",
-     "afsnit": [{"maerke": null, "tekst": "Finlands forsvarsministerium køber artillerisystemet Atmos fra det israelske selskab Elbit Systems til flåden."}],
-     "kildeliste": [{"medie": "Yle", "land": "Finland", "url": "https://yle.fi/a/74-20263065"}], "kildedato": "18. december"},
-    {"niveau": "T3", "sektion": "europa", "kicker": "Polen · Familieret", "rubrik": "Polsk domstol kræver to mødre anerkendt på fødselsattest", "sted": "Kraków",
-     "afsnit": [{"maerke": null, "tekst": "En forvaltningsdomstol i Kraków har pålagt byens folkeregister at indføre en spansk fødselsattest, hvor en pige har to mødre."}],
-     "kildeliste": [{"medie": "Notes from Poland", "land": "Polen", "url": "https://notesfrompoland.com/"}]},
-    {"niveau": "T3", "sektion": "europa", "kicker": "Frankrig · Terror", "rubrik": "To teenagere sigtet for plan om angreb på venstrefløjsparti", "sted": "Paris",
-     "afsnit": [{"maerke": null, "tekst": "To unge på 17 og 18 år sidder fængslet, mistænkt for at forberede angreb på flere mål."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]},
-    {"niveau": "T3", "sektion": "europa", "kicker": "Tyskland · Kulturarv", "rubrik": "Strid om kejserlig ubåd efter 106 år på havbunden", "sted": "Cuxhaven",
-     "afsnit": [{"maerke": null, "tekst": "Ubåden U 16 fra 1911 sank i Nordsøen i 1919 og blev hævet nær Cuxhaven sidste år."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]},
-    {"niveau": "T2", "sektion": "verden", "kicker": "Japan · Forsvar", "rubrik": "Japan hæver forsvarsbudgettet med 54 procent og får kinesisk protest", "sted": "Tokyo",
-     "afsnit": [{"maerke": null, "tekst": "Premierminister Sanae Takaichis regering har vedtaget en ny femårsplan for forsvaret."}, {"maerke": "paastand", "tekst": "Kina har protesteret."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]},
-    {"niveau": "T3", "sektion": "verden", "overset": true, "kicker": "DR Congo · Ebola", "rubrik": "WHO-chef beder om våbenhvile, mens ebola spreder sig i Congo", "sted": "Mabalako",
-     "afsnit": [{"maerke": null, "tekst": "WHO's generaldirektør besøgte søndag centrum for ebolaudbruddet i provinsen Nordkivu."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]},
-    {"niveau": "T3", "sektion": "verden", "kicker": "Yemen · Saudi-Arabien", "rubrik": "Houthierne siger, at saudiske angreb dræbte ti i Sanaa", "sted": "Sanaa",
-     "afsnit": [{"maerke": null, "tekst": "Houthi-bevægelsens sundhedsministerium siger, at et saudisk angreb dræbte 10."}],
-     "kildeliste": [{"medie": "Euronews", "land": "Frankrig", "url": "https://www.euronews.com/"}]}
-  ]
+  "hoved": "H1",
+  "fraktur": "cook",
+  "saet": "redaktion",
+  "margen": "venstre"
+ },
+ "navneforslag": [
+  "Beirut-Telegrafen",
+  "Golfkureren"
+ ]
 }

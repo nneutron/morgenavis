@@ -4,4 +4,4 @@ En personlig dansk morgenavis, der laves automatisk hver morgen kl. 6 og udgives
 
 Tidligere udgaver ligger i arkivet: https://nneutron.github.io/morgenavis/arkiv/
 
-Nyhederne hentes fra RSS-feeds fra medier i mange lande, Gemini udvælger og skriver historierne, og siden bygges efter designguiden »Den Røde Tråd«. Se `CLAUDE.md` for alle regler.
+Claude skriver avisen hver morgen ud fra medier i mange lande, `pipeline/byg.py` sætter den op efter designguiden »Den Røde Tråd«, og GitHub Pages viser den. Se `CLAUDE.md` for alle regler.

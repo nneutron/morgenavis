@@ -1,88 +1,129 @@
 # Morgenavisen
 
-En personlig dansk morgenavis, der laves automatisk hver morgen kl. 6 dansk tid af GitHub Actions og vises på GitHub Pages. Den afløser den udgave, Claude lavede hver morgen på claude.ai (Nr. 1–48, oktober–december 2026). **Indhold, struktur, tone og udseende skal være præcis som før.** Denne fil samler alle regler, så intet går tabt.
+En personlig dansk morgenavis i klassisk avisstil. Claude skriver den hver morgen (planlagt opgave på claude.ai), scriptet `pipeline/byg.py` sætter den op efter designguiden »Den Røde Tråd« v1.5, og GitHub Pages viser den: https://nneutron.github.io/morgenavis/ (arkiv: …/arkiv/). **Indhold, struktur, tone og udseende skal være præcis som i Nr. 1–48 på claude.ai.**
 
-## Sådan virker det
+Arbejdsdeling, der sparer credits uden at røre kvaliteten: Claude bruger kræfterne på research og skrivning. Designguiden, kerne-CSS, HTML, nummerering, navnetjek, designvariation og arkiv klares af scriptet. Læs derfor ALDRIG designguiden, gamle udgavers HTML eller CSS-filen, og skriv aldrig HTML eller CSS selv.
 
-| Del | Fil | Hvad den gør |
-|---|---|---|
-| Kilder | `pipeline/kilder.json` | RSS-feeds fra troværdige medier i mange lande, med mediets land |
-| Redaktion | `pipeline/prompts/redaktion.md` | Gemini vælger, samler og rangerer dagens historier ud fra feeds |
-| Skrivning | `pipeline/prompts/skrivning.md` | Gemini skriver historierne ud fra kilderne (RSS + hentet artikeltekst) |
-| Design | `pipeline/design/avis-kerne.css` | Designguidens kerne-CSS v1.5, indsættes uændret i hver udgave |
-| Opsætning | `pipeline/render.py` | Bygger HTML efter designguiden med kun kernens klasser |
-| Styring | `pipeline/run.py` | Henter feeds, kalder Gemini, vælger dagens design, gemmer filerne |
-| Kørsel | `.github/workflows/morgenavis.yml` | Kører kl. 6 dansk tid og udgiver `site/` på GitHub Pages |
+## Morgenens arbejdsgang
 
-Output: `site/index.html` (dagens avis), `site/arkiv/<dato>.html` (alle udgaver), `site/arkiv/index.html` (arkivliste) og `site/data/<dato>.json` (udgavens indhold og designvalg, bruges til nummerering og til at undgå gentagelser). `site/data/navne.json` er tidligere avisnavne fra claude.ai-tiden.
+1. **Status:** `python3 pipeline/byg.py --status` viser dato, næste nummer, gårsdagens historier (må ikke gentages) og brugte avisnavne (må aldrig genbruges).
+2. **Overblik (ca. 10–14 hentninger):** Hent RSS-feeds eller nyhedssider fra `pipeline/kildeforslag.json` med WebFetch og bed om »dagens vigtigste nyheder fra de seneste 24 timer med overskrift, link og én linje«. Dæk Norden og Baltikum, Polen, Benelux, Nordtyskland, Storbritannien og verden. Supplér med målrettede WebSearch, hvor der er huller. Hent ikke det samme to gange.
+3. **Udvælg** efter de redaktionelle regler herunder: 14–20 historier fordelt på niveauer og sektioner.
+4. **Fakta (ca. 12–18 hentninger):** Hent selve artiklerne til T1, T2 og T3 med WebFetch og bed om »fakta, tal, datoer, navne, ordrette citater, hvad hver part påstår, og hvad der er uvist«. Brug gerne to kilder fra forskellige lande til T1 og de store T2. Notitser (T4) kan skrives ud fra overblikket, når linket er til selve artiklen.
+5. **Skriv** indholdet som JSON i `/tmp/udgave.json` (format herunder). Kun indhold, ingen HTML.
+6. **Tjek:** `python3 pipeline/byg.py /tmp/udgave.json --tjek`. Ret alle advarsler i JSON-filen. Gennemgå selv tjeklisten nederst.
+7. **Byg:** `python3 pipeline/byg.py /tmp/udgave.json`. Det skriver `site/index.html`, `site/arkiv/<dato>.html`, `site/arkiv/index.html` og `site/data/<dato>.json`.
+8. **Udgiv:** `git add site && git commit -m "Morgenavisen <dato>" && git push`. Pushet udgiver siden på GitHub Pages af sig selv.
 
-Links kommer altid fra RSS-feedsene, aldrig fra modellen, så alle kildelinks peger på rigtige artikler.
+## Indholdsfilen (`/tmp/udgave.json`)
 
-Kør lokalt: `pip install -r pipeline/requirements.txt`, derefter `python pipeline/run.py --mock` (test uden nøgler) eller `GEMINI_API_KEY=… python pipeline/run.py --force`.
+```json
+{
+  "navneforslag": ["Østersøens Budstikke", "Baltisk Tidende", "Den Nordlige Vægter"],
+  "forside": "A",
+  "motto": "Verden set fra Norden",
+  "dagens_tal": "61 mandater kræves for flertal i Knesset",
+  "kortnyt_titel": "Kort nyt",
+  "historier": [
+    {
+      "niveau": "T1", "sektion": "forside", "omraade": "verden", "overset": false,
+      "kicker": "Libanon · Magtkamp",
+      "rubrik": "Hizbollah fylder Beiruts centrum i største protest mod regeringen",
+      "sted": "Beirut",
+      "afsnit": [
+        {"maerke": null, "tekst": "Første afsnit uden stednavn: hvem, hvad, hvor, hvornår."},
+        {"maerke": "bekraeftet", "tekst": "…"},
+        {"maerke": "paastand", "tekst": "…"},
+        {"maerke": "uvist", "tekst": "…"}
+      ],
+      "faktaboks": {"titel": "Det kræver Hizbollah", "punkter": ["…", "…", "…"]},
+      "citat": {"tekst": "Ordret citat fra kilden", "kilde": "Navn, rolle"},
+      "grafik": {"type": "tidslinje", "titel": "Titel der siger konklusionen", "note": "Enhed og tidspunkt",
+                 "kilder": "Euronews, AP", "punkter": [{"etiket": "1. dec.", "tekst": "…"}]},
+      "tegning": null,
+      "kilder": [{"medie": "Euronews", "land": "Frankrig", "url": "https://…", "dato": "2026-12-20"}]
+    },
+    {"niveau": "T4", "rubrik": "Estland: 400 studerende i Rusland",
+     "afsnit": [{"maerke": null, "tekst": "35–70 ord."}],
+     "kilder": [{"medie": "ERR", "land": "Estland", "url": "https://…", "dato": "2026-12-20"}]}
+  ]
+}
+```
 
-Nøgler: `GEMINI_API_KEY` ligger som GitHub secret. Modellen kan skiftes med repo-variablen `GEMINI_MODEL` (standard `gemini-3.1-flash-lite`, med `gemini-2.5-flash` som reserve). Ingen nøgler i koden.
+- `niveau`: T1, T2, T3 eller T4. `sektion`: `forside` (T1 og den ene T2 ved siden af), `norden`, `europa`, `verden`. T4 kommer automatisk i Kort nyt. `omraade` (norden/europa/verden) på forsidens T2, så den kan flyttes, hvis forsiden bliver banner eller tvilling.
+- `forside`: forslag efter nyhedsbilledet. B den helt store nyhed (valg, krig, katastrofe), E to lige store tophistorier (giv så to T1), C diplomati og topmøder, F når grafikken bærer historien, A eller D almindelige dage. Scriptet sørger for, at forsiden aldrig er den samme som i går, og vælger avishoved, fraktur, brødtekstsæt, moduler og margen.
+- `navneforslag`: 2–3 navne; det første, der ikke er brugt før, vælges.
+- `kilder`: medie, mediets land på dansk, link direkte til artiklen og artiklens dato. Datoen bruges til at skrive dato efter kildelinjen, når historien ikke er fra i går.
+- `grafik` (kun T1, skal være der, medmindre tophistorien har en tegning): `"type": "soejler"` med 2–6 punkter `{"etiket": "…", "vaerdi": 53}`, eller `"type": "tidslinje"` med 3–6 punkter `{"etiket": "dato", "tekst": "kort begivenhed"}`. Kun tal og datoer fra kilderne. Sidste punkt i tidslinjen fremhæves.
+- `faktaboks`: kun T1 (og højst én helt stor T2), højst fire punkter og 90 ord. `citat`: højst ét i hele udgaven, kun T1/T2, ordret fra kilden. Ellers `null`.
+- `tegning`: se afsnittet om tegninger. Ellers `null`.
 
-## Redaktionelle regler (fra projektinstruktionerne)
+## Redaktionelle regler
 
-- Avisen findes én gang om dagen og dækker det seneste døgn. Hver historie opsummeres kort og sagligt.
+- Avisen dækker det seneste døgn. Hver historie opsummeres kort og sagligt.
 - Målet er et bredere og mere nuanceret billede af verden, end danske medier alene giver. Søg aktivt i internationale og regionale medier frem for danske. Danske medier kun, når historien har særlig betydning for Danmark eller en selvstændig vinkel.
 - Særlig vægt på landene omkring Danmark: Norden, Nordtyskland, Baltikum, Polen, Benelux og Storbritannien. Medtag også de vigtigste begivenheder fra resten af verden.
-- Brug et bredt udvalg af troværdige kilder fra forskellige dele af verden, gerne medier fra de lande, historien handler om. Vær kildekritisk.
-- Prioritér historier med reel og langsigtet betydning. Medtag mindst to (højst fire), som sandsynligvis får lidt eller ingen opmærksomhed i Danmark, markeret »Overset i Danmark«.
-- Udelad clickbait, sladder, kendisstof, sportsresultater og mindre opdateringer.
-- Skeln tydeligt mellem bekræftede fakta, påstande fra parterne og det, der endnu er uvist. Tag ikke politisk stilling.
-- Angiv kilderne ved hver historie med link.
-- Dagens avis må ikke indeholde historier fra dagen forinden.
-- Avisens navn skal passe til tophistorierne, og et navn må aldrig gå igen.
-- Undgå underrubrikker og manchet. Faktaboks kun på de helt store historier. God luft i spalterne. Let forståeligt sprog. Let at læse på både telefon og computer.
+- Brug et bredt udvalg af troværdige kilder fra forskellige dele af verden, gerne medier fra de lande, historien handler om. Vær kildekritisk; kun veldokumenterede historier.
+- Prioritér historier med reel og langsigtet betydning. Mindst to og højst fire historier, der sandsynligvis får lidt eller ingen opmærksomhed i Danmark: `"overset": true`.
+- Udelad clickbait, sladder, kendisstof, sport og mindre opdateringer.
+- Skeln tydeligt mellem bekræftede fakta, parternes påstande og det uvisse. Tag ikke politisk stilling.
+- Dagens avis må ikke indeholde historier fra dagen før (se `--status`), medmindre der er sket en stor ny udvikling, og så med den nye udvikling som vinkel.
+- Avisens navn passer til tophistorien og må aldrig gå igen.
 
-## Kilder
+**Niveauer (14–20 historier i alt; Norden, Europa og Verden har hver 3–6):**
 
-Se `pipeline/kilder.json`. Norden og Baltikum: Yle, ERR, LSM, LRT, NewsinEnglish.no, The Local (Sverige, Norge), Radio Sweden, RÚV, High North News, The Barents Observer, KNR. Europa: Notes from Poland, NL Times, DutchNews, The Brussels Times, The Local Tyskland, Tagesschau, NDR, DW, BBC, The Guardian, Euronews, France 24, Politico Europe, Kyiv Independent, Meduza, Balkan Insight. Verden: Al Jazeera, BBC World, AP via PBS, NPR, CBC, Arab News, The Times of Israel, The Hindu, South China Morning Post, The Japan Times, ABC News (Australien), AllAfrica, MercoPress. Danmark (kun ved særlig betydning): DR. Et feed, der fejler, springes over og står i loggen; ret eller udskift det i `kilder.json`.
+| Niveau | Antal | Længde | Særligt |
+|---|---|---|---|
+| T1 tophistorie | 1 (2 ved forside E) | 350–500 ord | Grafik (eller tegning), faktamærker af alle relevante typer, evt. faktaboks |
+| T2 hovedhistorie | 2–4 | 200–300 ord | Faktamærker ved modstridende påstande |
+| T3 standard | 6–10 | 110–180 ord | Som T2. Under 140 ord giver mulighed for fire-spaltet modul |
+| T4 notits | 4–7 | 35–70 ord | Ingen mærker; skriv »uverificeret« i teksten, hvis noget ikke er bekræftet |
 
-## Opbygning og niveauer
+Sektioner: Norden omfatter Baltikum og Grønland. Europa omfatter Nordtyskland, Polen, Benelux, Storbritannien, Ukraine og Rusland. Verden er resten.
 
-Rækkefølge: forside (sektion A) → Norden (B, inkl. Baltikum og Grønland) → Europa (C, inkl. Nordtyskland, Polen, Benelux, Storbritannien) → Verden (D) → kolofon. En sektion uden historier udelades. 14–20 historier i alt, 3–6 pr. sektion.
+**Faktamærker:** `bekraeftet` (flere uafhængige kilder eller officielle dokumenter), `paastand` (det en part siger), `uvist` (det man ikke ved eller ikke kan efterprøve). Første afsnit har aldrig mærke. Højst ét pr. afsnit og fire pr. historie, ikke på hvert afsnit.
 
-| Niveau | Antal | Rubrik | Længde | Billede | Faktamærker | Faktaboks |
-|---|---|---|---|---|---|---|
-| T1 tophistorie | 1 (forside E: 2) | `rubrik--t1` / `--banner` | 350–500 ord | Skal have grafik (eller tegning) | Alle tre typer, når relevant | Må (én) |
-| T2 hovedhistorie | 2–4 | `rubrik--t2` | 200–300 ord | Hvis egnet: grafik eller tegning | Når relevant | Kun ved helt store historier |
-| T3 standard | 6–10 | `rubrik--t3` | 110–180 ord | Lille tegning ok | Når relevant | Må ikke |
-| T4 notits (Kort nyt) | 4–8 | `rubrik--t4` | 35–70 ord | Aldrig | Skriv »uverificeret« i teksten | Må ikke |
+## Sprog og stil
 
-En historie består altid af: kicker (»LAND · EMNE«, evt. »Overset i Danmark«), rubrik, evt. grafik/tegning, brødtekst der starter med stedmærke (»TALLINN – …«), og kildelinje (»KILDER Yle (Finland) · ERR (Estland)«, »Kilde« ved én kilde, dato efter sidste kilde hvis historien ikke er fra i går). Ingen underrubrik, manchet, mellemrubrikker, byline eller »Læs også«.
+- Let forståeligt dansk, sagligt og uden holdning, som en kyndig udenrigsredaktør, der forklarer sagen for en nysgerrig læser over morgenkaffen.
+- Korte sætninger, gerne under 20 ord. Afsnit på 2–4 sætninger. Første afsnit fortæller hvem, hvad, hvor og hvornår; ingen indledende scene.
+- Forklar fagord og forkortelser første gang: »Perussuomalaiset (Finnernes Parti)«. Tal i sammenhæng: »15,4 procent – det laveste i mere end 30 år«. Ingen værdiladede ord (»skandaløs«, »modig«, »regime«) uden for citater.
+- Rubrikker: 6–12 ord (T1, T2), 4–10 (T3), 3–7 (T4). Konkret udsagnsord i nutid, aktør og handling. Ingen spørgsmål, udråbstegn, ordspil eller kolon; T4 starter med land og kolon: »Estland: …«. Almindelig sætningsbegyndelse, intet punktum. Rubrikken må ikke love mere, end historien holder.
+- Kicker: »Land · Emne«, højst to led og tre ord hver. `sted`: byen, hvor det foregår (vises som stedmærke).
+- Ingen underrubrik, manchet, mellemrubrikker, byline eller »Læs også«.
+- Dansk typografi: »citat«, ›citat i citat‹, tankestreg » – «, 1.500, 15,4 procent, 8. november 2026, kl. 06.00, ugedage og måneder med lille.
+- Find aldrig på tal, citater, navne eller links. Alt skal stå i kilderne.
 
-Faktamærker sættes først i et afsnit: ● Bekræftet (`maerke--bekraeftet`), ◐ Parternes udlægning (`maerke--paastand`), ○ Uvist (`maerke--uvist`). Første afsnit har aldrig et mærke. Højst ét pr. afsnit og fire pr. historie. Citat (`blockquote.citat`) højst ét pr. udgave, kun i T1/T2.
+## Tegninger (designguidens afsnit 11.3)
 
-## Sprog
+0–2 pr. udgave, højst én pr. historie, kun når de giver noget ekstra: en skitse af en ting fra historien (skib, tog, vindmølle, bygning, køretøj), et forenklet omrids af et land eller område, eller en symbolsk illustration. Designfrihed: må gerne have en kant og være lidt provokerende som i en rigtig avis, men aldrig politisk partitagen, ubekræftede hændelser vist som sket, karikaturer af navngivne personer, hån af grupper, ofre, blod, vold eller logoer.
 
-Let forståeligt dansk, sagligt, uden holdning – som en kyndig udenrigsredaktør, der forklarer sagen over morgenkaffen. Korte sætninger (gerne under 20 ord), afsnit på 2–4 sætninger. Første afsnit: hvem, hvad, hvor, hvornår. Forklar fagord første gang. Tal i sammenhæng. Ingen værdiladede ord. Rubrikker: konkret udsagnsord i nutid, aktør og handling, ingen spørgsmål, udråbstegn, ordspil eller kolon (undtagen notitser: »Estland: …«), almindelig sætningsbegyndelse. Dansk typografi: »citat«, ›citat i citat‹, tankestreg » – «, 1.500, 15,4 procent, 8. november 2026, kl. 06.00.
+```json
+"tegning": {"viewbox": "0 0 300 220", "beskrivelse": "Tegning af …", "billedtekst": "Én sætning om hvad tegningen viser.",
+            "svg": "<g class=\"flader\" transform=\"translate(4 3)\">…</g><g class=\"streg\" filter=\"url(#x)\">…</g><path class=\"vand\" d=\"…\"/>"}
+```
 
-## Design: designguiden »Den Røde Tråd« v1.5
+Flader først i `g.flader` (forskudt 4,3) med klasserne `f-graa`, `f-blaa`, `f-roed`, `f-okker`, `f-groen`, `f-moerk`, `f-hvid` (højst tre farver plus mørk og hvid); derefter sorte konturer i `g.streg` (filteret laves automatisk); vand og jord som korte buede strøg med `class="vand"`. Tilladt: `g`, `path`, `circle`, `ellipse`, `rect`, `line`, `polyline`, `polygon` og `style="stroke-width:…"`. Ingen tekst i tegningen. viewBox `0 0 300 220` til smalle felter, `0 0 640 300` til brede. Alt andet fjernes af scriptet.
 
-Den fulde guide: https://claude.ai/artifact/RoQcK9qLM4z4f2m3PrmYmu. Kerne-CSS'en ligger i `pipeline/design/avis-kerne.css` og må ikke ændres; variation sker kun gennem de godkendte valg.
+## Tjekliste før build
 
-**Fast DNA (altid ens):** lyst varmt avispapir og sort tryksværte, nattryk automatisk i mørk tilstand; avishoved med navn → datolinje (tynd og tyk streg) → den røde tråd; Fraunces (»Trådens rubrik«, vægt 700, SOFT 50, WONK 0) til alle rubrikker, sektionsnavne, citater, motto og datoboks; Libre Franklin til al metadata; 12-kolonners gitter med hårstreger og god luft; kicker, stedmærke, faktamærker og kildelinje; sektionshovedet; kolofonen med kilder og lande.
+- Ingen historier fra gårsdagen; avisnavnet er nyt og passer til tophistorien.
+- Hver historie har kicker, rubrik, sted (ikke T4) og mindst én kilde med direkte link til artiklen og mediets land.
+- Fakta, påstande og det uvisse er adskilt med mærker; alle tal, citater og navne står i kilderne.
+- Mindst to historier har »overset«; højst én faktaboks (to på en helt ekstraordinær dag) og højst ét citat.
+- Tophistorien har grafik eller tegning; rubrikker følger reglerne.
 
-**Den røde tråd** (`--traad`) kun seks steder: under datolinjen, foran sektionsnavnet, øverst i faktaboksen, slutmærket efter tophistorien, »Overset i Danmark« og kolofonen. Blå kun i kildelinjen. `--graf-*` kun i grafik, `--tegn-*` kun i tegninger.
+## Repoet
 
-**Frie valg (varieres hver dag, mindst tre af fem skiftes, forsiden altid ny):**
-1. Avishoved: H1 med ører (`hoved--oerer`: motto + »Dagens tal« eller »I dag«), H2 rent (`hoved--rent`, motto under navnet), H3 venstrestillet med datoboks (`hoved--venstre`), H4 kompakt (`hoved--kompakt`, godt med banner B). Navne over 18 tegn: ikke H1.
-2. Frakturskrift til navnet: kun `fraktur-maguntia` eller `fraktur-cook` (Pirata One, Grenze Gotisch og Texturina må ikke bruges).
-3. Brødtekstsæt: `saet-redaktion` (Source Serif 4), `saet-caslon` (Newsreader), `saet-arkiv` (Libre Baskerville, alvorlige dage), `saet-soendag` (EB Garamond, weekend).
-4. Forside: A klassisk, B banner (den helt store dag), C midterakse (diplomati), D spejlet, E tvilling (to lige store historier), F bredformat (stor grafik). HTML-rækkefølge altid top → top2 → side → rail. B og E: Kort nyt som vandret bånd med præcis fire notitser; F: Kort nyt i to spalter.
-5. Sektionsmoduler: M1 8+4, M2 4+4+4, M3 6+6, M4 6+6 stablet, M5 3+3+3+3 (kun korte T3), M6 12 bred med tre spalter (højst én gang). To sektioner i træk starter aldrig med samme modul. Plus evt. `margen-lige`.
+| Fil | Indhold |
+|---|---|
+| `pipeline/byg.py` | Sætter udgaven op: nummer, navnetjek, designvalg (afsnit 14), HTML, arkiv |
+| `pipeline/render.py` | HTML efter designguiden med kun kernens klasser; renser tegninger |
+| `pipeline/design/avis-kerne.css` | Designguidens kerne-CSS v1.5 (indsættes uændret; må ikke ændres) |
+| `pipeline/kildeforslag.json` | Kilder til overblikket, med mediets land |
+| `site/` | Det, GitHub Pages viser. `site/data/<dato>.json` er hver udgaves indhold og design |
+| `.github/workflows/morgenavis.yml` | Udgiver `site/` på GitHub Pages ved hvert push |
 
-Hver udgave har en `DESIGNLOG`-kommentar øverst og titlen »Navn – Nr. X – ugedag d. måned åååå«. Avisens navn: 1–3 ord, højst 22 tegn, formlerne »Sted + avisord«, »Emne + avisord« eller »Den/Det + tillægsord + avisord«; avisord: Tidende, Dagblad, Posten, Budstikken, Kureren, Telegrafen, Herolden, Vægteren, Morgenblad, Avis, Journal. Ingen ordspil, intet der tager stilling.
+Test uden at gemme: `python3 pipeline/byg.py --mock` (skriver til /tmp/morgenavis-test).
 
-**Billeder:** avisen bruger ikke fotos (som på claude.ai). Tophistorien får en egen SVG-grafik i NYT-stil (søjler eller tidslinje, tal direkte på grafen, titel der siger konklusionen, note og kredit »Grafik: Avisen · Kilder: …«).
-
-**Tegninger (afsnit 11.3):** 0–2 pr. udgave, højst én pr. historie, kun når de giver noget ekstra: skitse af en ting fra historien, omrids af et land eller område, eller en symbolsk illustration. Tusch og flade farver: flader i `<g class="flader" transform="translate(4 3)">` med `f-graa/f-blaa/f-roed/f-okker/f-groen/f-moerk/f-hvid`, konturer i `<g class="streg">` med det rystede skitsefilter, vand som `class="vand"`. Designfrihed, gerne med en kant og lidt provokerende som i en rigtig avis, men aldrig politisk partitagen, ubekræftede hændelser vist som sket, karikaturer af navngivne personer, ofre, blod eller logoer. Kredit »Tegning: Avisen«. Modellens SVG renses i `render.py`, så kun sikre former og klasser kommer med.
-
-## Når noget skal ændres
-
-- Indhold og tone: ret `pipeline/prompts/*.md` og reglerne her.
-- Kilder: ret `pipeline/kilder.json`.
-- Udseende: kun via designguiden. Ændres guiden, opdateres `avis-kerne.css` og `render.py` tilsvarende, og denne fil.
-- Ny udgave med det samme: Actions → Morgenavisen → Run workflow (sæt flueben i »force« for at erstatte dagens).
+**Designet** (lyst avispapir, frakturnavn, Fraunces-rubrikker, Libre Franklin, den røde tråd seks steder, hårstreger, faktamærker, kildelinjer, nattryk i mørk tilstand) og variationen (avishoved H1–H4, fraktur Maguntia/Cook, brødtekstsæt, forside A–F, moduler M1–M6, margen) ligger i scriptet og kerne-CSS'en efter designguiden https://claude.ai/artifact/RoQcK9qLM4z4f2m3PrmYmu. Ændres guiden, opdateres `avis-kerne.css` og `render.py`.
