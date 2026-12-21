@@ -128,6 +128,12 @@
    "url": "https://www.theguardian.com/world/europe-news/rss"
   },
   {
+   "medie": "Sky News",
+   "land": "Storbritannien",
+   "omraade": "europa",
+   "url": "https://feeds.skynews.com/feeds/rss/uk.xml"
+  },
+  {
    "medie": "Euronews",
    "land": "Frankrig",
    "omraade": "europa",
