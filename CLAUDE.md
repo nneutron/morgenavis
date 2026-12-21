@@ -14,6 +14,10 @@ Arbejdsdeling, der sparer credits uden at røre kvaliteten: Claude bruger kræft
 6. **Tjek:** `python3 pipeline/byg.py /tmp/udgave.json --tjek`. Ret alle advarsler i JSON-filen. Gennemgå selv tjeklisten nederst.
 7. **Byg:** `python3 pipeline/byg.py /tmp/udgave.json`. Det skriver `site/index.html`, `site/arkiv/<dato>.html`, `site/arkiv/index.html` og `site/data/<dato>.json`.
 8. **Udgiv:** `git add site && git commit -m "Morgenavisen <dato>" && git push`. Pushet udgiver siden på GitHub Pages af sig selv.
+9. **Det faste artifact** (linket deles med en ven): `get_artifact` på slug `b182be6d-4e01-46c7-b379-f5b2a89b53e0`, derefter `publish_files` med `site/index.html` som `index.html`, `base_version` fra get_artifact, `mode` "replace", `shared_live` = read-værdien og, når den er "public", `artifact_title` = den nuværende titel. Filen sendes fra disken, så det koster næsten intet. Opret aldrig et nyt artifact.
+10. **Besked:** `SendUserMessage` på dansk i almindelige afsnit: avisens navn og nummer, tophistorien i én sætning og linket https://nneutron.github.io/morgenavis/
+
+Går noget galt undervejs, så send i stedet en kort besked om hvad og hvorfor, og byg aldrig en halv udgave.
 
 ## Indholdsfilen (`/tmp/udgave.json`)
 
