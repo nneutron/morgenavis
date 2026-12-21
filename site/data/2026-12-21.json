@@ -1,0 +1,187 @@
+{
+ "nr": 48,
+ "dato": "2026-12-21",
+ "navn": "Beirut-Telegrafen",
+ "design": {
+  "forside": "A",
+  "hoved": "H1",
+  "fraktur": "cook",
+  "saet": "redaktion",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M1",
+    "M3"
+   ],
+   "europa": [
+    "M2"
+   ],
+   "verden": [
+    "M4"
+   ]
+  }
+ },
+ "_note": "Sidste udgave lavet af Claude på claude.ai. Bruges kun til nummerering, design og til at undgå gentagelser. Ingen HTML i arkivet.",
+ "historier": [
+  {
+   "niveau": "T1",
+   "kicker": "Libanon · Magtkamp",
+   "rubrik": "Hizbollah fylder Beiruts centrum i største protest mod regeringen",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "kicker": "Irak · Golfen",
+   "rubrik": "Droneangreb standser olieudskibningen i Basra",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "kicker": "Italien",
+   "rubrik": "Italien: 19 døde ved Lampedusa",
+   "kildeliste": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "kicker": "Tyskland",
+   "rubrik": "Tyskland: ICE-tog afsporet ved Potsdam",
+   "kildeliste": [
+    {
+     "url": "https://uk.news.yahoo.com/germany-news-berlin-marks-10-104800364.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "kicker": "Sverige",
+   "rubrik": "Sverige: ledigheden falder",
+   "kildeliste": [
+    {
+     "url": "https://www.thelocal.se/20261218/positive-signs-unemployment-falls-in-sweden-new-data-shows"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "kicker": "Thailand",
+   "rubrik": "Thailand: 122 migranter fundet på ø",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "kicker": "Norge · Nordområderne",
+   "rubrik": "Staten vil bruge 400 millioner kroner på at genåbne jernmine ved russisk grænse",
+   "kildeliste": [
+    {
+     "url": "https://www.newsinenglish.no/2026/12/20/strategic-iron-mine-near-norways-russian-border-may-reopen/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Estland · Grænse",
+   "rubrik": "Narvas virksomheder tvivler på hjælpen efter lukket grænse",
+   "kildeliste": [
+    {
+     "url": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Baltikum · Jernbane",
+   "rubrik": "Baltiske lande prøver igen at købe fælles tog til Rail Baltica",
+   "kildeliste": [
+    {
+     "url": "https://news.err.ee/1610229649/baltics-relaunch-joint-procurement-for-regional-rail-baltica-trains"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Finland · Forsvar",
+   "rubrik": "Finland køber israelsk kystartilleri trods statsministerens forbehold",
+   "kildeliste": [
+    {
+     "url": "https://yle.fi/a/74-20263065"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Polen · Familieret",
+   "rubrik": "Polsk domstol kræver to mødre anerkendt på fødselsattest",
+   "kildeliste": [
+    {
+     "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Frankrig · Terror",
+   "rubrik": "To teenagere sigtet for plan om angreb på venstrefløjsparti",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Tyskland · Kulturarv",
+   "rubrik": "Strid om kejserlig ubåd efter 106 år på havbunden",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/106-years-on-the-seabed-new-dispute-over-an-imperial-german-u-boat"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "kicker": "Japan · Forsvar",
+   "rubrik": "Japan hæver forsvarsbudgettet med 54 procent og får kinesisk protest",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "DR Congo · Ebola",
+   "rubrik": "WHO-chef beder om våbenhvile, mens ebola spreder sig i Congo",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "kicker": "Yemen · Saudi-Arabien",
+   "rubrik": "Houthierne siger, at saudiske angreb dræbte ti i Sanaa",
+   "kildeliste": [
+    {
+     "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say"
+    }
+   ]
+  }
+ ]
+}
