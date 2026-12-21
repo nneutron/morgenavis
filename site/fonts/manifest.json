@@ -1,0 +1,264 @@
+{
+ "familier": {
+  "fraunces": [
+   {
+    "familie": "Fraunces",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "fraunces-italic-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Fraunces",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "fraunces-italic-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "Fraunces",
+    "stil": "normal",
+    "vaegt": "700",
+    "subset": "latin-ext",
+    "fil": "fraunces-normal-700-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Fraunces",
+    "stil": "normal",
+    "vaegt": "700",
+    "subset": "latin",
+    "fil": "fraunces-normal-700-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "franklin": [
+   {
+    "familie": "Libre Franklin",
+    "stil": "normal",
+    "vaegt": "400 800",
+    "subset": "latin-ext",
+    "fil": "franklin-normal-400-800-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Franklin",
+    "stil": "normal",
+    "vaegt": "400 800",
+    "subset": "latin",
+    "fil": "franklin-normal-400-800-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "maguntia": [
+   {
+    "familie": "UnifrakturMaguntia",
+    "stil": "normal",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "maguntia-normal-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "cook": [
+   {
+    "familie": "UnifrakturCook",
+    "stil": "normal",
+    "vaegt": "700",
+    "subset": "latin",
+    "fil": "cook-normal-700-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "redaktion": [
+   {
+    "familie": "Source Serif 4",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "redaktion-italic-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Source Serif 4",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "redaktion-italic-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "Source Serif 4",
+    "stil": "normal",
+    "vaegt": "400 700",
+    "subset": "latin-ext",
+    "fil": "redaktion-normal-400-700-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Source Serif 4",
+    "stil": "normal",
+    "vaegt": "400 700",
+    "subset": "latin",
+    "fil": "redaktion-normal-400-700-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "caslon": [
+   {
+    "familie": "Newsreader",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "caslon-italic-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Newsreader",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "caslon-italic-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "Newsreader",
+    "stil": "normal",
+    "vaegt": "400 700",
+    "subset": "latin-ext",
+    "fil": "caslon-normal-400-700-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Newsreader",
+    "stil": "normal",
+    "vaegt": "400 700",
+    "subset": "latin",
+    "fil": "caslon-normal-400-700-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "arkiv": [
+   {
+    "familie": "Libre Baskerville",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "arkiv-italic-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Baskerville",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "arkiv-italic-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Baskerville",
+    "stil": "normal",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "arkiv-normal-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Baskerville",
+    "stil": "normal",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "arkiv-normal-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Baskerville",
+    "stil": "normal",
+    "vaegt": "700",
+    "subset": "latin-ext",
+    "fil": "arkiv-normal-700-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "Libre Baskerville",
+    "stil": "normal",
+    "vaegt": "700",
+    "subset": "latin",
+    "fil": "arkiv-normal-700-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ],
+  "soendag": [
+   {
+    "familie": "EB Garamond",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin-ext",
+    "fil": "soendag-italic-400-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "EB Garamond",
+    "stil": "italic",
+    "vaegt": "400",
+    "subset": "latin",
+    "fil": "soendag-italic-400-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   },
+   {
+    "familie": "EB Garamond",
+    "stil": "normal",
+    "vaegt": "400 600",
+    "subset": "latin-ext",
+    "fil": "soendag-normal-400-600-latin-ext.woff2",
+    "unicode": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+    "stretch": ""
+   },
+   {
+    "familie": "EB Garamond",
+    "stil": "normal",
+    "vaegt": "400 600",
+    "subset": "latin",
+    "fil": "soendag-normal-400-600-latin.woff2",
+    "unicode": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "stretch": ""
+   }
+  ]
+ },
+ "forespoergsler": {
+  "fraunces": "Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,700,0..100,0..1;1,9..144,400,0..100,0..1",
+  "franklin": "Libre+Franklin:wght@400..800",
+  "maguntia": "UnifrakturMaguntia",
+  "cook": "UnifrakturCook:wght@700",
+  "redaktion": "Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400",
+  "caslon": "Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400",
+  "arkiv": "Libre+Baskerville:ital,wght@0,400;0,700;1,400",
+  "soendag": "EB+Garamond:ital,wght@0,400..600;1,400"
+ }
+}
