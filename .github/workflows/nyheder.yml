@@ -1,0 +1,48 @@
+name: Hent nyheder
+
+# Henter dagens nyheder og artikeltekster, før Claude skriver avisen kl. 5.35.
+# 02:47 og 03:47 UTC = 3.47 og 4.47 om vinteren, 4.47 og 5.47 om sommeren (dansk tid).
+# Resultatet lægges på grenen »nyheder«, som overskrives hver gang.
+on:
+  schedule:
+    - cron: "47 2,3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/nyheder.py"
+      - "pipeline/kilder.json"
+      - ".github/workflows/nyheder.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nyheder
+  cancel-in-progress: true
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests feedparser trafilatura
+
+      - name: Hent nyheder og tekster
+        run: python pipeline/nyheder.py --ud /tmp/nyheder
+
+      - name: Læg dem på grenen nyheder
+        run: |
+          cd /tmp/nyheder
+          git init -q -b nyheder
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Nyheder $(TZ=Europe/Copenhagen date '+%Y-%m-%d %H:%M')"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" nyheder

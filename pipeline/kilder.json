@@ -1,0 +1,263 @@
+{
+ "_note": "Kilder til morgenavisen. GitHub Actions henter dem hver morgen (pipeline/nyheder.py). 'land' er mediets land og vises i kildelinjen. 'omraade' sorterer oversigten (norden, europa, verden, danmark). Et feed, der fejler, står nederst i oversigten; ret eller udskift det her.",
+ "feeds": [
+  {
+   "medie": "Yle",
+   "land": "Finland",
+   "omraade": "norden",
+   "url": "https://yle.fi/rss/uutiset/news"
+  },
+  {
+   "medie": "Yle",
+   "land": "Finland",
+   "omraade": "norden",
+   "url": "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_NEWS.rss"
+  },
+  {
+   "medie": "ERR",
+   "land": "Estland",
+   "omraade": "norden",
+   "url": "https://news.err.ee/rss"
+  },
+  {
+   "medie": "LSM",
+   "land": "Letland",
+   "omraade": "norden",
+   "url": "https://eng.lsm.lv/rss/"
+  },
+  {
+   "medie": "LRT",
+   "land": "Litauen",
+   "omraade": "norden",
+   "url": "https://www.lrt.lt/en/news-in-english?rss"
+  },
+  {
+   "medie": "NewsinEnglish.no",
+   "land": "Norge",
+   "omraade": "norden",
+   "url": "https://www.newsinenglish.no/feed/"
+  },
+  {
+   "medie": "The Local",
+   "land": "Sverige",
+   "omraade": "norden",
+   "url": "https://www.thelocal.se/feeds/rss.php"
+  },
+  {
+   "medie": "The Local",
+   "land": "Norge",
+   "omraade": "norden",
+   "url": "https://www.thelocal.no/feeds/rss.php"
+  },
+  {
+   "medie": "Radio Sweden",
+   "land": "Sverige",
+   "omraade": "norden",
+   "url": "https://api.sr.se/api/rss/program/2054"
+  },
+  {
+   "medie": "RÚV",
+   "land": "Island",
+   "omraade": "norden",
+   "url": "https://www.ruv.is/rss/english"
+  },
+  {
+   "medie": "High North News",
+   "land": "Norge",
+   "omraade": "norden",
+   "url": "https://www.highnorthnews.com/en/rss.xml"
+  },
+  {
+   "medie": "The Barents Observer",
+   "land": "Norge",
+   "omraade": "norden",
+   "url": "https://www.thebarentsobserver.com/feed"
+  },
+  {
+   "medie": "KNR",
+   "land": "Grønland",
+   "omraade": "norden",
+   "url": "https://knr.gl/da/rss.xml"
+  },
+  {
+   "medie": "Notes from Poland",
+   "land": "Polen",
+   "omraade": "europa",
+   "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+   "medie": "NL Times",
+   "land": "Holland",
+   "omraade": "europa",
+   "url": "https://nltimes.nl/rss"
+  },
+  {
+   "medie": "DutchNews",
+   "land": "Holland",
+   "omraade": "europa",
+   "url": "https://www.dutchnews.nl/feed/"
+  },
+  {
+   "medie": "The Brussels Times",
+   "land": "Belgien",
+   "omraade": "europa",
+   "url": "https://www.brusselstimes.com/feed"
+  },
+  {
+   "medie": "The Local",
+   "land": "Tyskland",
+   "omraade": "europa",
+   "url": "https://www.thelocal.de/feeds/rss.php"
+  },
+  {
+   "medie": "Tagesschau",
+   "land": "Tyskland",
+   "omraade": "europa",
+   "url": "https://www.tagesschau.de/index~rss2.xml"
+  },
+  {
+   "medie": "NDR",
+   "land": "Tyskland",
+   "omraade": "europa",
+   "url": "https://www.ndr.de/home/index-rss.xml"
+  },
+  {
+   "medie": "DW",
+   "land": "Tyskland",
+   "omraade": "europa",
+   "url": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+   "medie": "BBC",
+   "land": "Storbritannien",
+   "omraade": "europa",
+   "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+  },
+  {
+   "medie": "The Guardian",
+   "land": "Storbritannien",
+   "omraade": "europa",
+   "url": "https://www.theguardian.com/world/europe-news/rss"
+  },
+  {
+   "medie": "Euronews",
+   "land": "Frankrig",
+   "omraade": "europa",
+   "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news"
+  },
+  {
+   "medie": "France 24",
+   "land": "Frankrig",
+   "omraade": "europa",
+   "url": "https://www.france24.com/en/europe/rss"
+  },
+  {
+   "medie": "Politico Europe",
+   "land": "Belgien",
+   "omraade": "europa",
+   "url": "https://www.politico.eu/feed/"
+  },
+  {
+   "medie": "Kyiv Independent",
+   "land": "Ukraine",
+   "omraade": "europa",
+   "url": "https://kyivindependent.com/rss/"
+  },
+  {
+   "medie": "Meduza",
+   "land": "Letland",
+   "omraade": "europa",
+   "url": "https://meduza.io/rss/en/all"
+  },
+  {
+   "medie": "Balkan Insight",
+   "land": "Serbien",
+   "omraade": "europa",
+   "url": "https://balkaninsight.com/feed/"
+  },
+  {
+   "medie": "Al Jazeera",
+   "land": "Qatar",
+   "omraade": "verden",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "medie": "BBC",
+   "land": "Storbritannien",
+   "omraade": "verden",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "medie": "AP via PBS",
+   "land": "USA",
+   "omraade": "verden",
+   "url": "https://www.pbs.org/newshour/feeds/rss/world"
+  },
+  {
+   "medie": "NPR",
+   "land": "USA",
+   "omraade": "verden",
+   "url": "https://feeds.npr.org/1004/rss.xml"
+  },
+  {
+   "medie": "CBC",
+   "land": "Canada",
+   "omraade": "verden",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-world"
+  },
+  {
+   "medie": "Arab News",
+   "land": "Saudi-Arabien",
+   "omraade": "verden",
+   "url": "https://www.arabnews.com/rss.xml"
+  },
+  {
+   "medie": "The Times of Israel",
+   "land": "Israel",
+   "omraade": "verden",
+   "url": "https://www.timesofisrael.com/feed/"
+  },
+  {
+   "medie": "The Hindu",
+   "land": "Indien",
+   "omraade": "verden",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss"
+  },
+  {
+   "medie": "South China Morning Post",
+   "land": "Hongkong",
+   "omraade": "verden",
+   "url": "https://www.scmp.com/rss/91/feed"
+  },
+  {
+   "medie": "The Japan Times",
+   "land": "Japan",
+   "omraade": "verden",
+   "url": "https://www.japantimes.co.jp/feed/"
+  },
+  {
+   "medie": "ABC News",
+   "land": "Australien",
+   "omraade": "verden",
+   "url": "https://www.abc.net.au/news/feed/2942460/rss.xml"
+  },
+  {
+   "medie": "AllAfrica",
+   "land": "Sydafrika",
+   "omraade": "verden",
+   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+  },
+  {
+   "medie": "MercoPress",
+   "land": "Uruguay",
+   "omraade": "verden",
+   "url": "https://en.mercopress.com/rss"
+  },
+  {
+   "medie": "DR",
+   "land": "Danmark",
+   "omraade": "danmark",
+   "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
+  }
+ ]
+}
