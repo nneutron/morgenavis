@@ -1,0 +1,47 @@
+name: Hent skrifter
+
+# Lægger avisens skrifter på siden selv (site/fonts/). Kører kun, når skrifter.py ændres, eller ved klik.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/skrifter.py"
+      - ".github/workflows/skrifter.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - run: python pipeline/skrifter.py
+
+      - name: Gem skrifterne
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site/fonts
+          if git diff --cached --quiet; then
+            echo "Ingen ændringer."
+          else
+            git commit -m "Skrifter hostet på siden"
+            git pull --rebase
+            git push
+          fi
+
+  # Et push fra GITHUB_TOKEN starter ikke andre workflows, så siden udgives herfra.
+  udgiv:
+    needs: hent
+    uses: ./.github/workflows/morgenavis.yml
