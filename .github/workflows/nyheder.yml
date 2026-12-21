@@ -1,11 +1,12 @@
 name: Hent nyheder
 
-# Henter dagens nyheder og artikeltekster, før Claude skriver avisen kl. 5.35.
-# 02:47 og 03:47 UTC = 3.47 og 4.47 om vinteren, 4.47 og 5.47 om sommeren (dansk tid).
+# Henter dagens nyheder og artikeltekster, før Claude skriver avisen kl. 5.35 dansk tid.
+# 01:47, 02:47 og 03:47 UTC = 2.47, 3.47 og 4.47 om vinteren (3.47, 4.47 og 5.47 om sommeren).
+# Flere kørsler, fordi GitHub kan forsinke planlagte kørsler; den seneste færdige bruges.
 # Resultatet lægges på grenen »nyheder«, som overskrives hver gang.
 on:
   schedule:
-    - cron: "47 2,3 * * *"
+    - cron: "47 1,2,3 * * *"
   workflow_dispatch:
   push:
     branches: [main]

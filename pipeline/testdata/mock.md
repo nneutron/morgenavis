@@ -143,7 +143,7 @@ kicker: Japan · Forsvar
 rubrik: Japan hæver forsvarsbudgettet med 54 procent og får kinesisk protest
 sted: Tokyo
 kilder: n7
-grafik: stablet | Testgrafik: sådan fordeler eksemplet sig | Kun til test af layoutet | Testdata | 61 = flertal
+grafik: stablet | Testgrafik: sådan fordeler eksemplet sig | Kun til test af layoutet | Testdata | 61 = Flertal ved 61
 - Blok A | 64
 - Blok B | 46
 - Øvrige | 10

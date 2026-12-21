@@ -380,13 +380,13 @@ def tjek_opstilling(ordnet: list[dict], design: dict) -> tuple[list[str], list[s
     for s in SEKTIONER:
         n = sum(1 for h in ordnet if h["sektion"] == s)
         if n and not 3 <= n <= 6:
-            adv.append(f"Sektion {s} har {n} historier (skal have 3–6)")
+            adv.append(f"Sektion {s} har {n} {'historie' if n == 1 else 'historier'} (skal have 3–6)")
     n = len(ordnet)
     if not 14 <= n <= 20:
         adv.append(f"Udgaven har {n} historier (skal have 14–20)")
     n4 = sum(1 for h in ordnet if h["niveau"] == "T4")
     if not 4 <= n4 <= 8:
-        adv.append(f"Kort nyt har {n4} notitser (skal have 4–8)")
+        adv.append(f"Kort nyt har {n4} {'notits' if n4 == 1 else 'notitser'} (skal have 4–8)")
     return adv, noter
 
 

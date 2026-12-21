@@ -3,7 +3,7 @@
 
 Resultatet lægges på grenen »nyheder« (overskrives hver dag):
   nyheder.md       Kompakt oversigt, som Claude læser én gang: næste nummer, gårsdagens historier,
-                   brugte navne og alle nyheder fra de seneste 30 timer med korte id'er.
+                   brugte navne og alle nyheder fra det seneste døgn (26 timer) med korte id'er.
   nyheder.json     Id → medie, land, link, titel og tid. byg.py slår kilderne op her.
   tekster/<id>.txt Artiklens tekst, så Claude kan læse kilderne uden at hente dem på nettet.
 
@@ -29,7 +29,9 @@ DATA = ROOT / "site" / "data"
 TZ = ZoneInfo("Europe/Copenhagen")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36")
-VINDUE_TIMER = 30
+# Nogle medier afviser en browser-signatur fra et datacenter, men tillader en ærlig feedlæser.
+UA_LAESER = "Mozilla/5.0 (compatible; Morgenavisen/1.0; +https://nneutron.github.io/morgenavis/)"
+VINDUE_TIMER = 26
 MAKS_PR_FEED = 15
 MIN_TEKST = 600       # kortere tekster regnes ikke som fuld tekst
 MAKS_TEKST = 8000
@@ -60,6 +62,8 @@ def ren(s: str) -> str:
 def hent_feed(feed: dict, graense: datetime) -> tuple[dict, list[dict], str]:
     try:
         r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=25)
+        if r.status_code in (401, 403, 429):
+            r = requests.get(feed["url"], headers={"User-Agent": UA_LAESER}, timeout=25)
         r.raise_for_status()
         p = feedparser.parse(r.content)
     except requests.HTTPError as ex:
@@ -86,6 +90,8 @@ def hent_feed(feed: dict, graense: datetime) -> tuple[dict, list[dict], str]:
 def hent_tekst(url: str) -> str:
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=20)
+        if r.status_code in (401, 403, 429):
+            r = requests.get(url, headers={"User-Agent": UA_LAESER}, timeout=20)
         if r.status_code != 200:
             return ""
         tekst = trafilatura.extract(r.text, url=url, include_comments=False, include_tables=False,

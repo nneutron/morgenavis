@@ -177,7 +177,7 @@ def _fmt(v: float) -> str:
     return f"{v:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def _ombryd(tekst, maks: int) -> list[str]:
+def _ombryd(tekst, maks: int, linjer_maks: int = 9) -> list[str]:
     linjer, cur = [], ""
     for w in str(tekst or "").split():
         if cur and len(cur) + 1 + len(w) > maks:
@@ -187,6 +187,9 @@ def _ombryd(tekst, maks: int) -> list[str]:
             cur = f"{cur} {w}".strip()
     if cur:
         linjer.append(cur)
+    if len(linjer) > linjer_maks:
+        linjer = linjer[:linjer_maks]
+        linjer[-1] = linjer[-1][:maks - 1].rstrip(" ,.;:–") + "…"
     return linjer or [""]
 
 
@@ -216,7 +219,7 @@ def _soejler(g) -> str:
     for p, v, fremhaev in zip(punkter, vals, stjerne):
         etiket = str(p["etiket"]).lstrip("*").strip()
         visning = _visning(p, v)
-        linjer = _ombryd(etiket, 27)[:2]
+        linjer = _ombryd(etiket, 27, 2)
         hoej = 22 if len(linjer) == 1 else 32
         for j, linje in enumerate(linjer):
             dele.append(f'<text x="0" y="{y + 15 + j * 13 - (5 if len(linjer) == 2 else 0)}">{e(linje)}</text>')
@@ -236,7 +239,7 @@ def _tidslinje(g) -> str:
         return ""
     y, raekker = 14, []
     for p in punkter:
-        linjer = _ombryd(p.get("tekst"), 50)[:3]
+        linjer = _ombryd(p.get("tekst"), 50, 3)
         raekker.append((y, p, linjer))
         y += 30 + 13 * (len(linjer) - 1)
     sidst_y, _, sidst_l = raekker[-1]
