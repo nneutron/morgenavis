@@ -16,6 +16,7 @@ import argparse
 import concurrent.futures as cf
 import json
 import re
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -59,11 +60,25 @@ def ren(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+ACCEPT = "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8"
+
+
+def hent(url: str, timeout: int, accept: str = ACCEPT) -> requests.Response:
+    """Henter med browser-signatur; afvises det, prøves igen efter et øjeblik som feedlæser."""
+    try:
+        r = requests.get(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Language": "en,da;q=0.8"},
+                         timeout=timeout)
+        if r.status_code == 200:
+            return r
+    except requests.RequestException:
+        pass
+    time.sleep(2)
+    return requests.get(url, headers={"User-Agent": UA_LAESER, "Accept": accept}, timeout=timeout)
+
+
 def hent_feed(feed: dict, graense: datetime) -> tuple[dict, list[dict], str]:
     try:
-        r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=25)
-        if r.status_code in (401, 403, 429):
-            r = requests.get(feed["url"], headers={"User-Agent": UA_LAESER}, timeout=25)
+        r = hent(feed["url"], 25)
         r.raise_for_status()
         p = feedparser.parse(r.content)
     except requests.HTTPError as ex:
@@ -89,9 +104,7 @@ def hent_feed(feed: dict, graense: datetime) -> tuple[dict, list[dict], str]:
 
 def hent_tekst(url: str) -> str:
     try:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=20)
-        if r.status_code in (401, 403, 429):
-            r = requests.get(url, headers={"User-Agent": UA_LAESER}, timeout=20)
+        r = hent(url, 20, accept="text/html,application/xhtml+xml,*/*;q=0.8")
         if r.status_code != 200:
             return ""
         tekst = trafilatura.extract(r.text, url=url, include_comments=False, include_tables=False,
@@ -121,6 +134,7 @@ def historik(idag: date) -> tuple[dict, list[str]]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ud", required=True, help="mappe til nyheder.md, nyheder.json og tekster/")
+    ap.add_argument("--forrige", help="forrige kørsels mappe; bruges for feeds, der fejler nu")
     args = ap.parse_args()
     ud = Path(args.ud)
     (ud / "tekster").mkdir(parents=True, exist_ok=True)
@@ -133,11 +147,24 @@ def main():
 
     feeds = json.loads((ROOT / "pipeline" / "kilder.json").read_text(encoding="utf-8"))["feeds"]
     graense = nu - timedelta(hours=VINDUE_TIMER)
+    # Forrige kørsel (en time før): dens nyheder bruges for et feed, der fejler nu
+    gamle: dict[tuple, list[dict]] = {}
+    fm = Path(args.forrige) if args.forrige else None
+    if fm and (fm / "nyheder.json").exists():
+        for gid, n in json.loads((fm / "nyheder.json").read_text(encoding="utf-8"))["nyheder"].items():
+            if datetime.fromisoformat(n["tid"]) >= nu - timedelta(hours=VINDUE_TIMER):
+                gamle.setdefault((n["medie"], n["land"], n["omraade"]), []).append(
+                    {**n, "resume": "", "arv": str(fm / "tekster" / f"{gid}.txt")})
+
     fejl, alle = [], []
     with cf.ThreadPoolExecutor(10) as pool:
         for feed, nyh, status in pool.map(lambda f: hent_feed(f, graense), feeds):
+            arv = gamle.get((feed["medie"], feed["land"], feed["omraade"]), []) if not nyh else []
+            if arv:
+                nyh = arv[:MAKS_PR_FEED]
+                status += f"; {len(nyh)} nyheder fra forrige kørsel bruges"
             log(f"{feed['medie']} ({feed['land']}): {status}")
-            if not nyh:
+            if not nyh or arv:
                 fejl.append(f"{feed['medie']} ({feed['land']}): {status}")
             alle.append((feed, nyh))
 
@@ -154,8 +181,14 @@ def main():
     for i, n in enumerate(items, 1):
         n["id"] = f"n{i}"
 
+    def tekst_til(n: dict) -> str:
+        if n.get("arv"):
+            p = Path(n["arv"])
+            return p.read_text(encoding="utf-8").partition("\n\n")[2].strip() if p.exists() else ""
+        return hent_tekst(n["url"])
+
     with cf.ThreadPoolExecutor(12) as pool:
-        tekster = list(pool.map(lambda n: hent_tekst(n["url"]), items))
+        tekster = list(pool.map(tekst_til, items))
     for n, tekst in zip(items, tekster):
         n["tekst"] = len(tekst) >= MIN_TEKST
         tid = datetime.fromisoformat(n["tid"]).astimezone(TZ)
@@ -193,7 +226,7 @@ def main():
             tid = datetime.fromisoformat(n["tid"]).astimezone(TZ)
             linjer.append(f"{n['id']} {tid:%d/%H:%M} {n['titel']}{' ✓' if n['tekst'] else ''}")
     if fejl:
-        linjer += ["", "Kilder uden nyheder i dag: " + "; ".join(fejl)]
+        linjer += ["", "Kilder med problemer i dag: " + "; ".join(fejl)]
     (ud / "nyheder.md").write_text("\n".join(linjer) + "\n", encoding="utf-8")
     log(f"Oversigt: {len(linjer)} linjer, {sum(len(l) for l in linjer)} tegn")
 

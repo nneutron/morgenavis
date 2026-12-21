@@ -35,8 +35,11 @@ jobs:
 
       - run: pip install requests feedparser trafilatura
 
+      - name: Hent forrige kørsel (bruges for et feed, der fejler nu)
+        run: git clone -q --depth 1 -b nyheder "https://github.com/${{ github.repository }}.git" /tmp/forrige || true
+
       - name: Hent nyheder og tekster
-        run: python pipeline/nyheder.py --ud /tmp/nyheder
+        run: python pipeline/nyheder.py --ud /tmp/nyheder --forrige /tmp/forrige
 
       - name: Læg dem på grenen nyheder
         run: |

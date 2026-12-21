@@ -40,7 +40,7 @@ Grafik i `render.py`: søjler, tidslinje, stablet bjælke og fri SVG (renset til
 
 ## Typiske ændringer
 
-- **Kilder:** ret `pipeline/kilder.json`. Et push starter »Hent nyheder«, og loggen viser, hvilke feeds der virker (»Kilder uden nyheder i dag« står også nederst i oversigten).
+- **Kilder:** ret `pipeline/kilder.json`. Et push starter »Hent nyheder«, og loggen viser, hvilke feeds der virker (»Kilder med problemer i dag« står også nederst i oversigten; et feed, der fejler, erstattes af forrige kørsels nyheder fra samme feed).
 - **Regler, tone og format:** ret `CLAUDE.md` (og tjekkene i `byg.py`, hvis det er noget, der kan tjekkes).
 - **Test uden at udgive:** `python3 pipeline/byg.py --mock` skriver en testudgave til `/tmp/morgenavis-test/index.html`.
 - **Ny udgave med det samme:** kør den planlagte opgave på claude.ai. Samme dato erstatter dagens udgave og beholder nummeret.
