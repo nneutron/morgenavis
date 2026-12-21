@@ -263,6 +263,13 @@ def normaliser(raw: dict, d: date, nyheder: dict, brugte_urls: set[str]):
         if h["afsnit"][0].get("maerke"):
             h["afsnit"][0]["maerke"] = None
             noter.append(f"{navn}: første afsnit har aldrig et faktamærke; mærket er fjernet")
+        if h["sted"]:
+            m = re.match(rf"\s*{re.escape(h['sted'])}\s*[–-]\s*", h["afsnit"][0]["tekst"], re.IGNORECASE)
+            if m:
+                h["afsnit"][0]["tekst"] = h["afsnit"][0]["tekst"][m.end():]
+                noter.append(f"{navn}: stednavnet stod også i teksten; det sættes på automatisk og er fjernet")
+        if any("**" in a["tekst"] or a["tekst"].startswith("#") for a in h["afsnit"]):
+            adv.append(f"{navn}: teksten indeholder markdown (** eller #), som ville stå som tegn i avisen")
         if niv == "T4":
             for a in h["afsnit"]:
                 a["maerke"] = None
