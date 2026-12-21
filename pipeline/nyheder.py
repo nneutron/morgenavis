@@ -62,6 +62,8 @@ def hent_feed(feed: dict, graense: datetime) -> tuple[dict, list[dict], str]:
         r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=25)
         r.raise_for_status()
         p = feedparser.parse(r.content)
+    except requests.HTTPError as ex:
+        return feed, [], f"fejl (HTTP {ex.response.status_code})"
     except Exception as ex:  # noqa: BLE001
         return feed, [], f"fejl ({ex.__class__.__name__})"
     ud = []
@@ -105,7 +107,9 @@ def historik(idag: date) -> tuple[dict, list[str]]:
     nf = DATA / "navne.json"
     if nf.exists():
         navne |= set(json.loads(nf.read_text(encoding="utf-8")))
-    return (udgaver[-1] if udgaver else {}), sorted(n for n in navne if n)
+    seneste = [u.get("navn", "") for u in udgaver]                  # i udgivelsesrækkefølge
+    aeldre = sorted(n for n in navne if n and n not in seneste)
+    return (udgaver[-1] if udgaver else {}), aeldre + [n for n in seneste if n]
 
 
 def main():
@@ -127,8 +131,8 @@ def main():
     with cf.ThreadPoolExecutor(10) as pool:
         for feed, nyh, status in pool.map(lambda f: hent_feed(f, graense), feeds):
             log(f"{feed['medie']} ({feed['land']}): {status}")
-            if not nyh and status.startswith("fejl"):
-                fejl.append(f"{feed['medie']} ({feed['land']})")
+            if not nyh:
+                fejl.append(f"{feed['medie']} ({feed['land']}): {status}")
             alle.append((feed, nyh))
 
     # Sortér efter område og kilde, fjern dubletter og det, gårsdagens avis brugte
@@ -165,7 +169,7 @@ def main():
               f"{VINDUE_TIMER} timer (tid = dag/kl.) · ✓ = fuld tekst: python3 pipeline/laes.py id …", ""]
     if forrige:
         linjer.append(f"Næste nummer: {int(forrige.get('nr', 0)) + 1}")
-        linjer.append("Brugte avisnavne (må aldrig genbruges): " + ", ".join(navne))
+        linjer.append("Seneste avisnavne (byg.py afviser alle brugte navne): " + ", ".join(navne[-10:]))
         linjer.append(f"Gårsdagens historier (Nr. {forrige.get('nr')}, må ikke gentages):")
         linjer += [f"- {h.get('kicker', '')}: {h.get('rubrik', '')}" for h in forrige.get("historier", [])]
     else:
@@ -183,7 +187,7 @@ def main():
             tid = datetime.fromisoformat(n["tid"]).astimezone(TZ)
             linjer.append(f"{n['id']} {tid:%d/%H:%M} {n['titel']}{' ✓' if n['tekst'] else ''}")
     if fejl:
-        linjer += ["", "Kilder uden svar i dag: " + ", ".join(fejl)]
+        linjer += ["", "Kilder uden nyheder i dag: " + "; ".join(fejl)]
     (ud / "nyheder.md").write_text("\n".join(linjer) + "\n", encoding="utf-8")
     log(f"Oversigt: {len(linjer)} linjer, {sum(len(l) for l in linjer)} tegn")
 

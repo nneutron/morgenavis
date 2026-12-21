@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161615" media="(prefers-color-scheme: dark)">
+<title>Morgenavisen</title>
+<meta name="description" content="En personlig morgenavis på dansk med dagens vigtigste nyheder fra Norden, Europa og verden.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=UnifrakturMaguntia&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style id="avis-kerne">
+/* ==========================================================================
+   AVIS-KERNE v1.5 · "Den Røde Tråd"
+   Klassisk avisudtryk i New York Times-traditionen med eget nordisk præg.
+   Alt er scopet under .avis (sæt class="avis ..." på <body>).
+   Variation styres med klasser: saet-*, fraktur-*, hoved--*, forside--*, margen-lige
+   ========================================================================== */
+
+/* ---------- 1. Tokens ---------- */
+.avis{
+  /* Farver (lys udgave) */
+  --papir:#FAF8F3;          /* arkets farve: lyst, varmt avispapir */
+  --papir-2:#ECE8DF;        /* bordet bag arket */
+  --blaek:#121212;          /* tryksværte: rubrikker, brødtekst, kraftige streger */
+  --blaek-bloed:#4A4A4A;    /* billedtekst, kildelinje, sekundær tekst */
+  --blaek-svag:#6B6B6B;     /* metadata, kreditering, landenavne */
+  --linje:#D6D1C6;          /* hårstreger: spaltestreger og skillelinjer */
+  --boks:#F2EEE5;           /* baggrund i faktaboks og pladsholdere */
+  --traad:#B3202A;          /* DEN RØDE TRÅD – kun de seks godkendte steder */
+  --link:#2D5F8A;           /* links i kildelinjen */
+  --graf-1:#2D5F8A;         /* grafik: primær serie (blå) */
+  --graf-2:#C08A2E;         /* grafik: sekundær serie (okker) */
+  --graf-3:#8C8C8C;         /* grafik: tertiær serie (grå) */
+  --graf-4:#D9D4C9;         /* grafik: baggrund/rest */
+
+  /* Skrifter. Rubrikskriften er FAST (avisens signatur, som NYT's Cheltenham).
+     Brødtekst udskiftes via saet-*, avisnavnet via fraktur-* */
+  --font-hoved:"UnifrakturMaguntia","UnifrakturCook",serif;
+  --hoved-vaegt:400;
+  --font-rubrik:"Fraunces",Georgia,"Times New Roman",serif;
+  --rubrik-vaegt:700;
+  --rubrik-akser:"SOFT" 50,"WONK" 0;  /* bløde, stumpe seriffer, rank holdning */
+  --font-broed:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-meta:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --broed-str:18px;
+  --broed-lh:1.62;
+
+  /* Mål og luft */
+  --side-max:1280px;
+  --side-pad:clamp(18px,4.2vw,56px);
+  --gh:clamp(14px,1.75vw,22px);      /* HALVT spaltemellemrum: luft på hver side af spaltestregen */
+  --raekke:clamp(28px,3.4vw,44px);   /* lodret luft mellem rækker */
+
+  margin:0;
+  background:var(--papir-2);
+  color:var(--blaek);
+  font-family:var(--font-broed);
+  font-size:var(--broed-str);
+  line-height:var(--broed-lh);
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  -webkit-text-size-adjust:100%;
+  text-rendering:optimizeLegibility;
+}
+.avis *,.avis *::before,.avis *::after{box-sizing:border-box}
+
+/* Nattryk: automatisk mørk udgave når telefonen/computeren er i mørk tilstand */
+@media (prefers-color-scheme:dark){
+  .avis{
+    --papir:#161615; --papir-2:#0D0D0C; --blaek:#ECE9E2; --blaek-bloed:#BDB9B0; --blaek-svag:#938F87;
+    --linje:#36342F; --boks:#201F1C; --traad:#E2545B; --link:#8DB8DE;
+    --graf-1:#7FAED6; --graf-2:#D9A957; --graf-3:#8F8C86; --graf-4:#3A3833;
+  }
+}
+
+/* ---------- 2. Godkendte brødtekstsæt (vælg ét pr. udgave). Rubrikken er altid Fraunces ---------- */
+.saet-redaktion{--font-broed:"Source Serif 4",Georgia,serif;--broed-str:18px;--broed-lh:1.62}
+.saet-caslon{--font-broed:"Newsreader",Georgia,serif;--broed-str:18.5px;--broed-lh:1.6}
+.saet-arkiv{--font-broed:"Libre Baskerville",Georgia,serif;--broed-str:16.5px;--broed-lh:1.72}
+.saet-soendag{--font-broed:"EB Garamond",Georgia,serif;--broed-str:20px;--broed-lh:1.55}
+
+/* Rubrikskriftens faste indstilling: gælder alle steder, Fraunces bruges */
+.rubrik,.sektion__navn,.hoved__motto,.oere .citat-oere,.datoboks__dag,.citat{
+  font-variation-settings:var(--rubrik-akser);font-optical-sizing:auto;font-feature-settings:"kern","liga","lnum" 0}
+
+/* ---------- 3. Godkendte frakturskrifter til avishovedet (vælg én) ---------- */
+.fraktur-maguntia{--font-hoved:"UnifrakturMaguntia",serif;--hoved-vaegt:400}
+.fraktur-cook{--font-hoved:"UnifrakturCook",serif;--hoved-vaegt:700}
+
+/* ---------- 4. Grundelementer ---------- */
+.ark{max-width:var(--side-max);margin:0 auto;background:var(--papir);padding:26px var(--side-pad) 56px;
+  box-shadow:0 0 0 1px var(--linje),0 18px 50px -28px rgba(0,0,0,.25)}
+.avis p{margin:0 0 .78em;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.avis a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--linje)}
+.avis a:hover{text-decoration-color:currentColor}
+.avis img{display:block;max-width:100%}
+.avis h1,.avis h2,.avis h3,.avis h4{margin:0;font-weight:inherit}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 5. Avishovedet ---------- */
+.hoved{margin:0}
+.hoved__top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:var(--gh);padding:2px 0 12px}
+.hoved__navn{grid-column:2;font-family:var(--font-hoved);font-weight:var(--hoved-vaegt);font-size:clamp(42px,7.4vw,100px);
+  line-height:1.04;letter-spacing:.005em;text-align:center;color:var(--blaek);text-wrap:balance}
+.hoved__motto{font-family:var(--font-rubrik);font-style:italic;font-size:15px;line-height:1.3;color:var(--blaek-bloed);text-align:center;margin:6px 0 0}
+.oere{max-width:178px;border:1px solid var(--blaek);padding:8px 10px 7px;font-family:var(--font-meta);font-size:10.5px;line-height:1.4;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--blaek-bloed)}
+.oere--v{grid-column:1;justify-self:start;text-align:left}
+.oere--h{grid-column:3;justify-self:end;text-align:right}
+.oere .citat-oere{display:block;font-family:var(--font-rubrik);font-style:italic;font-size:15px;line-height:1.25;letter-spacing:0;text-transform:none;color:var(--blaek)}
+.oere b{color:var(--blaek);font-weight:800}
+.datolinje{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:4px 18px;
+  border-top:1px solid var(--blaek);border-bottom:3px solid var(--blaek);padding:7px 0 6px;
+  font-family:var(--font-meta);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blaek-bloed)}
+.datolinje > :first-child{justify-self:start}
+.datolinje > :nth-child(2){justify-self:center;font-weight:700;color:var(--blaek)}
+.datolinje > :last-child{justify-self:end;text-align:right}
+.traad{height:2px;background:var(--traad);margin-top:3px}
+
+/* H2 · Rent: ingen ører, motto under navnet */
+.hoved--rent .hoved__top{grid-template-columns:1fr}
+.hoved--rent .hoved__navn{grid-column:1}
+.hoved--rent .oere{display:none}
+/* H3 · Venstrestillet med datoboks */
+.hoved--venstre .hoved__top{grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.hoved--venstre .hoved__navn{grid-column:1;text-align:left}
+.hoved--venstre .hoved__motto{text-align:left}
+.datoboks{grid-column:2;text-align:right;border-left:1px solid var(--linje);padding-left:var(--gh);font-family:var(--font-meta);
+  text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;color:var(--blaek-bloed)}
+.datoboks__dag{display:block;font-family:var(--font-rubrik);font-weight:var(--rubrik-vaegt);font-size:34px;line-height:1;letter-spacing:0;text-transform:none;color:var(--blaek);margin-bottom:4px}
+/* H4 · Kompakt: mindre navn, ingen ører */
+.hoved--kompakt .hoved__navn{font-size:clamp(36px,5.2vw,66px)}
+.hoved--kompakt .oere{display:none}
+.hoved--kompakt .hoved__top{grid-template-columns:1fr;padding-bottom:8px}
+.hoved--kompakt .hoved__navn{grid-column:1}
+
+/* Indholdsstrimmel under avishovedet */
+.indhold{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 22px;padding:9px 0 10px;border-bottom:1px solid var(--linje);
+  font-family:var(--font-meta);font-size:12.5px;color:var(--blaek-bloed)}
+.indhold b{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blaek)}
+.indhold a{text-decoration:none;font-weight:600;color:var(--blaek)}
+.indhold a:hover{text-decoration:underline}
+.indhold .antal{font-weight:400;color:var(--blaek-svag)}
+
+/* ---------- 6. Gitter med spaltestreger (12 kolonner) ---------- */
+.gitter{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin-inline:calc(var(--gh) * -1);clip-path:inset(0 var(--gh))}
+.gitter > *{min-width:0;padding-inline:var(--gh);border-left:1px solid var(--linje)}
+.gitter + .gitter{margin-top:var(--raekke);padding-top:var(--raekke);border-top:1px solid var(--linje)}
+.s-3{grid-column:span 3}.s-4{grid-column:span 4}.s-5{grid-column:span 5}.s-6{grid-column:span 6}
+.s-7{grid-column:span 7}.s-8{grid-column:span 8}.s-9{grid-column:span 9}.s-12{grid-column:span 12}
+
+/* ---------- 7. Forsideskabeloner ---------- */
+.forside{margin-top:24px}
+/* A · Klassisk: tophistorie 8 kol. til venstre, anden historie + kort nyt til højre */
+.forside--a > .omr-top{grid-column:1/9;grid-row:1/3}
+.forside--a > .omr-side{grid-column:9/13;grid-row:1}
+.forside--a > .omr-rail{grid-column:9/13;grid-row:2;margin-top:28px}
+/* B · Banner: rubrik over hele bredden, kort nyt som vandret bånd */
+.forside--b > .omr-top{grid-column:1/13;grid-row:1}
+.forside--b > .omr-rail{grid-column:1/13;grid-row:2;margin-top:var(--raekke)}
+/* C · Midterakse: tophistorien i midten, flankeret på begge sider */
+.forside--c > .omr-side{grid-column:1/4;grid-row:1}
+.forside--c > .omr-top{grid-column:4/10;grid-row:1}
+.forside--c > .omr-rail{grid-column:10/13;grid-row:1}
+/* D · Spejlet: tophistorie 8 kol. til højre */
+.forside--d > .omr-side{grid-column:1/5;grid-row:1}
+.forside--d > .omr-rail{grid-column:1/5;grid-row:2;margin-top:28px}
+.forside--d > .omr-top{grid-column:5/13;grid-row:1/3}
+/* E · Tvilling: to lige store tophistorier, kort nyt som vandret bånd */
+.forside--e > .omr-top{grid-column:1/7;grid-row:1}
+.forside--e > .omr-top2{grid-column:7/13;grid-row:1}
+.forside--e > .omr-rail{grid-column:1/13;grid-row:2;margin-top:var(--raekke)}
+/* F · Bredformat: tekst venstre + stort foto højre, derunder to felter */
+.forside--f > .omr-top{grid-column:1/13;grid-row:1}
+.forside--f > .omr-side{grid-column:1/7;grid-row:2;margin-top:var(--raekke);border-top:2px solid var(--blaek);padding-top:14px}
+.forside--f > .omr-rail{grid-column:7/13;grid-row:2;margin-top:var(--raekke)}
+
+/* Intern opdeling i tophistorien */
+.top-delt{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 calc(var(--gh) * 2);align-items:start}
+.top-delt--omvendt{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.top-delt--omvendt > .billede,.top-delt--omvendt > .grafik{order:2}
+
+/* ---------- 8. Sektioner ---------- */
+.sektion{margin-top:calc(var(--raekke) * 1.4)}
+.sektion__hoved{display:flex;align-items:center;gap:14px;border-top:1px solid var(--blaek);border-bottom:1px solid var(--linje);padding:11px 0 10px;margin-bottom:26px}
+.sektion__hoved::before{content:"";flex:none;width:36px;height:3px;background:var(--traad)}
+.sektion__navn{font-family:var(--font-rubrik);font-weight:var(--rubrik-vaegt);font-size:clamp(24px,2.4vw,31px);line-height:1;letter-spacing:-.005em}
+.sektion__info{margin-left:auto;font-family:var(--font-meta);font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--blaek-svag);text-align:right}
+
+/* ---------- 9. Artiklens dele ---------- */
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 6px;font-family:var(--font-meta);font-size:11.5px;font-weight:700;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--blaek-bloed);line-height:1.3}
+.overset{display:inline-flex;align-items:center;gap:6px;color:var(--traad)}
+.overset::before{content:"";width:7px;height:7px;background:var(--traad)}
+.rubrik{font-family:var(--font-rubrik);font-weight:var(--rubrik-vaegt);line-height:1.1;letter-spacing:-.01em;margin:0 0 14px;color:var(--blaek);text-wrap:balance}
+.rubrik--banner{font-size:clamp(34px,5.6vw,74px);line-height:1.02;letter-spacing:-.016em;margin-bottom:20px}
+.rubrik--t1{font-size:clamp(32px,4.5vw,60px);line-height:1.04;letter-spacing:-.012em;margin-bottom:18px}
+.rubrik--t2{font-size:clamp(25px,2.6vw,34px);line-height:1.1}
+.rubrik--t3{font-size:clamp(21px,1.9vw,25px);line-height:1.16;margin-bottom:10px}
+.rubrik--t4{font-size:17px;line-height:1.25;letter-spacing:0;margin:0 0 4px}
+.rubrik--centreret{text-align:center}
+.sted{font-family:var(--font-meta);font-weight:700;font-size:.7em;letter-spacing:.08em;text-transform:uppercase}
+.spalter-2{column-count:2;column-gap:calc(var(--gh) * 2);column-rule:1px solid var(--linje)}
+.spalter-3{column-count:3;column-gap:calc(var(--gh) * 2);column-rule:1px solid var(--linje)}
+.spalter-2 > :first-child,.spalter-3 > :first-child{margin-top:0}
+.slut::after{content:"";display:inline-block;width:.5em;height:.5em;margin-left:.35em;background:var(--traad)}
+.margen-lige .spalter-2 p,.margen-lige .spalter-3 p{text-align:justify}
+
+/* Faktamærker: ● bekræftet · ◐ parternes udlægning · ○ uvist */
+.maerke{display:inline-flex;align-items:center;gap:.4em;margin-right:.55em;font-family:var(--font-meta);font-size:10.5px;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;vertical-align:.1em;line-height:1}
+.maerke::before{content:"";width:.95em;height:.95em;border-radius:50%;border:1.5px solid currentColor;flex:none}
+.maerke--bekraeftet{color:var(--blaek)}
+.maerke--bekraeftet::before{background:currentColor}
+.maerke--paastand{color:var(--blaek-bloed)}
+.maerke--paastand::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.maerke--uvist{color:var(--blaek-svag)}
+
+/* Faktaboks – KUN ved tophistorien eller en helt stor historie */
+.faktaboks{background:var(--boks);border-top:3px solid var(--traad);padding:15px 18px 12px;margin:4px 0 20px;break-inside:avoid;font-size:.88em;line-height:1.5}
+.faktaboks__titel{font-family:var(--font-meta);font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin:0 0 8px;color:var(--blaek)}
+.faktaboks ol,.faktaboks ul{margin:0;padding-left:1.15em}
+.faktaboks li{margin:0 0 .4em}
+
+/* Citat – højst ét pr. udgave, kun i T1/T2 */
+.citat{margin:8px 0 20px;padding:14px 0 12px;border-top:1px solid var(--blaek);border-bottom:1px solid var(--linje);break-inside:avoid;
+  font-family:var(--font-rubrik);font-style:italic;font-size:clamp(20px,1.9vw,24px);line-height:1.28}
+.citat p{margin:0}
+.citat cite{display:block;margin-top:8px;font-family:var(--font-meta);font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blaek-svag)}
+
+/* Billeder */
+.billede{margin:0 0 18px}
+.billede img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--boks)}
+.billede--bred img{aspect-ratio:16/9}
+.billede--portraet img{aspect-ratio:4/5}
+.billede figcaption{margin-top:8px;font-family:var(--font-broed);font-size:14px;line-height:1.45;color:var(--blaek-bloed)}
+.kredit{margin-left:.35em;font-family:var(--font-meta);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--blaek-svag);white-space:nowrap}
+.billede.mangler{display:none}
+
+/* Grafik (egen SVG) */
+.grafik{margin:0 0 20px;padding:12px 0 10px;border-top:1px solid var(--blaek);border-bottom:1px solid var(--linje);break-inside:avoid}
+.grafik__titel{font-family:var(--font-meta);font-size:14px;font-weight:700;line-height:1.3;margin:0 0 2px;color:var(--blaek)}
+.grafik__note{font-family:var(--font-meta);font-size:12px;line-height:1.4;color:var(--blaek-svag);margin:0 0 10px}
+.grafik svg{display:block;width:100%;height:auto;overflow:visible}
+.grafik svg text{font-family:var(--font-meta);font-size:11px;fill:var(--blaek-bloed)}
+.grafik svg .vaerdi{font-weight:700;fill:var(--blaek)}
+.grafik .kredit{display:block;margin:8px 0 0}
+
+/* ---------- 9b. Tegninger: håndtegnede skitser i SVG (v1.4) ---------- */
+.avis{--tegn-streg:var(--blaek);--tegn-hvid:var(--papir);--tegn-graa:#B9BDC1;--tegn-blaa:#3B95CC;--tegn-roed:#C2473F;--tegn-okker:#D9A441;--tegn-groen:#7FA36B;--tegn-moerk:#3B3A44}
+@media (prefers-color-scheme:dark){.avis{--tegn-graa:#6F7377;--tegn-blaa:#4FA6DA;--tegn-roed:#C95A52;--tegn-okker:#C9973C;--tegn-groen:#6E9160;--tegn-moerk:#2B2A31}}
+.tegning{margin:6px 0 18px;break-inside:avoid}
+.tegning svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto;overflow:visible}
+.tegning--lille svg{max-width:300px}
+.tegning--vignet svg{max-width:140px}
+.tegning .streg{fill:none;stroke:var(--tegn-streg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.tegning .f-graa{fill:var(--tegn-graa)}.tegning .f-blaa{fill:var(--tegn-blaa)}.tegning .f-roed{fill:var(--tegn-roed)}
+.tegning .f-okker{fill:var(--tegn-okker)}.tegning .f-groen{fill:var(--tegn-groen)}.tegning .f-moerk{fill:var(--tegn-moerk)}.tegning .f-hvid{fill:var(--tegn-hvid)}
+.tegning .vand{fill:none;stroke:var(--tegn-blaa);stroke-width:4.5;stroke-linecap:round}
+.tegning figcaption{margin-top:6px;font-family:var(--font-broed);font-size:14px;line-height:1.45;color:var(--blaek-bloed)}
+
+/* Kildelinje – under HVER historie */
+.kilder{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--linje);font-family:var(--font-meta);font-size:12.5px;line-height:1.55;color:var(--blaek-bloed);hyphens:manual}
+.kilder b{margin-right:.55em;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blaek)}
+.kilder a{color:var(--link);text-decoration-color:color-mix(in srgb,var(--link) 35%,transparent)}
+.kilder a:hover{text-decoration-color:var(--link)}
+.kilder .land{color:var(--blaek-svag)}
+
+/* ---------- 10. Kort nyt ---------- */
+.kortnyt__titel{font-family:var(--font-meta);font-size:11.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;border-top:2px solid var(--blaek);padding-top:9px;margin:0 0 14px}
+.notits{padding:0 0 14px;margin:0 0 14px;border-bottom:1px solid var(--linje);font-size:.88em;line-height:1.5}
+.notits:last-child{border-bottom:0;margin-bottom:0}
+.notits p{margin:0}
+.notits .kilder{border:0;padding:0;margin-top:5px;font-size:11.5px}
+.kortnyt--vandret .kortnyt__liste{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-inline:calc(var(--gh) * -1);clip-path:inset(0 var(--gh))}
+.kortnyt--vandret .notits{padding:0 var(--gh);margin:0;border-bottom:0;border-left:1px solid var(--linje)}
+.kortnyt--to-spalter .kortnyt__liste{column-count:2;column-gap:calc(var(--gh) * 2);column-rule:1px solid var(--linje)}
+.kortnyt--to-spalter .notits{break-inside:avoid}
+
+/* ---------- 11. Kolofon ---------- */
+.kolofon{margin-top:calc(var(--raekke) * 1.6);border-top:3px solid var(--blaek);text-align:center;font-family:var(--font-meta);font-size:12.5px;line-height:1.6;color:var(--blaek-bloed)}
+.kolofon .traad{margin:3px 0 20px}
+.kolofon__navn{font-family:var(--font-hoved);font-weight:var(--hoved-vaegt);font-size:34px;line-height:1.05;color:var(--blaek);margin:0 0 8px}
+.kolofon p{margin:0 0 6px;hyphens:manual}
+.kolofon .maerke{margin:0 .5em}
+
+/* ---------- 12. Tablet (760–1099 px) ---------- */
+@media (max-width:1099px){
+  .forside > .omr-top,.forside > .omr-top2{grid-column:1/-1;grid-row:auto}
+  .forside > .omr-side{grid-column:1/7;grid-row:auto;margin-top:var(--raekke);border-top:2px solid var(--blaek);padding-top:14px}
+  .forside > .omr-rail{grid-column:7/13;grid-row:auto;margin-top:var(--raekke)}
+  .forside--e > .omr-top2{margin-top:var(--raekke);border-top:1px solid var(--linje);padding-top:var(--raekke)}
+  .forside--b > .omr-rail,.forside--e > .omr-rail{grid-column:1/-1}
+  .gitter > .s-4,.gitter > .s-5,.gitter > .s-7,.gitter > .s-8,.gitter > .s-9,.gitter > .s-12{grid-column:span 12}
+  .gitter > .s-3,.gitter > .s-6{grid-column:span 6}
+  .gitter:not(.forside) > * + *{margin-top:26px;padding-top:22px;border-top:1px solid var(--linje)}
+  .gitter:not(.forside) > .s-6:nth-child(2),.gitter:not(.forside) > .s-3:nth-child(2){margin-top:0;padding-top:0;border-top:0}
+  .spalter-3{column-count:2}
+  .kortnyt--vandret .kortnyt__liste{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+  .top-delt,.top-delt--omvendt{grid-template-columns:1fr}
+  .top-delt--omvendt > .billede,.top-delt--omvendt > .grafik{order:0}
+}
+
+/* ---------- 13. Mobil (under 760 px) ---------- */
+@media (max-width:759px){
+  .avis{--broed-str:17.5px}
+  .avis.saet-arkiv{--broed-str:16px}
+  .avis.saet-soendag{--broed-str:19px}
+  .ark{padding-top:16px;box-shadow:none}
+  .hoved__top,.hoved--venstre .hoved__top{grid-template-columns:1fr;gap:8px}
+  .hoved__navn,.hoved--venstre .hoved__navn{grid-column:1;text-align:center}
+  .hoved--venstre .hoved__motto{text-align:center}
+  .oere{display:none}
+  .datoboks{grid-column:1;text-align:center;border-left:0;padding-left:0}
+  .datoboks__dag{display:inline;font-size:20px;margin-right:8px}
+  .datolinje{grid-template-columns:1fr;justify-items:center;text-align:center;font-size:10.5px;gap:2px}
+  .datolinje > *{justify-self:center !important;text-align:center !important}
+  .datolinje > :nth-child(2){order:-1}
+  .indhold{justify-content:flex-start;gap:4px 16px}
+  .gitter,.kortnyt--vandret .kortnyt__liste{display:block;margin-inline:0;clip-path:none}
+  .gitter > *,.kortnyt--vandret .notits{padding-inline:0;border-left:0}
+  .gitter > * + *,.gitter:not(.forside) > .s-6:nth-child(2),.gitter:not(.forside) > .s-3:nth-child(2){margin-top:28px;padding-top:22px;border-top:1px solid var(--linje)}
+  .forside > .omr-side{border-top:2px solid var(--blaek);padding-top:14px}
+  .forside > .omr-rail,.gitter > .kortnyt{border-top:0;padding-top:0}
+  .kortnyt--vandret .notits{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--linje)}
+  .kortnyt--vandret .notits:last-child{border-bottom:0}
+  .spalter-2,.spalter-3,.kortnyt--to-spalter .kortnyt__liste{column-count:1}
+  .margen-lige .spalter-2 p,.margen-lige .spalter-3 p{text-align:left}
+  .sektion__hoved{flex-wrap:wrap}
+  .sektion__info{flex-basis:100%;margin-left:50px;text-align:left}
+}
+
+/* ---------- 14. Print ---------- */
+@media print{
+  .avis{background:#fff}
+  .ark{box-shadow:none;max-width:none;padding:0}
+  .kilder a{color:inherit}
+}
+</style>
+<style id="laeseoplevelse">
+html{scroll-behavior:smooth;touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ark{overflow-x:clip}
+.sektion,.kortnyt{scroll-margin-top:12px}
+@media (pointer:coarse){.indhold a{padding:10px 0;margin:-10px 0}}
+</style>
+</head>
+<body class="avis saet-redaktion fraktur-maguntia">
+<div class="ark">
+<header class="hoved hoved--rent"><div class="hoved__top"><div><h1 class="hoved__navn">Morgenavisen</h1><p class="hoved__motto">Verden set fra Norden</p></div></div>
+<div class="datolinje"><span>Årg. I</span><span>København</span><span>Ny adresse</span></div><div class="traad"></div></header>
+<main>
+<section class="sektion"><header class="sektion__hoved"><h2 class="sektion__navn">Avisen er flyttet hertil</h2></header>
+<p>Den første udgave på denne adresse udkommer tirsdag den 22. december om morgenen. Herefter kommer en ny udgave hver morgen, og alle tidligere udgaver samles i arkivet.</p>
+</section>
+</main>
+<footer class="kolofon"><div class="traad"></div><p class="kolofon__navn">Morgenavisen</p><p>Årgang I</p></footer>
+</div>
+</body>
+</html>

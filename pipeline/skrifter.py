@@ -69,14 +69,25 @@ def main():
         for subset, krop in BLOK.findall(css):
             if subset not in SUBSETS:
                 continue
-            url = re.search(r"url\((https://[^)]+\.woff2)\)", krop).group(1)
+            # Google giver enten .../navn.woff2 eller .../l/font?kit=... (når en vægt skal skæres til)
+            m = re.search(r"url\((https://[^)]+)\)\s*format\(['\"]?woff2", krop)
+            if not m:
+                print(f"  springer {subset} over: ingen woff2-fil i svaret")
+                continue
+            url = m.group(1)
             familie = felt("font-family", krop).strip("'\"")
             stil = felt("font-style", krop)
             vaegt = felt("font-weight", krop)
             fil = f"{noegle}-{stil}-{vaegt.replace(' ', '-')}-{subset}.woff2"
-            (UD / fil).write_bytes(requests.get(url, headers={"User-Agent": UA}, timeout=60).content)
+            data = requests.get(url, headers={"User-Agent": UA}, timeout=60).content
+            if data[:4] != b"wOF2":
+                print(f"  springer {fil} over: svaret er ikke en woff2-fil")
+                continue
+            (UD / fil).write_bytes(data)
             filer.append({"familie": familie, "stil": stil, "vaegt": vaegt, "subset": subset, "fil": fil,
                           "unicode": felt("unicode-range", krop), "stretch": felt("font-stretch", krop)})
+        if not any(f["subset"] == "latin" for f in filer):
+            raise SystemExit(f"Ingen latin-fil for {noegle}; siden bruger fortsat Google Fonts")
         manifest["familier"][noegle] = filer
         print(f"  {len(filer)} filer")
     (UD / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")

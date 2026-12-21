@@ -5,13 +5,13 @@
    "medie": "Yle",
    "land": "Finland",
    "omraade": "norden",
-   "url": "https://yle.fi/rss/uutiset/news"
+   "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
   },
   {
    "medie": "Yle",
    "land": "Finland",
    "omraade": "norden",
-   "url": "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_NEWS.rss"
+   "url": "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
   },
   {
    "medie": "ERR",
@@ -62,28 +62,22 @@
    "url": "https://www.ruv.is/rss/english"
   },
   {
-   "medie": "High North News",
-   "land": "Norge",
-   "omraade": "norden",
-   "url": "https://www.highnorthnews.com/en/rss.xml"
-  },
-  {
    "medie": "The Barents Observer",
    "land": "Norge",
    "omraade": "norden",
-   "url": "https://www.thebarentsobserver.com/feed"
-  },
-  {
-   "medie": "KNR",
-   "land": "Grønland",
-   "omraade": "norden",
-   "url": "https://knr.gl/da/rss.xml"
+   "url": "https://www.thebarentsobserver.com/?lab_viewport=rss"
   },
   {
    "medie": "Notes from Poland",
    "land": "Polen",
    "omraade": "europa",
    "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+   "medie": "Polsat News",
+   "land": "Polen",
+   "omraade": "europa",
+   "url": "https://www.polsatnews.pl/rss/wszystkie.xml"
   },
   {
    "medie": "NL Times",
@@ -96,12 +90,6 @@
    "land": "Holland",
    "omraade": "europa",
    "url": "https://www.dutchnews.nl/feed/"
-  },
-  {
-   "medie": "The Brussels Times",
-   "land": "Belgien",
-   "omraade": "europa",
-   "url": "https://www.brusselstimes.com/feed"
   },
   {
    "medie": "The Local",
@@ -161,7 +149,7 @@
    "medie": "Kyiv Independent",
    "land": "Ukraine",
    "omraade": "europa",
-   "url": "https://kyivindependent.com/rss/"
+   "url": "https://kyivindependent.com/news-archive/rss/"
   },
   {
    "medie": "Meduza",
@@ -204,18 +192,6 @@
    "land": "Canada",
    "omraade": "verden",
    "url": "https://www.cbc.ca/webfeed/rss/rss-world"
-  },
-  {
-   "medie": "Arab News",
-   "land": "Saudi-Arabien",
-   "omraade": "verden",
-   "url": "https://www.arabnews.com/rss.xml"
-  },
-  {
-   "medie": "The Times of Israel",
-   "land": "Israel",
-   "omraade": "verden",
-   "url": "https://www.timesofisrael.com/feed/"
   },
   {
    "medie": "The Hindu",

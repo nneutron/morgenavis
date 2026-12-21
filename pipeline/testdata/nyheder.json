@@ -1,0 +1,105 @@
+{
+"dato": "2026-12-22",
+"hentet": "2026-12-22T04:47+01:00",
+"nyheder": {
+"n1": {
+"medie": "AP via PBS",
+"land": "USA",
+"omraade": "verden",
+"url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n2": {
+"medie": "Euronews",
+"land": "Frankrig",
+"omraade": "verden",
+"url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n3": {
+"medie": "Euronews",
+"land": "Frankrig",
+"omraade": "verden",
+"url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n4": {
+"medie": "Al Jazeera",
+"land": "Qatar",
+"omraade": "verden",
+"url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n5": {
+"medie": "DW",
+"land": "Tyskland",
+"omraade": "verden",
+"url": "https://www.dw.com/",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n6": {
+"medie": "The Local",
+"land": "Sverige",
+"omraade": "verden",
+"url": "https://www.thelocal.se/",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n7": {
+"medie": "Euronews",
+"land": "Frankrig",
+"omraade": "verden",
+"url": "https://www.euronews.com/",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n8": {
+"medie": "NewsinEnglish.no",
+"land": "Norge",
+"omraade": "norden",
+"url": "https://www.newsinenglish.no/2026/12/20/strategic-iron-mine-near-norways-russian-border-may-reopen/",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n9": {
+"medie": "ERR",
+"land": "Estland",
+"omraade": "norden",
+"url": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n10": {
+"medie": "Yle",
+"land": "Finland",
+"omraade": "norden",
+"url": "https://yle.fi/a/74-20263065",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+},
+"n11": {
+"medie": "Notes from Poland",
+"land": "Polen",
+"omraade": "europa",
+"url": "https://notesfrompoland.com/",
+"titel": "(testdata)",
+"tid": "2026-12-21T08:00:00+00:00",
+"tekst": true
+}
+}
+}
