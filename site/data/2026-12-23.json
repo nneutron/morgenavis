@@ -1,0 +1,890 @@
+{
+ "nr": 50,
+ "dato": "2026-12-23",
+ "navn": "Dnipro-Tidende",
+ "design": {
+  "forside": "B",
+  "hoved": "H4",
+  "fraktur": "cook",
+  "saet": "arkiv",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M3",
+    "M3"
+   ],
+   "europa": [
+    "M1",
+    "M2"
+   ],
+   "verden": [
+    "M3",
+    "M1"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "48 timer skal hver af de tre våbenhviler i Ukraine vare",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Rusland rammer Kyiv og Zaporizjzja kort før aftalt julevåbenhvile",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland angreb tirsdag aften Ukraines hovedstad med missiler, kort før den første af tre aftalte våbenhviler skal begynde. Mindst én person blev dræbt og 14 såret i Kyiv, oplyser byens myndigheder. Samme dag blev seks mennesker dræbt i storbyen Zaporizjzja i syd."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "I Kyiv blev boligblokke og flere forsyningsanlæg ramt. Journalister fra Kyiv Independent melder om afbrudt strøm, varme og vand i flere bydele, også i centrum. En etageejendom på ni etager brød i brand."
+    },
+    {
+     "maerke": null,
+     "tekst": "Angrebet på Zaporizjzja varede ifølge den ukrainske redningstjeneste næsten tre timer. To af de seks døde blev dræbt, da et supermarked blev ramt, siger de lokale myndigheder. Næsten 60.000 husstande mistede strømmen. Moskva har ikke kommenteret angrebet, skriver BBC."
+    },
+    {
+     "maerke": null,
+     "tekst": "Byen ligger på begge sider af floden Dnipro og godt 20 kilometer fra fronten. To af dens tre broer er allerede ude af drift. Myndighederne forbereder derfor, at byen kan komme til at fungere som to adskilte halvdele med hver sin kollektive trafik."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "»Fjenden vil skabe to Zaporizjzja'er«, siger præsident Volodymyr Zelenskyj. Han mener, at Ruslands mål er at ødelægge alle broerne. Omkring 60 mennesker er ifølge de lokale myndigheder dræbt i byen og regionen siden begyndelsen af december."
+    },
+    {
+     "maerke": null,
+     "tekst": "Også Ukraine går efter broer. Ti droner ramte en bro mellem Krim og det besatte fastland, siger regionens russiskindsatte leder, Vladimir Saldo. Trafikken blev indstillet. Zelenskyj oplyste desuden, at Ukraine for første gang med held har brugt et ballistisk missil af egen produktion, FP-7, mod et russisk militært mål. Ifølge producenten kan det nå op til 250 kilometer."
+    },
+    {
+     "maerke": null,
+     "tekst": "De tre våbenhviler kan tilsammen blive den længste pause siden invasionen for næsten fem år siden. Forventningerne er dog lave. Tysklands kansler, Friedrich Merz, siger, at Rusland kan bruge dagene til at hente nye styrker frem. Zelenskyj har drøftet en forlængelse efter den 8. januar med USA's præsident, Donald Trump. Kreml har svaret mere tøvende."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om pauserne holder. Under årets tidligere våbenhviler standsede kampene aldrig helt, og begge sider beskyldte hinanden for brud. Kilderne er heller ikke enige om det præcise tidspunkt for starten. BBC skriver, at den første begynder onsdag aften, mens andre blot angiver den 24. december."
+    }
+   ],
+   "faktaboks": {
+    "titel": "De tre våbenhviler",
+    "punkter": [
+     "USA har mæglet aftalen mellem Rusland og Ukraine",
+     "Hver pause skal vare 48 timer",
+     "Den gælder jul, nytår og den ortodokse jul i januar",
+     "Rusland har også sagt ja til at standse angreb med langtrækkende våben"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Alle pauser i krigen har været korte i 2026",
+    "note": "Aftalte våbenhviler i 2026 og begyndelsen af 2027",
+    "kilder": "DW",
+    "punkter": [
+     {
+      "etiket": "April 2026",
+      "tekst": "Tre dage i påsken",
+      "vaerdi": "Tre dage i påsken"
+     },
+     {
+      "etiket": "Maj 2026",
+      "tekst": "To dage, da Rusland fejrer sejren over Nazityskland",
+      "vaerdi": "To dage, da Rusland fejrer sejren over Nazityskland"
+     },
+     {
+      "etiket": "Okt. 2026",
+      "tekst": "Lokal pause i Oleshky giver hundreder af civile lov at komme ud",
+      "vaerdi": "Lokal pause i Oleshky giver hundreder af civile lov at komme ud"
+     },
+     {
+      "etiket": "24.–26. dec.",
+      "tekst": "Julevåbenhvile",
+      "vaerdi": "Julevåbenhvile"
+     },
+     {
+      "etiket": "31. dec.–2. jan.",
+      "tekst": "Nytårsvåbenhvile",
+      "vaerdi": "Nytårsvåbenhvile"
+     },
+     {
+      "etiket": "6.–8. jan.",
+      "tekst": "Våbenhvile i den ortodokse jul",
+      "vaerdi": "Våbenhvile i den ortodokse jul"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Rumænien: Nato sender udstyr mod droner",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Nato-lande har de seneste to uger sendt Rumænien udstyr, der kan opfange og forstyrre droner. Det siger en kilde til Reuters. Udstyret ventes klar i januar. Ifølge Reuters er 18 skibe blevet angrebet ud for Rumænien og Bulgarien siden oktober. Præsident Nicușor Dan siger, at Rusland står bag de seneste angreb, men udenrigsministeriet anklager ikke Rusland direkte."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Nordirland: Budgetaftale bryder dødvandet",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Nordirlands ledere har sagt ja til den britiske regerings tilbud om 1,5 milliarder pund ekstra over tre år. Det bryder flere måneders strid om budgettet. Til gengæld skal det nordirske selvstyre vedtage et toårigt budget. Ministrene har dog bedt om mere tid til at fordele pengene i det andet år."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Grækenland: Krav om Mitsotakis' afgang",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Flere oppositionsledere kræver, at premierminister Kyriakos Mitsotakis går af. Det sker, efter at nye beviser i en retssag i Athen har forbundet landets efterretningstjeneste med køb og brug af ulovlige spionprogrammer. Socialistpartiet Pasok vil stille et mistillidsvotum. Tidligere premierminister Alexis Tsipras vil have valg lige efter jul."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Politico Europe",
+     "land": "Belgien",
+     "url": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "USA: SpaceX genvinder hel raket",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "SpaceX har for første gang fået begge dele af kæmperaketten Starship hjem fra samme opsendelse. Det øverste trin landede tirsdag i opsendelsestårnets robotarme i Texas efter 22 timer i kredsløb. Det nederste kom retur minutter efter starten mandag. Selskabet mangler stadig at udvikle varmeskjolde, der kan genbruges, og at teste optankning i rummet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Litauen · Sikkerhed",
+   "rubrik": "Litauen forbyder russere at købe ejendom nær militæret",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Litauens parlament vedtog tirsdag et forbud mod, at russiske og belarusiske statsborgere køber ejendom nær militære områder og vigtige anlæg. 88 medlemmer stemte for, og fire undlod at stemme. Reglerne træder i kraft 1. januar 2027, hvis præsidenten skriver under."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forbuddet gælder også personer med litauisk opholdstilladelse og selskaber, der reelt ejes af belarusiske borgere. Russere uden opholdstilladelse kunne i forvejen ikke købe ejendom i landet. Arv og handler, der er sat i gang senest 31. december, er undtaget."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Regeringen siger, at loven skal mindske truslen fra spionage og hybride angreb. Lignende regler findes ifølge udenrigsministeriet i Letland, Estland og Finland."
+    },
+    {
+     "maerke": null,
+     "tekst": "Omkring 5.100 russere og knap 2.800 belarusere med opholdstilladelse ejede i maj fast ejendom i Litauen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Loven begrænser også kultur, sport og andre offentlige arrangementer med deltagere fra de to lande. De skal blandt andet underskrive en erklæring, der fordømmer Ruslands angreb på Ukraine."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Estland · Værnepligt",
+   "rubrik": "Estland overvejer at registrere værnepligtige fra 16 år",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Estlands forsvarsministerium foreslår at sænke aldersgrænsen for at blive registreret som værnepligtig til 16 år. Selve tjenesten skal stadig først begynde, når de unge er fyldt 18. Forslaget er sendt i høring og er endnu ikke et færdigt lovudkast."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Martin Herem siger, at myndighederne vil kunne vejlede de unge tidligere. De kan komme i form, få løst helbredsproblemer og vælge enhed og tidspunkt for tjenesten."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ministeriet vil også overveje at give kvinder mellem 16 og 27 år status som værnepligtige. Det gør ikke tjenesten obligatorisk for dem. Tanken er at gøre flere opmærksomme på, at de kan melde sig frivilligt. Målet er, at mindst 200 kvinder om året gennemfører værnepligten i 2035."
+    },
+    {
+     "maerke": null,
+     "tekst": "Baggrunden er blandt andet, at befolkningstallet falder. Uden indgreb kan byrden for de mandlige borgere vokse, skriver ministeriet. En egentlig udvidelse af den tvungne tjeneste kræver en særskilt politisk beslutning."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Norge · Forsvar",
+   "rubrik": "Norge åbner første radar i ny kæde langs kysten",
+   "sted": "Vågsøy",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Norge har taget den første af 11 nye radarer i brug på øen Vågsøy på vestkysten. De næste ti bliver sat op langs kysten i løbet af de kommende tre år. Mindst to af dem ventes i Finnmark længst mod nord."
+    },
+    {
+     "maerke": null,
+     "tekst": "Radaren hedder TPY-4 og er udviklet af amerikanske Lockheed Martin sammen med norske Kongsberg. Den kan ifølge fagmedier følge fly, droner, ballistiske missiler, skibe og satellitter. Rækkevidden er omkring 555 kilometer."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Tore O. Sandvik siger, at kæden gør det lettere at opdage trusler og reagere hurtigt. Danmark og Sverige bestilte samme type i 2025."
+    },
+    {
+     "maerke": null,
+     "tekst": "En ny måling for NRK viser samtidig, at fire ud af ti i Nordland og Troms frygter en militær invasion af Nordnorge i deres levetid. Det er omkring otte procent færre end i marts 2025. Unge frygter mere cyberangreb og hybride trusler."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en radarstation på en klippe ved havet",
+    "billedtekst": "En radarstation på kysten. Tegningen er en fri skitse.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-graa\" d=\"M0 178 L38 150 L70 138 L104 122 L196 120 L222 146 L246 180 Z\"/><rect class=\"f-hvid\" x=\"112\" y=\"88\" width=\"72\" height=\"34\"/><path class=\"f-blaa\" d=\"M118 84 L128 26 L186 26 L176 84 Z\"/><rect class=\"f-roed\" x=\"140\" y=\"100\" width=\"14\" height=\"22\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M0 178 L38 150 L70 138 L104 122 L196 120 L222 146 L246 180\"/><path d=\"M112 122 L112 88 L184 88 L184 122\"/><path d=\"M140 122 L140 100 L154 100 L154 122\"/><path d=\"M118 84 L128 26 L186 26 L176 84 Z\"/><path d=\"M126 38 L184 38 M124 50 L182 50 M122 62 L180 62 M120 73 L178 73\"/><path d=\"M142 26 L132 84 M157 26 L147 84 M172 26 L162 84\"/><path d=\"M186 40 L200 88 M200 88 L184 88\"/><path d=\"M60 142 L74 156 L66 172 M206 130 L200 150 L212 168 M96 128 L104 146\"/><path d=\"M222 44 Q234 56 226 70 M238 34 Q256 56 242 80 M254 24 Q278 56 258 90\"/></g><path class=\"vand\" d=\"M4 190 Q18 184 32 190 T60 190 M84 196 Q98 190 112 196 T140 196 M168 190 Q182 184 196 190 T224 190 M244 198 Q258 192 272 198 T296 198 M30 208 Q44 202 58 208 T86 208 M190 210 Q204 204 218 210 T246 210\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/security/norway-opens-new-nato-eyes-in-the-north/464283"
+    },
+    {
+     "medie": "The Local",
+     "land": "Norge",
+     "url": "https://www.thelocal.no/20261222/four-in-ten-people-in-northern-norway-fear-military-invasion-survey-shows"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Finland · Regering",
+   "rubrik": "Finner giver Orpo hans hidtil dårligste karakter",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "61 procent af finnerne mener, at statsminister Petteri Orpo gør det dårligt. Det viser en ny måling for avisen Helsingin Sanomat. Kun 19 procent synes, at han klarer opgaven godt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det er Orpos laveste tal, siden han blev statsminister. Det er også det næstlaveste for en statsminister i målingens historie. Kun socialdemokraten Antti Rinne lå lavere, da 13 procent i december 2019 mente, at han gjorde det godt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Utilfredsheden gælder også hele regeringen. 58 procent giver den dårlige karakterer mod 52 procent i juni. Orpo leder det konservative Samlingspartiet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Finansminister Riikka Purra fra Finnerne vurderes negativt af 59 procent, men hun er også blandt de ministre, der får flest gode karakterer. Bedst klarer udenrigsminister Elina Valtonen og forsvarsminister Antti Häkkänen sig. 51 procent mener, at de har gjort det godt."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20263649?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Tyskland · Partiforbud",
+   "rubrik": "Merz afviser at lade en arbejdsgruppe undersøge et forbud mod AfD",
+   "sted": "Berlin",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tysklands kansler, Friedrich Merz, har afvist at være med i en arbejdsgruppe, der skulle undersøge et forbud mod partiet Alternative für Deutschland (AfD). Det sagde han tirsdag i en podcast. Forslaget kom i sidste uge fra Forbundsrådet, delstaternes kammer, med støtte fra 12 af de 16 delstater."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forbundsrådet vedtog forslaget, få dage efter at AfD's Ulrich Siegmund blev valgt til ministerpræsident i Sachsen-Anhalt. Han er den første fra det yderste højre, der leder en tysk delstat siden 1945. AfD fører samtidig i de landsdækkende målinger."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Merz siger, at der ikke mangler viden om partiet, og at Forbundsrådet selv kan bede forfatningsdomstolen om et forbud. Han mener, at AfD skal slås politisk. »Vi kan ikke afslutte en politisk omstridt debat ved at forbyde de partier, der har holdningerne«, siger han."
+    },
+    {
+     "maerke": null,
+     "tekst": "Socialdemokratiet, SPD, reagerer med kritik. Generalsekretær Tim Klüssendorf kræver, at beslutningen bliver ført ud i livet. Mecklenburg-Vorpommerns ministerpræsident, Manuela Schwesig, siger, at regeringen bør tage ønsket fra 12 delstater alvorligt. Niedersachsens Olaf Lies holder fast i, at arbejdsgruppen er det rette sted."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Den tyske efterretningstjeneste stemplede sidste år AfD som »sikkert højreekstremistisk«. En domstol i Køln har sat den vurdering i bero, mens partiets klage bliver behandlet. Indtil videre gælder den lavere kategori, hvor partiet er under mistanke. Den er retskraftig og giver myndighederne lov til at overvåge partiet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kravene til et partiforbud er meget høje i Tyskland. Kun to partier er blevet forbudt efter krigen, begge i 1950'erne: det højreradikale Sozialistische Reichspartei og det kommunistiske parti."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20261222/german-chancellor-merz-rejects-study-group-on-banning-far-right-afd"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Holland · Straffedomstol",
+   "rubrik": "Hollandsk storbank vil opsige Den Internationale Straffedomstol af frygt for USA",
+   "sted": "Haag",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den hollandske bank ABN Amro vil fra februar begynde at afvikle sine ydelser til Den Internationale Straffedomstol (ICC) i Haag. Det siger to unavngivne kilder til nyhedsbureauet Reuters. Banken er domstolens vigtigste og frygter at blive straffet efter de amerikanske sanktioner."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "USA indførte sanktionerne i oktober. De er et svar på blandt andet domstolens arrestordre på Israels daværende premierminister, Benjamin Netanyahu, og dens undersøgelse af mulige amerikanske krigsforbrydelser i Afghanistan. En undtagelse for visse betalinger udløber den 7. april."
+    },
+    {
+     "maerke": null,
+     "tekst": "ABN Amro har store forretninger i USA. Omkring 20 procent af bankens årlige overskud kommer derfra, skriver den hollandske radio- og tv-station NOS. Overtræder banken sanktionerne, risikerer den bøder eller straffesager. Den hollandske stat er største aktionær med knap 20 procent af aktierne, og premierminister Rob Jetten har tidligere opfordret banken til at beholde kunden."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "USA kalder ICC en »slyngeldomstol« og har sagt, at den skal skilles ad »sten for sten«. Domstolen vil have de europæiske regeringer til at støtte et betalingssystem i euro, der ikke afhænger af dollaren."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Banken vil ikke tale om enkelte kunder, men siger, at den altid følger gældende sanktionsregler. Domstolens justitssekretær oplyser, at ICC ikke formelt har fået en slutdato. Det er ikke klart, hvem der i så fald kan overtage betalingerne."
+    }
+   ],
+   "faktaboks": null,
+   "citat": {
+    "tekst": "Den Internationale Straffedomstols fremtid kan ikke afhænge af kommercielle bankers vilje til at påtage sig geopolitiske risici",
+    "kilde": "Osvaldo Zavala Giler, domstolens justitssekretær"
+   },
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Sanktionerne lukker gradvist domstolens bankforbindelse",
+    "note": "Vigtige skridt 2024–2027",
+    "kilder": "NL Times, DutchNews",
+    "punkter": [
+     {
+      "etiket": "2024",
+      "tekst": "Domstolen udsteder arrestordre på Benjamin Netanyahu",
+      "vaerdi": "Domstolen udsteder arrestordre på Benjamin Netanyahu"
+     },
+     {
+      "etiket": "Okt. 2026",
+      "tekst": "USA indfører sanktioner mod domstolen",
+      "vaerdi": "USA indfører sanktioner mod domstolen"
+     },
+     {
+      "etiket": "Feb. 2027",
+      "tekst": "ABN Amro vil efter planen begynde afviklingen",
+      "vaerdi": "ABN Amro vil efter planen begynde afviklingen"
+     },
+     {
+      "etiket": "7. april 2027",
+      "tekst": "USA's undtagelse for visse betalinger udløber",
+      "vaerdi": "USA's undtagelse for visse betalinger udløber"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/22/abn-amro-plans-cut-banking-ties-icc-amid-us-sanctions-fears"
+    },
+    {
+     "medie": "DutchNews",
+     "land": "Holland",
+     "url": "https://www.dutchnews.nl/2026/12/abn-amro-plans-to-cut-ties-with-icc-over-us-sanctions-reuters/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Polen · Sanktioner",
+   "rubrik": "Polens præsident nedlægger veto mod lov om sanktioner",
+   "sted": "Warszawa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Polens præsident, Karol Nawrocki, nedlagde tirsdag veto mod en lov, der skulle gøre det lettere at håndhæve sanktioner, især mod Rusland. Han mener, at loven går for vidt og kan true ytringsfriheden."
+    },
+    {
+     "maerke": null,
+     "tekst": "Loven skulle samle regler, der i dag er spredt over flere love, og fastlægge, hvilke myndigheder der har ansvaret. Den indførte også straffe på op til 12 års fængsel for at bryde eller omgå sanktioner."
+    },
+    {
+     "maerke": null,
+     "tekst": "Striden handler især om et nyt grundlag for sanktioner. Regeringen ville kunne ramme dem, der støtter udenlandsk påvirkning og manipulation af information rettet mod Polens sikkerhed."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Nawrocki siger, at indenrigsministeren dermed kunne straffe nogen uden først at spørge en domstol. Han beskylder regeringen for at ville skabe »en orwellsk verden«. Regeringen siger, at formålet er at gøre reglerne enklere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Nawrocki er allieret med den højreorienterede opposition og har nedlagt veto mod et rekordstort antal love."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Sabotage",
+   "rubrik": "Tysk politi anholder to for planer om brandangreb",
+   "sted": "Ballrechten-Dottingen",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "To lettiske mænd er varetægtsfængslet i Tyskland, mistænkt for at have forberedt et brandangreb på en virksomhed i forsvarsindustrien. De er 26 og 34 år og blev anholdt søndag nær virksomheden i den sydlige del af Baden-Württemberg."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Politiet siger, at mændene kort forinden var rejst ind i landet og havde gemt materialer til brandbomber i nærheden. Virksomheden laver dele til droner, der bliver brugt i Ukraine, oplyser delstatens indenrigsminister, Manuel Hagel."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Myndighederne har ikke udpeget en bagmand. ARD's terrorekspert Holger Schmidt formoder, at der er tale om »engangsagenter«. Det er folk uden træning, som russiske efterretningstjenester hverver for et mindre beløb."
+    },
+    {
+     "maerke": null,
+     "tekst": "Europa har haft flere lignende sager mod forsvarsindustrien. I august forsøgte små droner at angribe et ukrainsk fragtfly i lufthavnen i Leipzig. Den sag har regeringen i Berlin kædet direkte sammen med Rusland."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Rusland · Arktis",
+   "rubrik": "Russisk by i Arktis mister strøm og varme i frosten",
+   "sted": "Dudinka",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den russiske havneby Dudinka i det nordlige Sibirien har erklæret undtagelsestilstand, efter at 19.000 mennesker mistede strøm og varme. Forsyningen brød sammen natten til tirsdag. Temperaturen var minus 25 grader i løbet af dagen."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "126 boligblokke og 45 offentlige bygninger blev ramt, oplyser anklagemyndigheden i Krasnojarsk. Strømmen kom kortvarigt tilbage gennem en reserveledning, men svigtede igen om morgenen. Hospitalet og et børnehjem har fået nødstrøm, og skolerne er gået over til fjernundervisning."
+    },
+    {
+     "maerke": null,
+     "tekst": "Myndighederne har åbnet to midlertidige opholdssteder og beder folk blive hjemme. Der er rejst straffesag om blandt andet forsømmelighed."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Anklagemyndigheden har ikke oplyst, hvad der udløste fejlen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Dudinka er ikke alene om problemerne. Mindst 13 andre russiske regioner har haft svigt i varme eller vand i den hårde frost, skriver det russiske medie Govorit Nemoskva ifølge Barents Observer."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/news/russian-arctic-city-announces-state-of-emergency/464298"
+    },
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Israel · USA",
+   "rubrik": "Trump og Israels nye premierminister har ingen umiddelbar plan om Iran-angreb",
+   "sted": "Palm Beach",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA's præsident, Donald Trump, har tirsdag for første gang mødt Israels nye premierminister, Gadi Eisenkot, på sit gods Mar-a-Lago i Florida. Efter mere end en times samtale sagde Trump, at der ikke er nogen umiddelbar plan om nye angreb på Iran. Han tilføjede, at Iran »hellere må opføre sig ordentligt«."
+    },
+    {
+     "maerke": null,
+     "tekst": "Eisenkot er tidligere hærchef og tiltrådte den 10. december. Hans mindretalsregering afløste Benjamin Netanyahu, som op til mødet opfordrede de to til at angribe Iran igen. Eisenkot virker ifølge BBC mindre ivrig efter hurtige angreb end sin forgænger, men siger, at Iran aldrig må få atomvåben."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Netanyahu siger, at et angreb på Iran var klar på hans sidste dag i embedet, og at den nye regering aflyste det. Forsvarsminister Avigdor Lieberman kalder det løgn. Iran fastholder, at landets atomprogram kun har civile formål."
+    },
+    {
+     "maerke": null,
+     "tekst": "De talte også om Gaza. Trump sagde, at han vil støtte Israel i at »tage sig af Hamas«, hvis bevægelsen ikke afleverer sine våben. Eisenkot har udelukket at trække soldaterne ud i den nærmeste fremtid, selv om en tilbagetrækning er en hjørnesten i Trumps fredsplan."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Trump sagde desuden, at Israel vil give det syriske område tilbage, som hæren har holdt siden Assad-styrets fald i 2024. Kilderne nævner hverken en tidsplan eller en israelsk bekræftelse."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": {
+    "type": "stablet",
+    "titel": "Eisenkots regering bygger på et spinkelt grundlag",
+    "note": "Afstemning i Knesset om mindretalsregeringen, antal stemmer",
+    "kilder": "Al Jazeera",
+    "punkter": [
+     {
+      "etiket": "For",
+      "tekst": "58",
+      "vaerdi": "58"
+     },
+     {
+      "etiket": "Imod",
+      "tekst": "50",
+      "vaerdi": "50"
+     },
+     {
+      "etiket": "Undlod at stemme",
+      "tekst": "11",
+      "vaerdi": "11"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sydamerika · Klima",
+   "rubrik": "Rekordstærk El Niño koster liv i Peru og Bolivia",
+   "sted": "Genève",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Vejrfænomenet El Niño topper i januar og bliver ved med at være meget stærkt de næste tre måneder. Det siger FN's meteorologiske organisation, WMO. Det er den kraftigste El Niño, siden de moderne målinger begyndte i 1950."
+    },
+    {
+     "maerke": null,
+     "tekst": "El Niño varmer havoverfladen op i det centrale og østlige Stillehav. Det ændrer vind og nedbør i store dele af verden. WMO venter, at følgerne for blandt andet sundhed, mad og vand vil kunne mærkes langt ind i 2027."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "I Peru blev mindst 23 mennesker dræbt, da et mudderskred mandag aften rev flere køretøjer ud i en flod i regionen Puno. Over 100 blev såret. Få dage før kostede et andet skred 25 mennesker livet i byen Huancavelica."
+    },
+    {
+     "maerke": null,
+     "tekst": "I Bolivia er 35 minearbejdere fanget i en oversvømmet guldmine ved Mapiri nord for La Paz. Seks mennesker er omkommet i området. Myndighederne i begge lande forbinder ulykkerne med El Niño."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Nigeria · Migration",
+   "rubrik": "Nigeria lukker grænseovergange efter Nigers udvisning af arabere",
+   "sted": "Abuja",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Nigeria har lukket flere grænseovergange til nabolandet Niger, efter at omkring 21.000 mennesker er ankommet derfra. De er udvist af Nigers militærstyre. Mange tilhører mahamid-araberne, et folk af kvæg- og kamelhyrder."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Nigers myndigheder anklager mahamiderne for forbindelser til væbnede islamistiske grupper og har givet dem frist til 31. december til at forlade landet. Folkegruppens repræsentanter afviser anklagen. Nigerias informationsminister siger, at nogle af de ankomne har haft kontakt med personer, som sikkerhedstjenesterne holder øje med."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mange mahamider kom til Niger fra Tchad i 1970'erne og har boet der i årtier. FN's flygtningeorganisation, UNHCR, advarer om, at tusinder kan ende som statsløse."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, hvor de skal hen. Nigeria overvejer at sende dem videre til Tchad og taler med begge nabolande. En embedsmand i Tchad sagde i november, at landet ikke automatisk vil tage imod dem, fordi de er borgere i Niger."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "AllAfrica",
+     "land": "Sydafrika",
+     "url": "https://allafrica.com/stories/202612220520.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Yemen · Borgerkrig",
+   "rubrik": "Mindst 17 dræbt ved angreb på lejr i Sanaa",
+   "sted": "Sanaa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst 17 mennesker, heriblandt børn, er blevet dræbt ved et angreb på en lejr i Yemens hovedstad, Sanaa. 30 andre blev såret. Det oplyser sundhedsministeriet, som houthi-bevægelsen styrer."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ministeriet siger, at saudiarabiske fly bombede lejren. Yemens regering, som Saudi-Arabien støtter, siger derimod, at et af houthiernes egne ballistiske missiler slog ned. Saudi-Arabiens militær har ikke udtalt sig."
+    },
+    {
+     "maerke": null,
+     "tekst": "Houthierne siger, at de har svaret igen med tre angreb på mål i Saudi-Arabien, blandt andet havnebyen Jizan og et stort gasanlæg."
+    },
+    {
+     "maerke": null,
+     "tekst": "Lejren huser muhamasheen, et sort mindretal, der lever med fattigdom og udstødelse. De udgør op mod ti procent af befolkningen, vurderer Minority Rights Group."
+    },
+    {
+     "maerke": null,
+     "tekst": "Borgerkrigen er blusset op igen siden juli med hårde kampe flere steder. Houthierne har støtte fra Iran og kontrollerer store dele af det nordvestlige Yemen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
