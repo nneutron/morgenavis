@@ -1,0 +1,910 @@
+{
+ "nr": 51,
+ "dato": "2026-12-24",
+ "navn": "Luftrums-Vægteren",
+ "design": {
+  "forside": "F",
+  "hoved": "H3",
+  "fraktur": "maguntia",
+  "saet": "redaktion",
+  "margen": "lige",
+  "moduler": {
+   "norden": [
+    "M3",
+    "M3"
+   ],
+   "europa": [
+    "M1",
+    "M3"
+   ],
+   "verden": [
+    "M3",
+    "M3"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "37 minutter gik der, fra objektet krydsede Finlands østgrænse, til det blev skudt ned",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "norden",
+   "overset": false,
+   "kicker": "Finland · Luftrum",
+   "rubrik": "Finland skyder ukendt flyvende objekt ned efter krydsning af østgrænsen",
+   "sted": "Pihtipudas",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Det finske flyvevåben skød onsdag et ubemandet objekt ned over det centrale Finland. Det var kommet ind over landets østgrænse, som vender mod Rusland. Ingen kom til skade. Myndighederne ved endnu ikke, om der var tale om en drone eller et missil."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Radaren viste et enkelt objekt, der krydsede grænsen kl. 11.18 finsk tid, oplyser flyvevåbnets chef, Timo Herranen. F/A-18 Hornet-kampfly fulgte det med det samme. Han gav ordre til at skyde kl. 11.43, og 12 minutter senere blev det ramt ved Havukkamäki, cirka 20 kilometer nordøst for byen Pihtipudas."
+    },
+    {
+     "maerke": null,
+     "tekst": "Stedet blev valgt, fordi få mennesker bor der. Objektet fløj ifølge militæret ikke over beboede områder undervejs. Myndighederne overvejede at varsle befolkningen, men vurderede, at faren ikke var stor nok."
+    },
+    {
+     "maerke": null,
+     "tekst": "En 80-årig nabo, Mikko Toivanen, sad hjemme og drak kaffe, da han hørte to voldsomme brag. Han fortæller til den finske public service-station Yle, at beboerne ikke har fået nogen besked om hændelsen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Antti Häkkänen havde givet tilladelse til at bruge våben. Det skete efter en paragraf i loven om overvågning af finsk territorium, der handler om at afværge fjendtlige handlinger. Militæret siger samtidig, at der ikke er nogen militær trussel mod landet."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klart, hvem der sendte objektet af sted, eller hvor det kom fra. På pressemødet ville officererne ikke sige, om det stammede fra Rusland. Området er spærret af, mens der ledes efter vragdele."
+    },
+    {
+     "maerke": null,
+     "tekst": "Den finske grænsevagt har indledt en undersøgelse af en mulig krænkelse af luftrummet og har kontaktet sine russiske kolleger. Den ventes at give nyt i sagen torsdag. Også de allierede i Nato er orienteret."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sagen er usædvanlig. Efter alt at dømme er det første gang siden Anden Verdenskrig, at Finland har skudt mod et mål i sit eget luftrum. Landet deler 1.340 kilometer grænse med Rusland og blev medlem af Nato i 2023."
+    },
+    {
+     "maerke": null,
+     "tekst": "Flere droner er tidligere i år endt i Finland, men de blev ikke skudt ned. De var ukrainske og ikke rettet mod Finland. Elektronisk støj havde bragt dem ud af kurs, og Ukraine undskyldte. Finland har siden styrket sit droneforsvar ved grænsen og langs kysten."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sveriges statsminister, Ulf Kristersson, har talt med sin finske kollega, Petteri Orpo. Han siger, at Sverige til enhver tid er klar til at hjælpe."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Tidligere droner i Finland i år",
+    "punkter": [
+     "Marts: To droner findes i Kouvola og Luumäki i det sydøstlige Finland",
+     "Få dage senere: En tredje ligger på isen på en sø i Parikkala",
+     "April: Endnu en drone findes i Iitti i syd",
+     "Grænsevagten konkluderede, at dronerne kom fra Ukraine og var bragt ud af kurs"
+    ]
+   },
+   "citat": {
+    "tekst": "Der føres krig tæt på vores grænser, og vi mærker virkningerne.",
+    "kilde": "Alexander Stubb, Finlands præsident"
+   },
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Objektet var 37 minutter i finsk luftrum",
+    "note": "Onsdag 23. december 2026, finsk tid",
+    "kilder": "Yle, BBC",
+    "punkter": [
+     {
+      "etiket": "Kl. 11.18",
+      "tekst": "Radaren ser et enkelt objekt krydse østgrænsen, og Hornet-fly følger det",
+      "vaerdi": "Radaren ser et enkelt objekt krydse østgrænsen, og Hornet-fly følger det"
+     },
+     {
+      "etiket": "Kl. 11.43",
+      "tekst": "Flyvevåbnets chef giver ordre til at åbne ild",
+      "vaerdi": "Flyvevåbnets chef giver ordre til at åbne ild"
+     },
+     {
+      "etiket": "Kl. 11.55",
+      "tekst": "Objektet skydes ned ved Havukkamäki",
+      "vaerdi": "Objektet skydes ned ved Havukkamäki"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20263893?origin=rss"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "forside",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Ukraine · Våbenhvile",
+   "rubrik": "Julevåbenhvile begynder i Ukraine efter et døgn med dødelige angreb",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En våbenhvile på 48 timer mellem Rusland og Ukraine trådte i kraft onsdag kl. 23.01 ukrainsk tid. Den gælder til og med fredag den 25. december. Det er den første af tre korte pauser, som USA har forhandlet på plads. De næste er aftalt til nytår og den ortodokse jul i begyndelsen af januar."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Timerne op til var blodige. Russiske missiler og droner dræbte mindst 12 mennesker i Kyiv, Zaporizjzja og Dnipro, skriver France 24. Al Jazeera opgør tallet til mindst 20 i hele landet. I Kyiv mistede over 330.000 indbyggere strømmen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Røde Kors' internationale hovedkontor i Kyiv blev ramt af droner og brændte. En medarbejder blev såret. Organisationen siger, at bygningen var tydeligt mærket, og at dens placering var kendt. Canada har indkaldt den russiske ambassadør, fordi en bolig for canadiske diplomater også blev ramt."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Rusland oplyste kort efter fristen, at landets styrker overholder våbenhvilen. Kreml truer med et »massivt« svar, hvis Ukraine bryder den. Præsident Volodymyr Zelenskyj siger, at Ukraine vil svare igen på samme måde, hvis Rusland gør det."
+    },
+    {
+     "maerke": null,
+     "tekst": "USA's præsident, Donald Trump, venter, at begge parter »fuldt ud« holder deres løfter. Zelenskyj har foreslået at forlænge pausen ud over den 8. januar."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Om pausen holder, er usikkert. Under korte våbenhviler ved den ortodokse påske standsede angrebene over lange afstande, men begge sider meldte om hundredvis af brud ved fronten. Forhandlingerne om en varig fred er ikke kommet videre."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Frankrig: Præsidentvalget rykkes en uge frem",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Franskmændene skal vælge præsident den 11. og 25. april 2027, en uge tidligere end planlagt. Anden runde skulle have været holdt den 2. maj, dagen efter arbejdernes kampdag med store demonstrationer. Emmanuel Macron kan ikke stille op igen efter to perioder. Marine Le Pen fører i målingerne, men feltet af kandidater er stadig stort."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+    },
+    {
+     "medie": "DR",
+     "land": "Danmark",
+     "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Storbritannien: Droneforbud over militæranlæg",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Fra i dag er luftrummet over mere end 150 britiske militæranlæg lukket for droner uden tilladelse. Det er strafbart at bryde forbuddet, og vagterne må selv uskadeliggøre droner uden hjælp fra politiet. I februar fik de første 44 anlæg samme beskyttelse. Baggrunden er flere hændelser ved britiske baser de seneste måneder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Malaysia: Kongen holder på ministrene",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Malaysias konge har beordret alle ministre til at blive i premierminister Anwar Ibrahims regering. Koalitionspartneren Barisan Nasional trak mandag sin støtte og krævede nyvalg. Anwar har beholdt sit flertal med hjælp fra partier i delstaterne Sabah og Sarawak på Borneo. Næste valg skal holdes senest i februar 2028."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "South China Morning Post",
+     "land": "Hongkong",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Bolivia: 34 minearbejdere fanget under jorden",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Redningsfolk forsøger at nå 34 minearbejdere, der er fanget cirka 60 meter nede i en guldmine i Sorata. En pludselig oversvømmelse ramte minen mandag, og to blev dræbt. De indespærrede har luft, men hverken mad eller drikkevand. Vandet skal pumpes ud, og hjælpen må flyves ind med helikopter, fordi veje og broer er ødelagt."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "MercoPress",
+     "land": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Litauen · Ægteskab",
+   "rubrik": "Litauisk domstol åbner for registrering af udenlandske homovielser",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Litauens myndigheder kan ikke afvise at registrere et ægteskab, der er lovligt indgået i udlandet, alene fordi parret er af samme køn. Det afgjorde landets øverste forvaltningsdomstol onsdag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hidtil kunne udenlandske vielser kun registreres, hvis de opfyldte kravene i Litauens egen lov. Den tillader ikke ægteskab mellem to af samme køn. Domstolen fandt, at reglen strider mod både den borgerlige lovbog og forfatningen, og at den er diskriminerende."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Justitsministeriet mente, at registrering ville krænke landets grundlæggende retsorden. Det henviste til, at forfatningen beskriver ægteskab som en forening mellem en mand og en kvinde."
+    },
+    {
+     "maerke": null,
+     "tekst": "Dommerne byggede blandt andet på en afgørelse fra EU-Domstolen i november 2025. Den slog fast, at et EU-land skal anerkende homoægteskaber, som EU-borgere lovligt har indgået i et andet medlemsland. Dommen ændrer ikke på, at par af samme køn fortsat ikke kan blive gift i Litauen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3153315/lithuanian-court-says-authorities-must-register-same-sex-marriages-performed-abroad"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Norge · Rusland",
+   "rubrik": "Russisk domstol giver nordmand fire års fængsel for 12 patroner",
+   "sted": "Kirkenes",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En 66-årig forretningsmand fra den norske grænseby Kirkenes er idømt fire års fængsel i Rusland for at smugle ammunition. Dommen over Odd Rune Berg faldt onsdag i den russiske by Nikel."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Sagen handler om 12 jagtpatroner, som blev fundet i hans bil i november sidste år. Han blev først anholdt i slutningen af maj ved grænseovergangen Borisoglebsk og har siddet fængslet siden. Hans advokat siger, at han havde glemt patronerne efter en jagttur."
+    },
+    {
+     "maerke": null,
+     "tekst": "Berg ejer en sportsbutik og har krydset grænsen jævnligt i mere end 30 år. Han fortsatte med at rejse, selv om de norske myndigheder advarede mod det."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Omkring 200 mennesker støttede ham ved et fakkeltog i Kirkenes. Initiativtageren, Bernt Nilsen, kalder sagen politisk og frygter, at Berg skal bruges i en fangeudveksling. Det norske udenrigsministerium har givet konsulær bistand, men vil ikke sige mere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/news/odd-rune-is-a-bargaining-chip-in-a-hostage-game/464364"
+    },
+    {
+     "medie": "DR",
+     "land": "Danmark",
+     "url": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sverige · Bistand",
+   "rubrik": "Sverige fryser milliarder i støtte til internationale organisationer",
+   "sted": "Stockholm",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den svenske regering sætter udbetalingen af 4,4 milliarder svenske kroner i udviklingsbistand på pause. Det rammer 13 organisationer, blandt andet flere store FN-organer, skriver Svenska Dagbladet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pengene er såkaldt kernestøtte. Den går direkte til organisationernes fælles budget uden at være bundet til bestemte projekter. I 2027 er der i alt afsat 9,5 milliarder kroner til formålet. Bistandsmyndigheden Sida udbetaler støtten for årets to første måneder, men de næste ti måneder er sat i bero."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Den nye bistandsminister, Johan Forssell, siger, at pengene ikke skal udbetales af gammel vane. Regeringen vil undersøge, hvor de gør mest gavn. Han peger på, at USA og mange europæiske lande har skåret i bistanden, og at Sverige derfor må være mere omhyggelig."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det fremgår ikke, hvornår gennemgangen er færdig, eller om organisationerne får pengene senere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Sverige",
+     "url": "https://www.thelocal.se/20261223/sweden-freezes-4-4-billion-kronor-in-foreign-aid-payments-for-2027"
+    },
+    {
+     "medie": "Radio Sweden",
+     "land": "Sverige",
+     "url": "https://www.sverigesradio.se/artikel/9370702"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Letland · Luftfart",
+   "rubrik": "Kriseramte airBaltic får yderligere 125 millioner euro",
+   "sted": "Riga",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Det lettiske flyselskab airBaltic har fået 125 millioner euro mere at flyve for. Pengene er anden del af et lån, som en amerikansk konkursdomstol godkendte den 17. december."
+    },
+    {
+     "maerke": null,
+     "tekst": "Selskabet søgte den 14. september om konkursbeskyttelse i New York. Ordningen kaldes Chapter 11 og giver et firma ro fra kreditorerne, mens det lægger sin økonomi om. Indtil nu har airBaltic modtaget 300 millioner euro ud af en ramme på op til 350 millioner."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Topchef Erno Hildén siger, at lånet viser fremskridt. Målet er at finde nye investorer og blive færdig med omlægningen inden midten af 2027."
+    },
+    {
+     "maerke": null,
+     "tekst": "Flyene følger den normale fartplan, og billetter og bestillinger gælder stadig, oplyser selskabet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LSM",
+     "land": "Letland",
+     "url": "https://eng.lsm.lv/article/economy/transport/23.12.2026-latvias-airbaltic-gets-another-125-million-euros-to-keep-flying.a677464/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Serbien · Regering",
+   "rubrik": "Serbiens studenterliste peger på tidligere centralbankchef som premierminister",
+   "sted": "Beograd",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Økonomiprofessor Dejan Šoškić skal efter planen være Serbiens næste premierminister. Studenterlisten, der vandt valget i oktober, valgte ham ved en intern afstemning tirsdag aften. Listen udspringer af to års protester mod den tidligere regering."
+    },
+    {
+     "maerke": null,
+     "tekst": "Šoškić er født i 1967 og var chef for Serbiens centralbank fra 2010 til 2012. Han gik af i protest mod en lovændring, som han mente svækkede bankens uafhængighed. Siden har han været en hyppig kritiker af Aleksandar Vučić, hvis parti sad på magten i 14 år."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Studenterlisten har 140 af parlamentets 250 pladser og kan derfor selv vælge regeringen. Der er endnu ingen dato for afstemningen. Først vil listen skære antallet af ministerier ned fra 30 til 20. På søndag er der også præsidentvalg."
+    },
+    {
+     "maerke": null,
+     "tekst": "Den nye regering overtager en alvorlig sag. Den 12. december ødelagde en eksplosion sprængstoffabrikken Prva Iskra i Barič nær Beograd. Mindst 20 mennesker blev dræbt, og omkring 1.800 blev såret."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Vestlige efterretningstjenester mener, at et droneangreb var årsagen, skriver New York Times. Avisens kilder siger, at foreløbige beviser peger på Ruslands militære efterretningstjeneste, GRU. Rusland afviser at have noget med sagen at gøre."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "De serbiske myndigheder har ikke oplyst nogen årsag. De har heller ikke udelukket sabotage. Rusland har tidligere anklaget serbiske våbenfirmaer for i det skjulte at levere ammunition til Ukraine gennem Nato-lande."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": {
+    "type": "stablet",
+    "titel": "Studenterlisten har flertal alene",
+    "note": "Mandater i Serbiens parlament efter valget i oktober 2026, 250 i alt",
+    "kilder": "Balkan Insight, DW",
+    "punkter": [
+     {
+      "etiket": "Studenterlisten",
+      "tekst": "140",
+      "vaerdi": "140"
+     },
+     {
+      "etiket": "Det Serbiske Fremskridtsparti",
+      "tekst": "103",
+      "vaerdi": "103"
+     },
+     {
+      "etiket": "Øvrige",
+      "tekst": "7",
+      "vaerdi": "7"
+     }
+    ],
+    "svg": "",
+    "graense": 126.0,
+    "graense_tekst": "Flertal ved 126"
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Balkan Insight",
+     "land": "Serbien",
+     "url": "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
+    },
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Spanien · Parlament",
+   "rubrik": "Spaniens højrefløj overtager ledelsen af det nye parlament",
+   "sted": "Madrid",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Det konservative Partido Popular (Folkepartiet) har fået kontrol med ledelsen af begge kamre i Spaniens nyvalgte parlament. Det skete onsdag med støtte fra Vox på det yderste højre."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Cayetana Álvarez de Toledo blev valgt til formand for underhuset med 186 af 350 stemmer. Posten giver indflydelse på, hvordan lovforslag og budgetter behandles. Hun vil afskaffe simultantolkningen, så der kun tales spansk i salen. Socialisternes Francina Armengol kalder det en »alvorlig fejl«."
+    },
+    {
+     "maerke": null,
+     "tekst": "De to partier fik tilsammen absolut flertal ved valget den 29. november og forhandler nu om en regering. Folkepartiet håber på en aftale i ugen fra den 11. januar."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Vox har ikke afgjort, om partiet vil have ministerposter eller støtte regeringen udefra. Partileder Santiago Abascal siger dog, at støtten til Alberto Núñez Feijóo som premierminister er på plads."
+    },
+    {
+     "maerke": null,
+     "tekst": "Uklarheden mærkes også i EU. Et topmøde i december blev udskudt, fordi den afgående spanske regering ikke mente, at den kunne tage stilling til unionens budget."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Polen · Grænse",
+   "rubrik": "Tyskland skærer ned på de faste grænsekontroller fra januar",
+   "sted": "Berlin",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Pendlere og andre rejsende kan fra den 1. januar vente færre stop ved de tyske grænser. Indenrigsministeriet vil have færre faste kontrolposter og i stedet flere mobile patruljer i et område på 30 kilometer fra grænsen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Omkring 12.000 forbundsbetjente skal stadig arbejde med opgaven. Der er altså tale om en omlægning og ikke et farvel til kontrollen."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Polens indenrigsminister, Marcin Kierwiński, roser ændringen og siger, at den gør det lettere for polakkerne at rejse. Han mener, at Polen har løftet hovedopgaven med at lukke migrationsruten gennem Belarus, og at Tyskland derfor burde ændre kurs."
+    },
+    {
+     "maerke": null,
+     "tekst": "Polen indførte selv kontrol ved den tyske grænse i juli 2025 som svar på den tyske. Den er netop forlænget til den 30. marts. Ved grænsen til Belarus har Polen bygget et højt hegn med elektronisk overvågning, og antallet af forsøg på ulovlig indrejse er faldet kraftigt."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Holland · Gaza",
+   "rubrik": "Hollandsk ret pålægger staten at hente hjertesyg dreng i Gaza",
+   "sted": "Haag",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den hollandske stat skal hjælpe en seksårig dreng fra Gaza til Holland, så han kan få en livreddende hjerteoperation. Det afgjorde appelretten i Haag onsdag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Drengen, Ghaith, er en af 111 palæstinensere, som har midlertidig opholdstilladelse i Holland, men ikke kan komme ud af Gaza. De har lagt sag an for at få hjælp til rejsen. Retten afgør sagen for de øvrige 110 den 19. januar og understreger, at onsdagens kendelse ikke siger noget om udfaldet."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Statens advokat siger, at det kræver en stor indsats at hente hele gruppen, blandt andet fordi diplomater skal flyves ind. Hun mener desuden, at beslutningen er politisk. Det gav en lavere domstol staten ret i i november."
+    },
+    {
+     "maerke": null,
+     "tekst": "Gruppens advokat afviser, at der er brug for diplomater. Ifølge hende skal staten blot sende en anmodning, og andre lande gør det uden ledsagere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/23/dutch-state-ordered-bring-6-year-old-gaza-boy-netherlands-heart-surgery"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "USA · Kina · Handel",
+   "rubrik": "USA forlænger handelsfreden med Kina til juli",
+   "sted": "Washington",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA og Kina har aftalt at forlænge pausen i deres handelskrig med et halvt år. Det oplyste den amerikanske finansminister, Scott Bessent, og handelsrepræsentant Jamieson Greer onsdag. Aftalen skulle være udløbet den 10. januar, men gælder nu til den 10. juli 2027."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Kina havde torsdag morgen endnu ikke bekræftet forlængelsen. Den kinesiske ambassade i Washington svarede ikke straks Al Jazeera. I midten af december havde det kinesiske handelsministerium dog antydet, at pausen ville fortsætte."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pausen har sænket tolden mellem verdens to største økonomier markant. USA satte sine ekstra toldsatser ned fra 145 til 30 procent, mens Kina gik fra 125 til 10 procent. Kina lovede også at købe amerikanske landbrugsvarer og at lempe eksporten af sjældne jordarter. Det er metaller, som bruges i det meste elektronik, og Kina forarbejder 90 procent af dem."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forlængelsen kommer midt i en strid om computerchips. Kongressen vedtog i denne uge en lov, der begrænser salget af de mest avancerede amerikanske chips til udlandet. Donald Trump har ikke villet love at skrive under."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Trump siger, at loven sandsynligvis vil udløse en stor handelskrig. Kina truer med modsvar. Demokraterne beskylder præsidenten for at lade Kina få avancerede chips i bytte for politisk indflydelse."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tidligere handelsforhandler Jeff Moon siger til BBC, at begge lande har brug for tiden. Trump skal finde en ordning med Beijing, og Kina håber, at reglerne med tiden bliver håndhævet mildere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": {
+    "type": "soejler",
+    "titel": "Våbenhvilen sænkede tolden kraftigt",
+    "note": "Ekstra toldsatser før og efter pausen i handelskrigen",
+    "kilder": "Al Jazeera",
+    "punkter": [
+     {
+      "etiket": "*USA's told på kinesiske varer før",
+      "tekst": "145 %",
+      "vaerdi": "145 %"
+     },
+     {
+      "etiket": "USA's told efter",
+      "tekst": "30 %",
+      "vaerdi": "30 %"
+     },
+     {
+      "etiket": "*Kinas told på amerikanske varer før",
+      "tekst": "125 %",
+      "vaerdi": "125 %"
+     },
+     {
+      "etiket": "Kinas told efter",
+      "tekst": "10 %",
+      "vaerdi": "10 %"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "FN · Ledelse",
+   "rubrik": "Catherine Pollard bliver FN's første kvindelige leder",
+   "sted": "New York",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Diplomaten Catherine Pollard fra Guyana skal lede FN i årets to første måneder. Generalforsamlingens 193 lande godkendte hende onsdag uden afstemning, og hun blev taget i ed samme dag."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Pollard tager over efter António Guterres, hvis ti år på posten slutter den 31. december. Hun får alle generalsekretærens beføjelser til og med den 28. februar. Hun er den første kvinde i spidsen for FN i organisationens 81-årige historie."
+    },
+    {
+     "maerke": null,
+     "tekst": "Løsningen er midlertidig, fordi Sikkerhedsrådet ikke kan enes. Siden juli har rådet stemt 11 gange. Ingen af de sidste syv kandidater kunne samle støtte fra alle fem lande med vetoret: USA, Rusland, Kina, Storbritannien og Frankrig. Det er første gang siden 1961, at FN ikke har kunnet vælge en ny generalsekretær."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pollard er 66 år og har arbejdet i FN siden 1989. Siden 2019 har hun haft ansvar for budget og personale. Hun overtager en organisation, der er ramt af store nedskæringer, især fra USA."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Chile · Miljø",
+   "rubrik": "Chile lukker stor kobbermine efter udslip i flod",
+   "sted": "Santiago",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Chiles minemyndighed har beordret kobberminen Los Bronces lukket, indtil den kan drives sikkert. Minen ligger nordøst for hovedstaden Santiago og ejes af det britiske selskab Anglo American."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Mellem den 25. november og den 19. december løb surt spildevand fra minen ud i et vandløb, som fører til Mapocho-floden. Væsken indeholdt blandt andet kobber, cadmium og arsen. Selskabet har registreret fem udslip."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "En anmeldelse mod selskabets ledere hævder, at vandkvaliteten er alvorligt skadet, og at myndighederne ikke fik fuld besked. Ifølge myndighederne oplyste selskabet først om det første udslip efter fire dage. Topchef Duncan Wanblad har været hos anklagerne og er ifølge mineministeren villig til at tale om erstatning."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tusinder demonstrerede onsdag foran selskabets kontor. Politiet brugte vandkanoner og tåregas."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Skadernes omfang er ikke kendt. Floderne er med til at forsyne en by med syv millioner indbyggere med drikkevand."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en stor minelastbil med fyldt lad",
+    "billedtekst": "En lastbil af den type, der kører malm i åbne kobberminer.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-okker\" d=\"M40 78 L190 70 L176 128 L78 134 Z\"/><path class=\"f-okker\" d=\"M186 92 L232 92 L240 136 L180 136 Z\"/><path class=\"f-graa\" d=\"M56 77 L84 50 L112 58 L138 42 L172 71 Z\"/><rect class=\"f-blaa\" x=\"196\" y=\"99\" width=\"26\" height=\"18\"/><circle class=\"f-moerk\" cx=\"98\" cy=\"158\" r=\"27\"/><circle class=\"f-moerk\" cx=\"212\" cy=\"160\" r=\"25\"/><circle class=\"f-hvid\" cx=\"98\" cy=\"158\" r=\"11\"/><circle class=\"f-hvid\" cx=\"212\" cy=\"160\" r=\"10\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M40 78 L190 70 L176 128 L78 134 Z\"/><path d=\"M190 70 L238 66 L238 74 L190 80\"/><path d=\"M186 92 L232 92 L240 136 L180 136 Z\"/><path d=\"M56 77 L84 50 L112 58 L138 42 L172 71\"/><path d=\"M84 50 L92 66 M112 58 L122 70 M138 42 L144 60\"/><path d=\"M196 99 L222 99 L222 117 L196 117 Z\"/><path d=\"M80 80 L96 132 M118 78 L126 130 M154 76 L154 128\"/><path d=\"M70 138 L250 138 L250 150 L240 150\"/><circle cx=\"98\" cy=\"158\" r=\"27\"/><circle cx=\"212\" cy=\"160\" r=\"25\"/><circle cx=\"98\" cy=\"158\" r=\"11\"/><circle cx=\"212\" cy=\"160\" r=\"10\"/><path d=\"M242 112 L252 138\"/></g><path class=\"vand\" d=\"M20 188 Q60 183 100 188 M120 190 Q165 185 208 189 M226 188 Q254 184 282 188 M50 200 Q90 196 130 200 M160 202 Q200 198 244 202\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+    },
+    {
+     "medie": "MercoPress",
+     "land": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/24/chile-thousands-protest-in-santiago-against-anglo-american-over-mapocho-river-pollution?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Afrika · Ebola",
+   "rubrik": "Kenya er fri for ebola, mens kampe hæmmer indsatsen i Congo",
+   "sted": "Nairobi",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Kenya erklærede sig onsdag fri for ebola efter 42 dage uden nye tilfælde. Landet havde ni smittede og to døde. Udbruddet begyndte, da en forretningsmand døde i Nairobi i oktober kort efter en rejse til Den Demokratiske Republik Congo."
+    },
+    {
+     "maerke": null,
+     "tekst": "I Congo er situationen en anden. Siden maj er mindst 6.800 mennesker døde blandt 13.566 registrerede tilfælde, viser landets egne tal. Otte provinser er ramt."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Sygdommen skyldes den sjældne Bundibugyo-type af ebola. Der findes ingen godkendt vaccine eller behandling, men forsøg er i gang. Uganda og Nigeria har også haft tilfælde i år og er begge erklæret fri igen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Lederen af Verdenssundhedsorganisationen (WHO), Tedros Adhanom Ghebreyesus, opfordrer til humanitære våbenhviler i det østlige Congo. Kampene gør det svært at spore smitten og nå frem til de syge. Alene i Djugu-området blev mindst 50.000 mennesker fordrevet på en uge i november, ifølge FN."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  }
+ ]
+}
