@@ -1,0 +1,906 @@
+{
+ "nr": 53,
+ "dato": "2026-12-26",
+ "navn": "Helsinki-Posten",
+ "design": {
+  "forside": "A",
+  "hoved": "H1",
+  "fraktur": "maguntia",
+  "saet": "soendag",
+  "margen": "lige",
+  "moduler": {
+   "norden": [
+    "M4"
+   ],
+   "europa": [
+    "M3",
+    "M3"
+   ],
+   "verden": [
+    "M1",
+    "M2"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "35 minutter var missilet i finsk luftrum, før det blev skudt ned",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "norden",
+   "overset": false,
+   "kicker": "Finland · Luftrum",
+   "rubrik": "Finland siger, at det nedskudte objekt var et russisk krydsermissil",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Det objekt, som et finsk kampfly skød ned onsdag, var efter alt at dømme et russisk krydsermissil med sprængstof om bord. Det sagde præsident Alexander Stubb på et pressemøde juledag. Samme dag indkaldte udenrigsministeriet Ruslands ambassadør og krævede en forklaring."
+    },
+    {
+     "maerke": null,
+     "tekst": "Missilet var af typen Kh-101, som Rusland bruger mod ukrainske byer og energianlæg. Ifølge luftvåbnets chef, Timo Herranen, er det første gang siden Anden Verdenskrig, at Finland har åbnet ild mod et fjendtligt mål på eget territorium."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Objektet krydsede grænsen fra sydøst onsdag kl. 11.18 finsk tid. To F-18-fly fulgte det. Kl. 11.43 gav Herranen ordre til at skyde, og ti minutter senere blev det ramt over et tyndt befolket område ved Pyhäjärvi i det centrale Finland."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kursen var en del af begrundelsen. Missilet fløj ifølge Herranen direkte mod området omkring et ammunitionslager i Haapajärvi. Resterne brændte efter nedstyrtningen, og myndighederne har siden sprængt missilet kontrolleret."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Stubb siger, at Finland ikke står over for en direkte militær trussel, og at der indtil nu ikke er grund til at tro, at missilet var rettet mod landet. Kremls talsmand, Dmitrij Peskov, vil ikke kommentere sagen, før der er lavet »en ordentlig undersøgelse«."
+    },
+    {
+     "maerke": null,
+     "tekst": "Et tegn på et uheld er, at den russiske flyveledelse i Sankt Petersborg-området advarede Finland, før missilet nåede luftrummet. Militære kilder siger dog til Yle, at Finland ikke kan bygge sine beslutninger på russiske oplysninger. Rusland kan også teste eller provokere, siger en af dem."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klart, hvorfor missilet fløj mod Finland. Den pensionerede oberstløjtnant Esa Kelloniemi peger over for Yle på en teknisk fejl eller forkert indtastede målkoordinater. Han udelukker ikke, at det var med vilje. Missilets elektronik kan måske give svar, hvis den kan reddes."
+    },
+    {
+     "maerke": null,
+     "tekst": "NATO's generalsekretær, Mark Rutte, lovede Finland fuld solidaritet. EU's udenrigschef, Kaja Kallas, talte om »hensynsløse provokationer« fra Moskva. Statsminister Petteri Orpo advarede om, at risikoen for en optrapning er reel."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hændelsen er ikke den første af sin slags. I november ramte tre russiske missiler ifølge France 24 polsk jord. Polen har siden bedt NATO-landene overveje at skyde missiler og droner ned, når de truer alliancens område. Også ukrainske droner er i år kommet ud af kurs og er styrtet ned i blandt andet Finland, Estland og Letland."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Missiltypen Kh-101",
+    "punkter": [
+     "Affyres fra bombefly og flyver normalt lavt for at undgå at blive opdaget",
+     "Er syv meter langt og vejer mere end to ton",
+     "Kan bære et sprænghoved på omkring 450 kilo",
+     "Bruges i russiske angreb på ukrainske byer og energianlæg"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "35 minutter fra grænsen til nedskydningen",
+    "note": "December 2026, finsk tid",
+    "kilder": "Yle, France 24, The Hindu",
+    "punkter": [
+     {
+      "etiket": "23. dec. kl. 11.18",
+      "tekst": "Objektet krydser grænsen fra sydøst",
+      "vaerdi": "Objektet krydser grænsen fra sydøst"
+     },
+     {
+      "etiket": "Kl. 11.43",
+      "tekst": "Luftvåbnets chef giver ordre til at skyde",
+      "vaerdi": "Luftvåbnets chef giver ordre til at skyde"
+     },
+     {
+      "etiket": "Kl. 11.53",
+      "tekst": "Et F-18-fly rammer objektet med et missil",
+      "vaerdi": "Et F-18-fly rammer objektet med et missil"
+     },
+     {
+      "etiket": "25. dec.",
+      "tekst": "Finland indkalder Ruslands ambassadør",
+      "vaerdi": "Finland indkalder Ruslands ambassadør"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264001?origin=rss"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "forside",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Rusland angriber Kyiv en time efter julens våbenhvile",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Russiske missiler ramte Kyiv natten til lørdag, godt en time efter at julens våbenhvile udløb. Mindst 11 mennesker blev såret, oplyser byens militæradministration. En etageejendom på fem etager i bydelen Desnjanskyj blev beskadiget."
+    },
+    {
+     "maerke": null,
+     "tekst": "Et infrastrukturanlæg blev også ramt. Derfor mangler hele byens østlige bred og en del af den vestlige vand, siger borgmester Vitalij Klytjko. Han har ikke oplyst, hvilket anlæg det drejer sig om. Angrebet kom i mindst to bølger, den første lidt over midnat lokal tid."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Våbenhvilen varede 48 timer og var forhandlet på plads af USA. Begge parter oplyste, at der ikke var større angreb undervejs. Langs fronten fortsatte kampene, og fredag blev mindst tre civile dræbt på ukrainsk side ifølge officielle tal."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Parterne giver hinanden skylden for bruddene. Rusland siger, at Ukraine brød våbenhvilen 3.210 gange på et døgn. Ukraine melder om mere end 1.300 russiske brud på to dage. Tallene er ikke bekræftet af uafhængige kilder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Der er aftalt to pauser mere: en omkring nytår og en omkring den ortodokse jul den 7. januar. Præsident Volodymyr Zelenskyj har foreslået én sammenhængende våbenhvile gennem alle helligdagene. Det har Rusland afvist. Kremls talsmand, Dmitrij Peskov, siger, at Moskva ikke har fået konkrete forslag til en forlængelse."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mindst 16 mennesker blev ifølge Ukraine dræbt i russiske angreb op til våbenhvilen. Også dengang blev energi- og vandforsyningen i Kyiv ramt."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Rusland: Biler igen på Krimbroen",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland åbnede fredag Krimbroen for biler under en »midlertidig ordning«, som myndighederne ikke forklarede. Få timer senere blev den lukket igen, skriver Kyiv Independent. Et vejfag styrtede sammen efter ukrainske angreb i november. En ukrainsk kanal hævder, at bilerne kørte på et af togsporene, men det er uverificeret."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/25/russia-reopens-crimean-bridge-to-car-traffic-under-unspecified-temporary-scheme-what-that-means-is-unclear-a-span-of-the-bridge-s-road-section-is-completely-destroyed"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Holland: Straffedomstol frygter for sin økonomi",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den Internationale Straffedomstol i Haag har brug for et fælles betalingssystem i euro, siger dens øverste administrative chef. USA's sanktioner fra oktober rammer virksomheder, der leverer tjenester til domstolen, også banker. Ifølge to kilder vil domstolens største bank, ABN Amro, afvikle samarbejdet i februar."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Brasilien: Politiet afværger angrebsplan",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Brasiliens føderale politi har anholdt mindst tre mistænkte, som ifølge efterforskerne planlagde angreb på regeringen, parlamentet og domstolene i hovedstaden. En af dem havde et automatvåben og en sprængladning. Præsident Lula indsættes igen den 5. januar, men politiet har ikke fundet klare tegn på, at angrebet skulle ske den dag."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Ecuador: 17 dræbt af jordskred",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst 17 mennesker er omkommet i oversvømmelser og jordskred i Ecuador, især i kystprovinsen Esmeraldas. Regnen hænger sammen med vejrfænomenet El Niño. Ifølge FN's vejrorganisation, WMO, er årets El Niño den stærkeste, siden målingerne begyndte i 1950. Landet har været i undtagelsestilstand siden midten af december."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Nigeria: 19 omkommer i trængsel",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst 19 mennesker døde juledag, da en stor menneskemængde søgte mad i byen Calabar i det sydlige Nigeria. 15 af dem var kvinder. Folk var tilsyneladende mødt op på grund af forkerte oplysninger om uddeling af ris. Ungdomsgruppen, der holder til på stedet, afviser at have indbudt til den."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Kuwait: Irakisk milits bag droneangreb",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den iransk støttede milits Kataeb Hizbollah i Irak siger, at den stod bag torsdagens droneangreb på Kuwait. Målet var ifølge gruppen en amerikansk base. Den kalder det hævn for et angreb mandag, hvor en af dens ledere og tre iranere blev dræbt. Kuwait taler om en farlig optrapning."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Finland · Luftrum",
+   "rubrik": "Finland undersøger ny mulig russisk krænkelse",
+   "sted": "Porvoo",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Et russisk militærfly mistænkes for at have krænket Finlands luftrum fredag aften. Det skete over Den Finske Bugt ud for Porvoo øst for Helsinki, oplyser forsvarsministeriet. Finske Hornet-kampfly gik på vingerne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Antti Häkkänen siger, at Finland ser alvorligt på sagen, og at en undersøgelse er gået i gang med det samme. Det er grænsevagten, der står for den."
+    },
+    {
+     "maerke": null,
+     "tekst": "Meldingen kom få timer efter, at præsident Alexander Stubb havde fortalt om det russiske krydsermissil, der blev skudt ned onsdag. Der er dog forskel på de to sager. Ifølge grænsevagten var et enkelt fly kortvarigt inde på finsk side, og hændelsen ligner tidligere krænkelser i området."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Krænkelsen er endnu kun en mistanke. Grænsevagten offentliggør resultatet, når undersøgelsen er færdig."
+    },
+    {
+     "maerke": null,
+     "tekst": "Russiske militærfly blev også mistænkt for at krænke luftrummet ved Porvoo i maj og juni 2025. I år er der meldt om lignende sager over Den Finske Bugt i maj og august."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264022?origin=rss"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Estland · Luftfart",
+   "rubrik": "Estland vil have fem millioner flypassagerer i 2030",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Estlands regering afviser, at landet mangler en plan for sin luftfart. Infrastrukturminister Kuldar Leis henviser til, at Tallinns lufthavn har fået 19 nye ruter på to år. Målet er fem millioner passagerer om året ved udgangen af 2030, mod 3,5 millioner i 2025."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kritikken kommer fra Henrik Hololei, tidligere generaldirektør for transport i EU-Kommissionen. Han sagde i begyndelsen af december til ERR, at Estland ikke har nogen egentlig strategi. Han opfordrede også lufthavnen til at droppe sin »kamp med Ryanair«, så landet kan få flere forbindelser."
+    },
+    {
+     "maerke": null,
+     "tekst": "Lufthavnen flyver i dag til 42 byer, og målet er mindst 60. I årets første 11 måneder rejste 3,54 millioner passagerer gennem lufthavnen, hvilket er rekord."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Leis siger, at Ryanair er vigtig for Estland, og at han har tilbudt selskabet et konstruktivt samarbejde. Selskaber, der åbner nye ruter, kan få op til 90 procent rabat på lufthavnsafgifterne. Ordningen gælder på samme vilkår for alle."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af et passagerfly over skyer",
+    "billedtekst": "Tallinns lufthavn har i dag ruter til 42 byer. Målet er mindst 60.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-hvid\" d=\"M40 112 Q52 92 84 90 L226 90 Q256 92 270 106 Q258 120 226 124 L84 126 Q50 126 40 112 Z\"/><path class=\"f-blaa\" d=\"M226 90 L252 48 L272 48 L262 98 Z\"/><path class=\"f-graa\" d=\"M136 116 L176 116 L222 166 L202 166 Z\"/><path class=\"f-graa\" d=\"M140 90 L166 90 L194 60 L180 60 Z\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M40 112 Q52 92 84 90 L226 90 Q256 92 270 106 Q258 120 226 124 L84 126 Q50 126 40 112 Z\"/><path d=\"M226 90 L252 48 L272 48 L262 98\"/><path d=\"M136 116 L176 116 L222 166 L202 166 Z\"/><path d=\"M140 90 L166 90 L194 60 L180 60 Z\"/><path d=\"M54 104 L68 97 L78 98 L76 106 Z\"/><path d=\"M94 102 L100 102 M108 102 L114 102 M122 102 L128 102 M136 102 L142 102 M150 102 L156 102 M164 102 L170 102 M178 102 L184 102 M192 102 L198 102 M206 102 L212 102\"/><ellipse cx=\"160\" cy=\"142\" rx=\"18\" ry=\"8\"/></g><path class=\"vand\" d=\"M20 190 Q40 176 60 188 Q80 172 104 188 M150 200 Q172 186 194 198 Q214 184 240 200 M30 60 Q46 48 62 58 Q76 48 92 60\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610233561/minister-19-new-destinations-prove-estonia-s-aviation-strategy-viable"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Estland · Erhverv",
+   "rubrik": "Estiske virksomheder skærer ned på julegaverne",
+   "sted": "Võru",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Små estiske producenter melder om en ujævn julehandel. Nogle sælger mange lokale gaver til private, men flere mærker, at virksomhederne bruger langt færre penge på gavepakker end tidligere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Osteproducenten Andre Farm plejer at sælge omkring 10.000 gavesæt i sæsonen. I år bliver det næppe til mere end 3.000, siger ejeren, Erika Koroleva, til ERR. Hun vurderer, at firmaerne er usikre på deres økonomi. Andre små producenter siger ifølge hende, at de ikke kan huske en så stille jul i de seneste år."
+    },
+    {
+     "maerke": null,
+     "tekst": "Vingården Uue-Saaluse fortæller om det samme. Kunderne vælger billigere og mindre varer og pakker selv gaverne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det går bedre for chokoladefabrikken Namm i Võru. Den har lavet næsten 70.000 plader chokolade til jul, og dens nye gaveæsker er blevet bedre modtaget end ventet. Omkring 60 procent af årets omsætning kommer i de sidste tre måneder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610233594/estonian-small-producers-report-mixed-christmas-sales-as-businesses-cut-spending"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Cypern · Genforening",
+   "rubrik": "Tilhængere af genforening overtager magten i Nordcypern",
+   "sted": "Nicosia",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Partier, der ønsker et genforenet Cypern, er blevet enige om at danne regering i den tyrkisk-cypriotiske del af øen. Det oplyste den kommende premierminister, Sıla Usar İncirli, fredag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hendes centrum-venstre-parti, CTP, vandt 25 af 50 pladser ved valget i begyndelsen af december. Tre medlemmer fra et andet parti går med i regeringen og sikrer den flertal."
+    },
+    {
+     "maerke": null,
+     "tekst": "Cypern har været delt siden 1974, da Tyrkiet besatte den nordlige del efter et kup, der skulle slutte øen til Grækenland. Kun Tyrkiet anerkender Nordcypern som stat. Republikken Cypern i syd er medlem af EU."
+    },
+    {
+     "maerke": null,
+     "tekst": "For første gang siden 2019 går både præsidenten og regeringschefen i nord ind for en føderal løsning. Den tidligere regering ville have to stater. Tyrkiets vicepræsident, Cevdet Yılmaz, har lovet at arbejde sammen med İncirli."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er åbent, om skiftet fører til nye forhandlinger. De seneste formelle samtaler brød sammen i 2017. FN har dog netop meldt om en aftale om flere grænseovergange på øen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Rusland · Værnepligt",
+   "rubrik": "Putin vil indkalde 286.000 værnepligtige i 2027",
+   "sted": "Moskva",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland vil indkalde 286.000 mænd mellem 18 og 30 år til værnepligt næste år. Præsident Vladimir Putin har underskrevet dekretet, som er offentliggjort på regeringens juridiske portal. Tallet for 2026 var 261.000."
+    },
+    {
+     "maerke": null,
+     "tekst": "Indkaldelser og lægeundersøgelser sker hele året. Det blev muligt med en lov fra 2025. De værnepligtige møder dog kun ind i to perioder, om foråret og sommeren og igen fra oktober, skriver Polsat News."
+    },
+    {
+     "maerke": null,
+     "tekst": "Antallet er højere end i de fleste af de seneste år, men ikke det højeste. I 2025, efter at aldersgrænsen var hævet fra 27 til 30 år, blev 295.000 indkaldt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Samtidig vokser hærens tilladte størrelse. Putin har hævet den fem gange i år, senest i december. Den er nu på godt 2,4 millioner personer, og af dem er omkring 1,55 millioner soldater."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Putin siger, at udvidelsen ikke skyldes russisk aggressivitet, men at NATO har fået nye medlemmer."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+    },
+    {
+     "medie": "Polsat News",
+     "land": "Polen",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-12-25/kolejne-miesiace-poboru-do-rosyjskiej-armii-wladimir-putin-podpisal-dekret/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Serbien · Præsidentvalg",
+   "rubrik": "Vučićs parti boykotter søndagens valg i Serbien",
+   "sted": "Beograd",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Serbien vælger søndag ny præsident, men landets største oppositionsparti stiller ikke op. Det Serbiske Fremskridtsparti (SNS), som ledes af den tidligere præsident Aleksandar Vučić, opfordrer sine vælgere til at blive hjemme."
+    },
+    {
+     "maerke": null,
+     "tekst": "Partiet dominerede serbisk politik i 14 år. For to måneder siden tabte det parlamentsvalget til Studenterlisten, der udspringer af studenterbevægelsen. Siden har parlamentet fået nye udvalg, og der har været en bølge af anholdelser. En ny regering er endnu ikke på plads."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tre kandidater stiller op. Universitetsprofessor Radomir Šaičić har støtte fra studenterbevægelsen. Ivica Dačić leder Serbiens Socialistiske Parti og er fungerende indenrigsminister. Den tredje er forretningsmanden Bogoljub Karić, som står i spidsen for sin egen bevægelse, Serbiens Styrke."
+    },
+    {
+     "maerke": null,
+     "tekst": "Valget afgør, hvem der skal være præsident, mens landet stadig venter på en regering efter magtskiftet i oktober."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Balkan Insight",
+     "land": "Serbien",
+     "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Holland · Kriminalitet",
+   "rubrik": "Hollændere anholdt for sprængning af tyske pengeautomater",
+   "sted": "Amsterdam",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Syv hollændere er anholdt i Amsterdam eller udleveret til Tyskland i tre sager om sprængning af pengeautomater. Mændene er mistænkt for angreb i flere tyske delstater, skriver NL Times."
+    },
+    {
+     "maerke": null,
+     "tekst": "En 21-årig mand fra Amsterdam blev anholdt i slutningen af november efter ønske fra politiet i Bayern. Han mistænkes for at have medvirket til mindst fire sprængninger fra 2023 til 2025. Ved en af dem blev en bankfilial i Stadtlauringen så ødelagt, at hele bygningen måtte rives ned."
+    },
+    {
+     "maerke": null,
+     "tekst": "Fire andre mænd mellem 21 og 43 år blev overført til Tyskland den 17. december. De er mistænkt for seks sprængninger og blev fængslet af en dommer i Osnabrück."
+    },
+    {
+     "maerke": null,
+     "tekst": "I den tredje sag er to beboere fra Amsterdam anholdt, mens de ifølge myndighederne forberedte et angreb i Gütersloh."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Ingen af mændene er dømt. En hollandsk domstol skal afgøre, om den 21-årige kan udleveres."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/25/five-dutch-nationals-arrested-amsterdam-suspected-atm-bombings-germany"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Japan · Forsvar",
+   "rubrik": "Japans regering vil øge forsvarsbudgettet med næsten 50 procent",
+   "sted": "Tokyo",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Japans regering godkendte fredag et rekordstort forsvarsbudget på mere end 13,4 billioner yen, svarende til 77,3 milliarder euro. Det er næsten 50 procent mere end i år. Budgettet gælder fra april og er det første under den sikkerhedsstrategi, regeringen vedtog i sidste uge."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pengene skal især gå til droner og våben, der er svære at opdage. Der er afsat 400 milliarder yen til at udvikle og masseproducere droner til rekognoscering og angreb. Flåden får en ny enhed for ubemandede fartøjer, og 43 milliarder yen går til en dieseldrevet ubåd, der kan affyre missiler lodret. Embedsmænd peger på erfaringer fra Ukraine og på, at befolkningen bliver ældre og mindre."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Regeringen begrunder oprustningen med Kinas voksende militære aktivitet ved det sydvestlige Japan og i Stillehavet. Forholdet til Beijing har været anspændt i mere end et år, efter at premierminister Sanae Takaichi udtalte sig om Taiwan."
+    },
+    {
+     "maerke": null,
+     "tekst": "Strategien lægger op til udgifter på 66,3 billioner yen over fem år. I 2031 vil de årlige udgifter være omkring 3 procent af bruttonationalproduktet. USA har bedt om mindst 3,5 procent."
+    },
+    {
+     "maerke": null,
+     "tekst": "Japan vil også betale mere for de amerikanske styrker i landet. Støtten stiger med 57 procent til 1,66 billioner yen over fem år fra 2027."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke afgjort, om Japan skal udvikle en atomdrevet ubåd. Planen deler befolkningen i et land, der blev ramt af to atombomber i 1945. Takaichi siger, at beslutningen falder senest i marts 2028."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en ubåd i overfladen",
+    "billedtekst": "Japan vil udvikle en dieseldrevet ubåd, der kan affyre missiler lodret.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-graa\" d=\"M24 134 Q34 108 76 106 L228 106 Q262 110 282 134 Z\"/><path class=\"f-moerk\" d=\"M122 106 L128 66 L178 66 L186 106 Z\"/><path class=\"f-roed\" d=\"M24 134 L282 134 Q262 148 226 150 L78 150 Q38 148 24 134 Z\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M24 134 Q34 108 76 106 L228 106 Q262 110 282 134 Q262 148 226 150 L78 150 Q38 148 24 134 Z\"/><path d=\"M122 106 L128 66 L178 66 L186 106\"/><path d=\"M24 134 L282 134\"/><path d=\"M146 66 L146 34 L156 34 M164 66 L164 44\"/><path d=\"M194 106 L194 100 L206 100 L206 106 M212 106 L212 100 L224 100 L224 106\"/><path d=\"M106 82 L126 82 M182 82 L200 82\"/><path d=\"M262 116 L272 88 L284 88 L282 134\"/></g><path class=\"vand\" d=\"M8 162 Q24 152 40 162 Q56 172 72 162 Q88 152 104 162 Q120 172 136 162 Q152 152 168 162 Q184 172 200 162 Q216 152 232 162 Q248 172 264 162 Q278 152 292 162 M30 182 Q46 172 62 182 Q78 192 94 182 M150 186 Q166 176 182 186 Q198 196 214 186\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+    },
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sudan · Borgerkrig",
+   "rubrik": "Sudans hær melder om angreb fra Etiopien",
+   "sted": "Gedaref",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sudans hær og militsen RSF kæmpede fredag tæt på grænsen til Etiopien. Hæren siger, at RSF-krigere krydsede grænsen ved daggry og angreb dens stillinger i delstaten Gedaref. Samme dag dræbte droneangreb tre mennesker i byen Gedaref ifølge en medicinsk kilde."
+    },
+    {
+     "maerke": null,
+     "tekst": "RSF (Rapid Support Forces) er en paramilitær gruppe, der er i krig med hæren. Dens vigtigste områder ligger i det vestlige Sudan. Fredagens kampe foregik i den modsatte ende af landet, ved grænsebyen Gallabat."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Begge sider siger, at de vandt. Hæren hævder, at den slog angrebet tilbage og dræbte og sårede snesevis af krigere. Alliancen omkring RSF taler om et »ydmygende nederlag« til hæren og siger, at dens styrker rykker frem."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Ingen af parternes forklaringer er bekræftet af uafhængige kilder. En lokal embedsmand og beboere siger til Reuters, at artilleri også ramte boliger og tankstationer inde i Etiopien. En beboer så omkring 50 sårede civile på et hospital i den etiopiske by Genda Wuha."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sudans udenrigsministerium beskylder Etiopien for at hjælpe RSF med våben og forsyninger. Det kræver hastemøder i Den Afrikanske Union og Den Arabiske Liga samt en uafhængig undersøgelse."
+    },
+    {
+     "maerke": null,
+     "tekst": "Etiopien afviser at tage parti. Dagen før kampene sagde premierminister Abiy Ahmed, at RSF havde fået besked på at holde sig væk fra grænsen. Han tilbød også at være vært for fredsforhandlinger. G7-landene advarede i sidste uge om militær opbygning langs grænsen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "DR Congo · Ebola",
+   "rubrik": "Oprørere melder om fire gange så mange ebolatilfælde",
+   "sted": "Kinshasa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Der er registreret langt flere ebolatilfælde i de oprørskontrollerede dele af det østlige DR Congo, end regeringens tal viser. Det fremgår af dokumenter, som nyhedsbureauet Reuters har set."
+    },
+    {
+     "maerke": null,
+     "tekst": "Myndighederne i områderne, der styres af oprørere med støtte fra Rwanda, har talt 44 tilfælde og 24 dødsfald. De nationale tal viser 11 tilfælde og 7 dødsfald samme steder."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "De høje tal står i en rapport fra oprørernes sundhedsberedskab den 13. december. To medarbejdere i Verdenssundhedsorganisationen (WHO) har over for Reuters bekræftet dem."
+    },
+    {
+     "maerke": null,
+     "tekst": "De fleste tilfælde er fra slutningen af november. Hjælpeorganisationer fik tallene i begyndelsen af december, men tre uger senere er de stadig ikke med i den nationale opgørelse."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Oprørerne siger, at de deler prøvesvar, så snart de har dem. Sundhedsministeriet har ikke svaret på Reuters' henvendelse. WHO kender til forskellen og arbejder sammen med regeringen om at få tallene til at stemme."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Somalia · FN",
+   "rubrik": "FN forlænger fredsmission i Somalia uden sikker finansiering",
+   "sted": "New York",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "FN's Sikkerhedsråd har forlænget Den Afrikanske Unions fredsmission i Somalia med et år. Beslutningen fra onsdag giver lov til op til 11.826 soldater og politifolk indtil udgangen af 2027. Samtidig skal 21 militære poster lukkes eller overdrages inden udgangen af næste år."
+    },
+    {
+     "maerke": null,
+     "tekst": "Missionen støtter regeringen mod al-Shabaab, en gruppe med forbindelse til al-Qaeda. Den har kæmpet mod staten i næsten to årtier."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pengene er det store problem. Storbritannien har lovet yderligere 20 millioner dollar og er ifølge sin FN-ambassadørs stedfortræder det eneste land, der har givet tilsagn for tiden efter 2026. USA er imod, at missionen betales over FN-landenes faste bidrag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Flere soldater er også på vej væk. Uganda, der som det første land sendte styrker i 2007, vil have alle sine soldater ude inden udgangen af 2027."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om Somalia selv kan tage over. Regeringen har foreslået en gradvis overgang frem til slutningen af 2028."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Bangladesh · Politik",
+   "rubrik": "Dødsdømt ekspremierminister vil vende hjem til Bangladesh",
+   "sted": "Gopalganj",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Bangladeshs afsatte premierminister Sheikh Hasina vil vende hjem mandag den 28. december. Det siger hendes parti, Awami League. Hun skal efter planen krydse grænsen fra Indien ved Benapole om morgenen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hasina flygtede til Indien i august 2024 efter et oprør ledet af studerende. Ifølge en FN-rapport blev 1.400 mennesker dræbt, da myndighederne slog ned på protesterne. Hun er siden dømt til døden uden selv at være til stede."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Hasina afviser, at hun gav ordre til at slå hårdt ned på demonstranterne. Hendes tilhængere kræver, at forbuddet mod partiets politiske aktiviteter bliver ophævet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Udsigten til hendes hjemkomst har skabt uro. I sidste uge blev mindst ni mennesker dræbt i sammenstød mellem tilhængere og sikkerhedsstyrker i hendes højborg Gopalganj og nabodistriktet Madaripur."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke sikkert, at hun kommer ind i landet. Bangladeshs ambassade i Indien kalder planen ulovlig og siger, at politiet vil gribe ind."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+    }
+   ]
+  }
+ ]
+}
