@@ -1,0 +1,11 @@
+Takaichi instructs government to shift to postquantum cryptography
+The Japan Times (Japan) · 26.12.2026 kl. 00.40
+https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/
+
+Prime Minister Sanae Takaichi has instructed relevant ministers to switch the encryption technologies used in high-priority government information systems to postquantum cryptography, or PQC, by 2031.
+PQC is a technology that is difficult to break even with large-scale quantum computers.
+The government is stepping up efforts to strengthen its protection of classified information amid growing risks of code-breaking due to advances in artificial intelligence and other technologies.
+Takaichi gave the instruction Friday at a meeting of the government’s Cybersecurity Strategic Headquarters at the prime minister’s office. Concerns have been raised that existing encryption technologies could be broken as quantum computers advance.
+The National Cybersecurity Office will draw up a road map for the transition by the end of the current fiscal year through March. The government aims to complete the transition across all government systems by 2035, while prioritizing systems containing important data related to national security and other sensitive information.
+Takaichi also instructed the ministers to check how well private-sector companies are prepared for cyberattacks and other threats during the year-end and New Year holidays.
+“Cyberthreats are directly linked to people’s lives, economic activities and national security,” she said, calling on public and private sectors to join forces to enhance their response capabilities.
