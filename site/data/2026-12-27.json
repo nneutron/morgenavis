@@ -1,0 +1,822 @@
+{
+ "nr": 54,
+ "dato": "2026-12-27",
+ "navn": "Libanon-Tidende",
+ "design": {
+  "forside": "B",
+  "hoved": "H4",
+  "fraktur": "cook",
+  "saet": "arkiv",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M2",
+    "M1"
+   ],
+   "europa": [
+    "M3",
+    "M3"
+   ],
+   "verden": [
+    "M1",
+    "M3"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "57 lande skal godkende OSCE's næste fire formandskaber",
+ "kortnyt_titel": "I korte træk",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "verden",
+   "overset": false,
+   "kicker": "Libanon · Krig",
+   "rubrik": "Israel angriber Hizbollahs øverste militære leder syd for Beirut",
+   "sted": "Beirut",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Israel angreb lørdag en boligblok syd for Beirut for at ramme Hizbollahs stabschef, Bilal Abu Issa. Det er det israelske angreb, der er kommet tættest på Libanons hovedstad i flere måneder. Samtidig spærrede Hizbollahs tilhængere vejene til byens lufthavn, og myndighederne indstillede flyvningen."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Libanons statslige nyhedsbureau oplyser, at en boligblok i området Dohet al-Hoss blev ramt. Israels militær siger, at Abu Issa var målet. Det er det første angreb på et ledende medlem af Hizbollah, siden Gadi Eisenkot blev israelsk premierminister den 10. december."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klart, om Abu Issa er død. Israelske medier skriver, at militæret regner med, at han sandsynligvis blev dræbt, men at det venter på en endelig bekræftelse. Hizbollah havde natten til søndag ikke udtalt sig, og der var ingen tal for døde og sårede."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Israel siger, at angrebet skulle fjerne »en umiddelbar trussel«. En israelsk militærtalsmand kalder Abu Issa drivkraften bag Hizbollahs forsøg på at genopbygge sin militære styrke. Hizbollah fastholder, at gruppen har ret til at bære våben, og kalder sig den eneste reelle modstand mod Israel."
+    },
+    {
+     "maerke": null,
+     "tekst": "Krigen mellem Israel og den iranskstøttede gruppe brød ud igen i marts. I juni blev parterne bag en rammeaftale enige om, at Israel skulle trække sig ud af Sydlibanon, mens Hizbollah skulle afvæbnes. Ingen af delene er sket, og Hizbollah afviser aftalen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Angrebet falder midt i en indre magtkamp. Hizbollahs tilhængere har demonstreret siden den 1. december, hvor regeringen sendte en sag om et halvt ton beslaglagt sprængstof til landets højeste domstol for sikkerhedssager. Efter to dages julepause genoptog de lørdag protesterne og dyngede jord og murbrokker op på vejen til lufthavnen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Rejsende måtte klatre over spærringerne med deres bagage. Flypersonalet kunne ikke nå frem, og derfor blev al flytrafik indstillet fra søndag morgen. Al Jazeera skriver, at pausen skulle vare til kl. 12 søndag, mens BBC skriver mandag. Selskabet Middle East Airlines aflyste 36 fly."
+    },
+    {
+     "maerke": null,
+     "tekst": "Præsident Joseph Aoun siger, at han er klar til dialog uden betingelser, men at regeringens beslutninger står fast. Hizbollah vil fortsætte protesterne, indtil de bliver trukket tilbage. Ifølge Libanons sundhedsministerium har israelske angreb dræbt mindst 4.390 mennesker i landet siden marts."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Manden, Israel gik efter",
+    "punkter": [
+     "Bilal Abu Issa er Hizbollahs stabschef og nummer to efter lederen Naim Qassem",
+     "Han overtog posten for omkring et år siden, da Israel dræbte forgængeren Haytham Ali Tabatabai i Beirut",
+     "Er han dræbt, er han den tredje militære leder af Hizbollah, som Israel har dræbt siden oktober 2023"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Våbenhvilen fra juni har ikke skabt ro i Libanon",
+    "note": "Vigtige skridt i 2026",
+    "kilder": "AP, Al Jazeera, BBC",
+    "punkter": [
+     {
+      "etiket": "2. marts",
+      "tekst": "Hizbollah sender raketter mod Israel, og krigen bryder ud igen",
+      "vaerdi": "Hizbollah sender raketter mod Israel, og krigen bryder ud igen"
+     },
+     {
+      "etiket": "Juni",
+      "tekst": "Rammeaftale: Israel skal ud, og Hizbollah skal afvæbnes",
+      "vaerdi": "Rammeaftale: Israel skal ud, og Hizbollah skal afvæbnes"
+     },
+     {
+      "etiket": "1. dec.",
+      "tekst": "Hizbollahs protester mod Libanons regering begynder",
+      "vaerdi": "Hizbollahs protester mod Libanons regering begynder"
+     },
+     {
+      "etiket": "10. dec.",
+      "tekst": "Gadi Eisenkot bliver Israels premierminister",
+      "vaerdi": "Gadi Eisenkot bliver Israels premierminister"
+     },
+     {
+      "etiket": "26. dec.",
+      "tekst": "Israel angriber stabschefen syd for Beirut",
+      "vaerdi": "Israel angriber stabschefen syd for Beirut"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Israel: Ny protest ender i uro",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tusinder demonstrerede lørdag aften i Tel Aviv mod premierminister Gadi Eisenkots nye regering. Politiet oplyser, at omkring 31 betjente blev såret og 29 personer anholdt. Tidligere premierminister Benjamin Netanyahu talte til mængden på video og bad den undgå vold. Eisenkot advarer mod »farlig ophidselse« og holder søndag et møde om truslerne mod folkevalgte."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Nigeria: 21 dør i ny trængsel",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst 21 mennesker blev lørdag dræbt i trængsel ved en uddeling af mad og julegaver i delstaten Bauchi i det nordlige Nigeria. Tusinder var mødt op ved delstatsregeringens bygning. Dagen før døde mindst 19 mennesker på lignende måde i byen Calabar i syd. Politiet undersøger, hvad der skete."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Storbritannien: Ny fregat tager vand ind",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Brandvæsenet blev lørdag kaldt til et værft i Glasgow, fordi der var trængt vand ind i flådens nye fregat HMS Glasgow. Ingen kom til skade, oplyser BAE Systems, der bygger skibet. Fregatten er den første af otte af typen Type 26, som især skal jage ubåde. De skal efter planen tages i brug fra 2028."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Sydkorea: Atomubåd mangler brændstof",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sydkorea er begyndt at forberede sin første atomdrevne ubåd, siger præsident Lee Jae Myung. Der er sat penge af til en detaljeret plan. Landet mangler dog stadig en aftale med USA om at købe beriget uran til reaktoren. Ubåden skal ikke have atomvåben, og den første ventes søsat i midten af 2030'erne."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Norge · OSCE",
+   "rubrik": "Norge skal lede Europas største sikkerhedsorganisation fra nytår",
+   "sted": "Wien",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Norge overtager efter planen formandskabet for OSCE den 1. januar. Det blev de 57 medlemslande enige om på et hastemøde i Wien lørdag. Aftalen afslutter måneders strid, som kunne have efterladt organisationen uden ledelse ved årsskiftet."
+    },
+    {
+     "maerke": null,
+     "tekst": "OSCE er Organisationen for Sikkerhed og Samarbejde i Europa. Den blev skabt under den kolde krig og har både Rusland, Ukraine og USA som medlemmer. Den arbejder blandt andet med at forebygge konflikter, observere valg og kontrollere våben."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Efter Norge følger Aserbajdsjan i 2028, Østrig i 2029 og Armenien i 2030. Schweiz, der har formandskabet nu, har bekræftet aftalen. Udenrigsminister Ignazio Cassis kalder den et stort skridt mod at sikre, at organisationen kan handle de næste fire år."
+    },
+    {
+     "maerke": null,
+     "tekst": "Alle beslutninger i OSCE kræver enstemmighed. Ifølge Radio Free Europe var det til sidst især Georgien, der stod i vejen, fordi landet selv ville have formandskabet. Georgien gav sig, efter at der blev lagt op til en arbejdsgruppe om at lade posten gå på skift i alfabetisk orden."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Aftalen er endnu ikke endelig. Udenrigsministrene har fem dage til at gøre indsigelse, og protesterer blot ét land skriftligt, falder den."
+    },
+    {
+     "maerke": null,
+     "tekst": "Diplomater siger til AP, at formandskabet er særlig vigtigt på grund af krigen i Ukraine. Uden en formand kan OSCE ikke forlænge vigtige missioner eller sende nye ud, hvis der kommer en våbenhvile. Fra 2014 til 2022 overvågede organisationen kampene i det østlige Ukraine."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Estland · Forsvar",
+   "rubrik": "Estland gør værnepligten til 12 måneder for alle",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Estlands forsvar indfører næste år en fast værnepligt på 12 måneder. I dag varer tjenesten 8 eller 11 måneder. De første seks måneder går med uddannelse og de sidste seks med beredskab."
+    },
+    {
+     "maerke": null,
+     "tekst": "Værnepligtige bliver fremover kun indkaldt i februar og august mod tre gange om året i dag. I år har forsvaret taget knap 1.200 værnepligtige ind i stedet for de sædvanlige 4.000. Det har givet de faste soldater tid til at lære nyt og lægge planerne om."
+    },
+    {
+     "maerke": null,
+     "tekst": "Uddannelsen bygger på erfaringer fra Ukraine. De nye soldater skal fra begyndelsen lære at opdage og bekæmpe droner, og de skal kunne skjule sig for varmekameraer. Kamp i skyttegrave får også mere plads."
+    },
+    {
+     "maerke": null,
+     "tekst": "Oberst Margot Künnapuu, der leder forsvarets uddannelsesafdeling, bekræfter, at Estland arbejder sammen med ukrainerne. Hun vil ikke fortælle, hvor tæt samarbejdet er. Hun siger også, at de værnepligtige nok må regne med sjældnere at komme hjem på orlov."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610234095/estonia-s-conscription-reform-to-adopt-ukraine-lessons-12-month-model"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Rusland · Murmansk",
+   "rubrik": "Putin henter ny guvernør i Murmansk fra besat område",
+   "sted": "Murmansk",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Ruslands præsident, Vladimir Putin, har udnævnt Semjon Masjkautsan til fungerende guvernør i Murmansk, der grænser op til Norge og Finland. Den 36-årige embedsmand kommer fra en post som leder af den russiske besættelsesadministration i den ukrainske region Kherson."
+    },
+    {
+     "maerke": null,
+     "tekst": "Han bliver landets yngste guvernør. Forgængeren, Andrej Tjibis, blev anholdt den 25. november og sidder varetægtsfængslet, sigtet for underslæb og bestikkelse. Kreml brugte mere end en måned på at finde en afløser."
+    },
+    {
+     "maerke": null,
+     "tekst": "Masjkautsan har siden 2024 været på EU's sanktionsliste for at undergrave Ukraines territoriale integritet. Ifølge The Barents Observer er han den sjette regionale leder, der får posten efter at have arbejdet i de områder, Rusland annekterede i 2022."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "En unavngiven kilde tæt på præsidentens administration siger til mediet Meduza, at det var svært at finde civile kandidater. Budgetterne er pressede, og sikkerhedstjenesterne følger regionen tæt. Oplysningen kan ikke efterprøves."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/news/putin-appoints-new-murmansk-governor-from-russianoccupied-ukraine/464476"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Estland · Kirke",
+   "rubrik": "Moskvatro kirke i Estland skifter leder under pres",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den estiske kirke, der hører under den russisk-ortodokse kirke i Moskva, har valgt biskop Daniel af Tartu som ny formand for sin ledelse. Han afløser metropolit Eugene, som Estland anser for en trussel mod sikkerheden."
+    },
+    {
+     "maerke": null,
+     "tekst": "Valget skete på et ekstraordinært møde fredag, to dage før en frist udløb. En ny lov forbyder personer, der har mistet opholdstilladelsen af hensyn til landets sikkerhed, at sidde i ledelsen af et trossamfund eller virke som præster."
+    },
+    {
+     "maerke": null,
+     "tekst": "Eugene er russisk statsborger og måtte forlade Estland i februar 2024. Efterretningstjenesten siger, at han har støttet Ruslands krig mod Ukraine og hjulpet Kremls politik i Estland."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Eugene er uenig i, at han udgør en trussel, men foreslog selv udskiftningen på grund af kirkens vanskelige situation. Kirken siger, at han fortsat er dens åndelige overhoved, mens Daniel tager sig af den daglige ledelse."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610233981/estonian-christian-orthodox-church-replaces-metropolitan-eugene-as-synod-chair"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Finland · Pension",
+   "rubrik": "Finske pensionister siger nej til lavere pension",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tre ud af fire finske pensionister er imod at spare på de pensioner, der allerede bliver udbetalt. Det viser en undersøgelse, som Taloustutkimus har lavet for Yle. Under en femtedel er klar til at acceptere besparelser."
+    },
+    {
+     "maerke": null,
+     "tekst": "Spørgsmålet fylder mere og mere i debatten frem mod valget til foråret. Forslagene går blandt andet ud på at fastfryse den årlige regulering af pensionerne eller at sætte skatten på dem op."
+    },
+    {
+     "maerke": null,
+     "tekst": "Modstanden er størst blandt pensionister under 69 år og blandt dem med små pensioner. Af dem, der får mere end 4.000 euro om måneden, vil en tredjedel godt være med til at spare. Gennemsnittet er omkring 2.200 euro."
+    },
+    {
+     "maerke": null,
+     "tekst": "Næsten halvdelen vil hellere have, at besparelserne kun rammer fremtidige pensioner. Finland udbetaler pension til knap 1,6 millioner mennesker."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20263026?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Polen · Luftrum",
+   "rubrik": "Russisk drone styrter ned i Polen efter to minutter i luftrummet",
+   "sted": "Hrubieszów",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En drone, som Polen mener er russisk, fløj lørdag aften ind over landets østlige grænse og styrtede ned syd for byen Hrubieszów. Ingen kom til skade. Det skete, mens Rusland angreb byer i Ukraine med droner."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Dronen krydsede grænsen kl. 19.24 og var i polsk luftrum i omkring to et halvt minut, oplyser forsvarsminister Władysław Kosiniak-Kamysz. Den nåede at flyve omkring 20 kilometer. Vraget blev fundet 13 kilometer fra Hrubieszów, hvor der ingen huse er i nærheden."
+    },
+    {
+     "maerke": null,
+     "tekst": "Beboere i en række områder i det østlige og sydøstlige Polen fik en advarsel fra myndighederne om fare for luftangreb og besked om at finde et sikkert sted. Anklagemyndigheden undersøger nu sagen."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Polens militær vurderer foreløbigt, at dronen sandsynligvis kom ud af kurs, fordi Ukraine forstyrrede dens signaler elektronisk. Undersøgelsen er ikke færdig. Premierminister Donald Tusk har været i løbende kontakt med forsvars- og indenrigsministeren."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tidligere samme dag blev det kendt, at to polske kampfly havde opsnappet et russisk rekognosceringsfly over internationalt farvand i Østersøen. Finland skød den 23. december et russisk krydsermissil ned og undersøger desuden en mulig krænkelse juledag."
+    },
+    {
+     "maerke": null,
+     "tekst": "I november styrtede tre russiske missiler ned i Polen. Siden har regeringen i Warszawa presset på for, at Nato-landene overvejer at skyde missiler og droner ned, før de når alliancens område. Polen vil også oprette en flyveforbudszone langs grænsen til Ukraine i begyndelsen af 2027."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Polsat News",
+     "land": "Polen",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-12-26/naruszenie-polskiej-przestrzeni-powietrznej-trwaja-poszukiwania-drona/"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Zelenskyj advarer om stort russisk angreb før nytår",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland samler missiler til et nyt stort angreb i årets sidste dage, siger Ukraines præsident, Volodymyr Zelenskyj. Han henviser til landets militære efterretningstjeneste. Angrebet kan ifølge ham komme før næste våbenhvile, der begynder den 30. december."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Ved angrebet på Kyiv natten til lørdag blev en person dræbt, og 13 kom på hospitalet. Rusland bekræfter, at det ramte et kraftvarmeværk, og siger, at værket forsynede militæret."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Zelenskyj siger, at Rusland brugte ballistiske missiler fra Nordkorea mod værket, og at mindst 3.000 boligblokke i byen mistede varmen. Han beskylder Moskva for at undergrave de amerikanske forsøg på at mægle. Begge lande anklager hinanden for at have brudt julens våbenhvile."
+    },
+    {
+     "maerke": null,
+     "tekst": "Angrebene fortsatte lørdag. I Slovjansk blev to mennesker dræbt af bomber fra fly, og i Zaporizjzja døde en mand, da en boligblok blev ramt. En tredje pause er planlagt til den ortodokse jul i januar."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Asyl",
+   "rubrik": "Tyskland sender mor og datter til Syrien trods FN-appel",
+   "sted": "München",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tysk politi sendte lørdag en syrisk kvinde og hendes fireårige datter til Damaskus. De havde siddet i transitområdet i Münchens lufthavn siden midten af november. Barnets far bor i Tyskland, hvor han har midlertidig beskyttelse."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mor og datter søgte asyl for at blive forenet med ham, men fik afslag. Tyskland har sat familiesammenføring på pause for flygtninge med den type beskyttelse. Domstolene afviste deres klager, og forfatningsdomstolen ville ikke gribe ind."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "FN's Børnekomité bad juleaften Tyskland om at vente, mens den behandlede sagen. Forbundspolitiet svarede, at opfordringen ikke er juridisk bindende."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Familiens advokat og organisationen Pro Asyl mener, at Tyskland har brudt folkeretten. Indenrigsministeriet siger, at de to havde forsøgt at rejse ind i landet uden tilladelse."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Holland · Medicin",
+   "rubrik": "Teva lukker hollandsk fabrik for kræftmedicin",
+   "sted": "Haarlem",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Medicinalkoncernen Teva vil lukke sin fabrik i den hollandske by Haarlem senest i 2029. Det koster 250 ansatte jobbet. Fabrikken fremstiller kræftmedicin, især til kemoterapi, og produktionen flytter til andre lande."
+    },
+    {
+     "maerke": null,
+     "tekst": "Teva er en af verdens største producenter af kopimedicin. Lukningen er del af en global spareplan. Selskabet siger, at fabrikken producerer for lidt til at kunne løbe rundt, men har ikke oplyst, hvor produktionen skal hen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hollandske sundhedsorganisationer advarer om, at landet bliver mere afhængigt af medicin udefra og dårligere rustet, hvis der opstår mangel. Apotekernes forening, KNMP, peger på, at lave priser gør Holland mindre attraktivt for producenterne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sundhedsminister Sophie Hermans beklager lukningen. Hun siger, at sygeforsikringernes indkøb generelt spiller en rolle, men at det ikke kan afgøres, om de har haft betydning her."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/26/250-may-lose-jobs-tevas-pharmaceutical-factory-haarlem-expected-close"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Irak · Militser",
+   "rubrik": "Irak sætter hæren i højeste beredskab efter trussel mod USA's ambassade",
+   "sted": "Bagdad",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Iraks regering satte lørdag sikkerhedsstyrkerne i højeste beredskab i hele landet. Det skete, efter at den iranskstøttede milits Kataib Hizbollah havde advaret folk, der bor nær USA's ambassade i Bagdad, om at holde mindst 250 meters afstand."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Advarslen gjaldt fra kl. 18 lokal tid lørdag. Militsen gav også kunderne i en bank tre dage til at hæve deres penge. Den siger, at banken tilhører premierminister Ali al-Zaidi, og kræver, at ansatte i selskaber med forbindelse til ham siger op."
+    },
+    {
+     "maerke": null,
+     "tekst": "Premierministeren er i gang med at afvæbne de grupper, der ikke er under statens kontrol. En irakisk embedsmand siger til Al Jazeera, at sikkerhedsstyrkerne har anholdt ledere af Kataib Hizbollah og af Huqooq, en gruppe i parlamentet, der støtter militsen."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Kataib Hizbollah siger, at gruppen ikke vil aflevere sine våben, så længe der er udenlandske styrker i Irak. Iraks antiterrortjeneste siger, at den vil svare på enhver trussel »med jernhånd«."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kataib Hizbollah regnes for en af landets stærkeste væbnede grupper med tusinder af krigere, raketter, missiler og droner. USA har den på sin terrorliste. Den er en selvstændig irakisk milits og ikke den samme gruppe som Hizbollah i Libanon."
+    },
+    {
+     "maerke": null,
+     "tekst": "Før den nye krise blev medlemmer af militsen ramt af et formodet amerikansk angreb i det sydlige Irak. Militsen siger, at den svarede igen med et angreb på en amerikansk base i Kuwait. Irans udenrigsminister, Abbas Araghchi, har udtrykt bekymring over udviklingen i Bagdad."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Cuba · USA",
+   "rubrik": "Cuba forbereder sig på muligt angreb fra USA",
+   "sted": "Havana",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Cubas præsident, Miguel Díaz-Canel, sagde lørdag, at landet ikke vil overgive sig, og at det har forberedt sig på et muligt amerikansk angreb. Han talte ved et møde i provinsen Villa Clara."
+    },
+    {
+     "maerke": null,
+     "tekst": "USA's præsident, Donald Trump, sagde torsdag, at han i løbet af de kommende uger vil afgøre, om militær handling mod Cuba er nødvendig. Flere amerikanske medier skriver, at Pentagon er ved at lægge planer."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Den Dominikanske Republik oplyste samme dag, at den med amerikansk hjælp har beslaglagt ti containere med 265.740 liter diesel fra et skib på vej til Cuba. USA har siden januar blokeret næsten al olieimport til øen. Det har ført til stor mangel på brændstof og lange strømafbrydelser."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "USA siger, at Cuba er en trussel mod landets sikkerhed. Díaz-Canel beskylder USA for økonomisk pres og »psykologisk krig«."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af et lille containerskib på havet",
+    "billedtekst": "Et containerskib. Lasten til Cuba var ti containere med diesel.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-moerk\" d=\"M28 140 L272 140 L252 176 L52 176 Z\"/><rect class=\"f-roed\" x=\"92\" y=\"112\" width=\"42\" height=\"27\"/><rect class=\"f-okker\" x=\"136\" y=\"112\" width=\"42\" height=\"27\"/><rect class=\"f-roed\" x=\"180\" y=\"112\" width=\"42\" height=\"27\"/><rect class=\"f-okker\" x=\"92\" y=\"84\" width=\"42\" height=\"27\"/><rect class=\"f-roed\" x=\"136\" y=\"84\" width=\"42\" height=\"27\"/><rect class=\"f-hvid\" x=\"42\" y=\"74\" width=\"38\" height=\"65\"/><rect class=\"f-graa\" x=\"52\" y=\"50\" width=\"14\" height=\"24\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M28 140 L272 140 L252 176 L52 176 Z\"/><path d=\"M42 140 V74 H80 V140\"/><path d=\"M38 74 H86\"/><path d=\"M52 74 V50 H66 V74\"/><path d=\"M48 86 H74 M48 98 H74\"/><path d=\"M92 112 H222 V140 M92 140 V84 H178 V112 M134 84 V140 M178 112 V140\"/><path d=\"M100 90 V106 M108 90 V106 M116 90 V106 M124 90 V106 M144 90 V106 M152 90 V106 M160 90 V106 M168 90 V106\"/><path d=\"M100 118 V134 M108 118 V134 M116 118 V134 M124 118 V134 M144 118 V134 M152 118 V134 M160 118 V134 M168 118 V134 M188 118 V134 M196 118 V134 M204 118 V134 M212 118 V134\"/><path d=\"M248 140 V104 M248 108 L228 140 M248 108 L266 140\"/><path d=\"M56 48 Q50 36 62 30 Q74 24 68 14\"/></g><path class=\"vand\" d=\"M14 182 Q28 174 42 182 T70 182 T98 182 T126 182 T154 182 T182 182 T210 182 T238 182 T266 182 T290 182\"/><path class=\"vand\" d=\"M34 194 Q48 187 62 194 T90 194 M130 196 Q144 189 158 196 T186 196 M216 194 Q230 187 244 194 T272 194\"/><path class=\"vand\" d=\"M80 207 Q94 200 108 207 T136 207 M176 208 Q190 201 204 208 T232 208\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Tchad · Terror",
+   "rubrik": "Boko Haram dræber 56 soldater i Tchad",
+   "sted": "N'Djamena",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den islamistiske gruppe Boko Haram har dræbt 56 soldater i Tchad og såret 145 i et angreb ved Tchadsøen nær grænsen til Niger. Kampene fandt sted torsdag og varede fem timer, oplyser landets hær."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Hæren siger, at mere end 200 af angriberne blev dræbt, heriblandt fire ledere. Præsident Mahamat Idriss Déby siger, at resten flygtede tilbage til Niger, og at situationen er under kontrol."
+    },
+    {
+     "maerke": null,
+     "tekst": "Området omkring søen deles af Tchad, Niger, Nigeria og Cameroun. Det har været et tilholdssted for jihadistiske grupper siden 2009, og antallet af angreb er steget de seneste måneder. I maj blev 23 soldater dræbt ved et angreb på en militærbase."
+    },
+    {
+     "maerke": null,
+     "tekst": "Landene har siden 2015 haft en fælles styrke mod grupperne, men Niger meldte sig ud i 2025. Den Afrikanske Union opfordrer nu til et stærkere regionalt samarbejde og mere hjælp udefra."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Saudi-Arabien · Yemen",
+   "rubrik": "To kvinder dræbt af missilrester i Riyadh",
+   "sted": "Riyadh",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "To kvinder blev lørdag dræbt og 24 mennesker såret, da rester af et nedskudt missil ramte Saudi-Arabiens hovedstad, Riyadh. Det er de første dødsfald i byen ved den slags angreb siden oktober."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Myndighederne siger, at Houthierne i Yemen stod bag. Den iranskstøttede bevægelse oplyser, at den angreb to kraftværker i Riyadh. Den truer med at optrappe, hvis Saudi-Arabien ikke stopper sine angreb og ophæver begrænsningerne for havne under Houthiernes kontrol."
+    },
+    {
+     "maerke": null,
+     "tekst": "I Yemen siger regeringens militær, at syv mennesker blev dræbt og 60 såret, da Houthierne angreb en skole i byen Taiz. Skolen husede fordrevne familier."
+    },
+    {
+     "maerke": null,
+     "tekst": "En våbenhvile fra 2022 gav nogle år med mere ro, men kampene brød ud igen i juli. Saudi-Arabien støtter den internationalt anerkendte regering, mens Houthierne kontrollerer hovedstaden Sanaa."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  }
+ ]
+}
