@@ -1,0 +1,851 @@
+{
+ "nr": 56,
+ "dato": "2026-12-29",
+ "navn": "Havana-Telegrafen",
+ "design": {
+  "forside": "B",
+  "hoved": "H4",
+  "fraktur": "cook",
+  "saet": "arkiv",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M3",
+    "M1"
+   ],
+   "europa": [
+    "M4",
+    "M3"
+   ],
+   "verden": [
+    "M3",
+    "M3"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "32 bomber kastede amerikanske kampfly over havnen i Havana",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "verden",
+   "overset": false,
+   "kicker": "Cuba · Krig",
+   "rubrik": "USA bomber havnen i Havana, og Cuba afbryder de diplomatiske forbindelser",
+   "sted": "Havana",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Amerikanske kampfly angreb natten til mandag et værft og et militært anlæg i havnen i Havana. Det er USA's største militære aktion mod Cuba siden den mislykkede invasion i Svinebugten i 1961. Få timer senere afbrød Cuba de diplomatiske forbindelser med USA."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Fire F-35-fly ramte fire lagerbygninger ved havnebugten. USA siger, at der blev kastet 32 præcisionsstyrede bomber. Cubas præsident, Miguel Díaz-Canel, bekræfter, at anlægget blev beskadiget, og at én person blev såret. En mindre brand er slukket."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Præsident Donald Trump siger, at Cuba i hemmelighed udviklede droner, missiler og undervandsvåben, som var »en direkte trussel« mod USA. Cuba afviser det. Díaz-Canel kalder begrundelsen »fuldstændig injurierende og falsk« og siger, at landet hverken har købt eller udviklet våben til at angribe USA."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Der er ikke fremlagt uafhængige beviser for våbenprogrammet. Trump og forsvarsminister Pete Hegseth har delt billeder af droner i et lager, men ikke oplyst, hvor og hvornår de er taget. Trump sagde mandag, at USA ikke havde fundet nogen udtalelse om, at Cuba ville angribe. Han henviste i stedet til »en meget stærk indikation« af, at noget ville ske på et tidspunkt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forklaringerne er heller ikke ens i Washington. Trump siger, at flyene fløj hen over øen. En amerikansk embedsmand har sagt til Fox News, at de aldrig var i cubansk luftrum."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tusinder demonstrerede mandag foran den amerikanske ambassade i Havana. Her sagde Díaz-Canel, at Cuba ikke fører dialog »under pres, under tvang eller over for trusler«. Han lovede samtidig at undgå en militær optrapning. Trump havde forinden sagt, at udenrigsminister Marco Rubio ville tale med landets ledere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Trump udelukker landtropper og siger til The Wall Street Journal, at han ikke er ude efter flere angreb. Men han advarer om, at et cubansk modsvar vil blive mødt med »en kraft, de aldrig har set«. Hvis lederne ikke giver »de rigtige svar«, er USA ikke færdig, siger han."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kongressens ledere blev først orienteret få minutter før angrebet, oplyser Det Hvide Hus. Ifølge CNN var det allerede i gang. Demokraternes leder i Senatet, Chuck Schumer, siger, at hverken han eller Kongressen blev spurgt."
+    },
+    {
+     "maerke": null,
+     "tekst": "FN's generalsekretær, António Guterres, kalder angrebet et brud på folkeretten. FN's Sikkerhedsråd holder hastemøde tirsdag eftermiddag. Rusland og Kina har bedt om mødet."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Et år med stigende pres",
+    "punkter": [
+     "Januar: Trump anklager i et dekret Cuba for at støtte lande, der er fjendtlige over for USA",
+     "Siden årets start: USA blokerer for olie til Cuba og truer leverandører med told",
+     "18. december: Trump siger, at »noget meget dramatisk og positivt« kan ske i landet",
+     "28. december: Amerikanske kampfly angriber Havana"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Angrebet var overstået på under ti minutter",
+    "note": "Mandag 28. december, lokal tid i Havana og Washington",
+    "kilder": "MercoPress, Pentagon",
+    "punkter": [
+     {
+      "etiket": "Kl. 1.25",
+      "tekst": "Trump giver ordren fra Mar-a-Lago i Florida",
+      "vaerdi": "Trump giver ordren fra Mar-a-Lago i Florida"
+     },
+     {
+      "etiket": "Kl. 1.48",
+      "tekst": "Fire F-35-kampfly kaster bomberne",
+      "vaerdi": "Fire F-35-kampfly kaster bomberne"
+     },
+     {
+      "etiket": "Kl. 1.57",
+      "tekst": "Målene er ødelagt, oplyser Pentagon",
+      "vaerdi": "Målene er ødelagt, oplyser Pentagon"
+     },
+     {
+      "etiket": "Kl. 2.08",
+      "tekst": "Trump offentliggør angrebet på Truth Social",
+      "vaerdi": "Trump offentliggør angrebet på Truth Social"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "MercoPress",
+     "land": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/28/four-f-35s-32-bombs-nine-minutes-how-the-us-strike-on-havana-unfolded?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
+    },
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Finland: Forening forbudt i Rusland",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland har erklæret den finske forening Suomi–Venäjä-seura for en »uønsket organisation«. Det kan ramme alle, der har med den at gøre: Deltagere i dens aktiviteter risikerer nu bøder eller fængsel i Rusland. Foreningen vil fortsætte, men advarer om, at medlemmer med familie i Rusland kan være i større fare."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264236?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Holland: Butikker fjerner Metas briller",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "De hollandske brillekæder Pearle og GrandOptical holder op med at sælge Metas briller med kunstig intelligens. En domstol i Amsterdam forbød i sidste uge salget, fordi brillerne krænker privatlivet for dem, der bliver filmet. Det er det første forbud af sin art i verden. Meta er uenig og vil anfægte dommen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/28/pearle-grandoptical-remove-meta-glasses-dutch-court-ban"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Nigeria: 21 dræbt i angreb på landsby",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Bevæbnede mænd dræbte søndag mindst 21 mennesker i landsbyen Tungar Sakke i delstaten Zamfara, siger landsbyens overhoved. En lokal politiker taler om mindst 18 døde. Omkring 50 kvinder blev bortført, men efterladt, da soldater og lokale vagter optog jagten. Angrebet var ifølge den lokale distriktsleder hævn for et tidligere sammenstød."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Bangladesh: Hasina stoppet ved grænsen",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Bangladeshs afsatte premierminister, Sheikh Hasina, forsøgte mandag at rejse hjem fra Indien, men kom ikke over grænsen ved Petrapole. Hun er dømt til døden uden at være til stede og vil blive anholdt, hvis hun vender tilbage. Hendes søn siger til Reuters, at et nyt forsøg er usandsynligt, før landet får en anden regering."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "norden",
+   "omraade": "norden",
+   "overset": false,
+   "kicker": "Finland · Rusland",
+   "rubrik": "Putin ringer til Stubb og erkender, at missilet over Finland var russisk",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Ruslands præsident, Vladimir Putin, ringede mandag til Finlands præsident, Alexander Stubb, om det krydsermissil, som finske kampfly skød ned 23. december. Putin erkendte, at missilet var russisk. Han sagde, at det kom ind i Finland på grund af en teknisk fejl."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Begge præsidenter har omtalt samtalen offentligt. Putin fortalte russiske medier, at missilet havde et sprænghoved med højeksplosivt sprængstof, og at Rusland vil undersøge sagen. »Vi forstår vores ansvar og alvoren i denne hændelse,« sagde han."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Forklaringen om en teknisk fejl er Ruslands egen. Ifølge Stubb uddybede Putin den ikke. Da den finske public service-station Yle spurgte, om han fandt den troværdig, svarede Stubb ikke direkte. Finland drager sine konklusioner, når efterforskningen er færdig, sagde han."
+    },
+    {
+     "maerke": null,
+     "tekst": "Stubb kunne til gengæld fortælle nyt om missilets rute. Finland ved, hvor flyet med missilet lettede, hvor det blev affyret, og hvor det vendte. Rusland forsøgte også selv at skyde missilet ned over søen Ladoga, men det mislykkedes. De nærmere oplysninger holder Finland foreløbig for sig selv."
+    },
+    {
+     "maerke": null,
+     "tekst": "Missilet er af typen Kh-101, som Rusland har brugt i hundredvis mod Ukraine. Finland har nu vraget. Kan elektronikken læses, kan den måske vise den planlagte rute og målet."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er stadig ikke afgjort, hvorfor missilet endte i Finland. Juledag sagde Stubb, at intet foreløbig tydede på, at det var med vilje."
+    },
+    {
+     "maerke": null,
+     "tekst": "Finland kræver en fuld redegørelse og russisk samarbejde om efterforskningen. Tirsdag mødes de to landes grænsemyndigheder. Finland er det første Nato-land, der under krigen i Ukraine har skudt et russisk missil ned i sit eget luftrum."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264252?origin=rss"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Nato · Luftrum",
+   "rubrik": "Nato vil sende radarfly til Norden i januar",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Nato planlægger at sende radarfly af typen AWACS til Norden i januar. Det oplyser en højtstående militær kilde i alliancen til den finske station Yle. Meldingen kommer, efter at Finland skød et russisk missil ned 23. december."
+    },
+    {
+     "maerke": null,
+     "tekst": "AWACS-fly er flyvende radarstationer, der kan overvåge et stort luftrum og hjælpe med at lede kampfly. Et af flyene blev lørdag aften sendt fra Grækenland til polsk luftrum. Det skete, efter at en russisk drone var styrtet ned i Polen nær grænsen til Ukraine."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke oplyst, hvor i Norden flyene skal have base, eller hvor længe de bliver. Nato siger, at det vigtigste er, hvordan alliancen reagerer, og ikke hvor flyene står."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ifølge kilden har Nato allerede sendt flere soldater til de østlige medlemslande og øget overvågningen fra luften."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af et radarfly med en rund radarskive på ryggen over skyer",
+    "billedtekst": "Et radarfly af AWACS-typen med den karakteristiske radarskive på ryggen.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-graa\" d=\"M30 112 Q42 98 70 97 L232 95 L262 60 L276 60 L268 100 Q262 114 232 118 L70 122 Q38 122 30 112 Z\"/><path class=\"f-graa\" d=\"M124 114 L172 114 L212 158 L192 158 Z\"/><ellipse class=\"f-roed\" cx=\"168\" cy=\"60\" rx=\"50\" ry=\"9\"/><path class=\"f-moerk\" d=\"M152 95 L158 68 L164 68 L162 95 Z\"/><path class=\"f-moerk\" d=\"M184 95 L176 68 L182 68 L194 95 Z\"/><path class=\"f-moerk\" d=\"M40 103 L58 100 L58 106 L38 108 Z\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M30 112 Q42 98 70 97 L232 95 L262 60 L276 60 L268 100 Q262 114 232 118 L70 122 Q38 122 30 112 Z\"/><path d=\"M124 114 L172 114 L212 158 L192 158 Z\"/><ellipse cx=\"168\" cy=\"60\" rx=\"50\" ry=\"9\"/><path d=\"M118 61 L218 61\"/><path d=\"M152 95 L158 68 M162 95 L164 68 M184 95 L176 68 M194 95 L182 68\"/><path d=\"M40 103 L58 100 L58 106 L38 108\"/><path d=\"M138 132 L122 132 Q117 137 122 142 L146 142\"/><path d=\"M162 148 L148 148 Q143 153 148 158 L170 158\"/><path d=\"M244 104 L284 98 L288 104 L254 110 Z\"/><path d=\"M76 108 L112 107\"/></g><path class=\"vand\" d=\"M22 188 Q38 174 56 184 Q70 170 90 184 Q104 180 112 190\"/><path class=\"vand\" d=\"M186 196 Q200 184 218 193 Q232 180 250 193 Q264 189 272 198\"/><path class=\"vand\" d=\"M100 208 Q116 202 134 208\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264138?origin=rss"
+    },
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sverige · Kriminalitet",
+   "rubrik": "Antallet af skyderier i Sverige er halveret på et år",
+   "sted": "Stockholm",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Svensk politi registrerede 71 skyderier i årets første 11 måneder. Det er halvt så mange som i samme periode sidste år. I 2022 var der næsten 400 på et helt år."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Også antallet af ofre falder kraftigt, viser politiets foreløbige tal. Ved udgangen af november var 15 mennesker skudt og dræbt og 22 såret. Året før var tallene 42 og 44. Søndagens dødelige skyderi i det sydlige Stockholm er ikke med i opgørelsen."
+    },
+    {
+     "maerke": null,
+     "tekst": "»At alle tre tal falder så meget på samme tid, peger på et reelt skifte,« siger kriminologen Manne Gerell fra Malmø Universitet til nyhedsbureauet TT."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Årsagen kendes ikke med sikkerhed. Gerell peger på, at politiet opklarer flere sager og stopper flere angreb, mens de bliver planlagt. Mange bandeledere, der bestilte angreb fra udlandet, er anholdt. Færre ulovlige våben og bedre forhold i udsatte områder kan også spille ind."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Sverige",
+     "url": "https://www.thelocal.se/20261228/gun-violence-drops-dramatically-in-sweden-as-fatal-shootings-plummet"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Litauen · Medier",
+   "rubrik": "Ansatte på litauisk tv kræver rådsformandens afgang",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Medarbejderne på Litauens public service-station, LRT, kræver, at formanden for stationens råd, Mindaugas Jurkynas, går af. Rådet vil onsdag tage stilling til, om generaldirektør Monika Garbačiauskaitė-Budrienė skal fyres."
+    },
+    {
+     "maerke": null,
+     "tekst": "Medarbejderne siger, at Jurkynas på egen hånd indledte forhandlinger om direktørens afgang og dermed gik ud over sine beføjelser. De kritiserer også, at rådet ikke har fortalt, hvorfor hun skal væk. De vil have mødet udskudt til slutningen af januar, når rådet har fået nye medlemmer."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Jurkynas siger, at dagsordenen med vilje var holdt i generelle vendinger for at beskytte stationens omdømme, og at direktøren var indforstået. Hun har siden trukket sig fra forhandlingerne og vil gå til domstolene, hvis hun bliver fyret."
+    },
+    {
+     "maerke": null,
+     "tekst": "Parlamentets kulturudvalg indkaldte mandag til hastemøde om sagen. Jurkynas afslog at komme, fordi invitationen kunne opfattes som politisk pres."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3158272/lrt-staff-call-for-council-chairman-to-resign-cancel-director-s-dismissal-meeting"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Europa · Folkeret",
+   "rubrik": "Europæiske ledere tvivler på lovligheden af USA's angreb på Cuba",
+   "sted": "Bruxelles",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA's angreb på Cuba har udløst kritik fra flere af landets nærmeste allierede. Frankrig og Norge siger direkte, at angrebet er i strid med folkeretten. Andre europæiske regeringer vælger mere forsigtige ord."
+    },
+    {
+     "maerke": null,
+     "tekst": "Frankrigs præsident, Emmanuel Macron, var den første vestlige leder, der reagerede. Han sagde, at militære indgreb aldrig skaber den forandring, som kun folkene selv kan opnå. Trump svarede, at Macron hellere skulle tage sig af »den franske revolution«."
+    },
+    {
+     "maerke": null,
+     "tekst": "Norges udenrigsminister, Espen Barth Eide, sagde, at angrebet ikke er i overensstemmelse med folkeretten og FN-pagten. Også ledende oppositionspolitikere i Stortinget tager afstand fra det."
+    },
+    {
+     "maerke": null,
+     "tekst": "Den tyske regering har endnu ikke set tilstrækkelige beviser til at retfærdiggøre et militært indgreb efter folkeretten, siger talsmanden Stefan Kornelius. Vicekansler Lars Klingbeil er skarpere. Han mener, at Trump endnu en gang viser, hvor lidt folkeretten betyder for ham."
+    },
+    {
+     "maerke": null,
+     "tekst": "EU's udenrigschef, Kaja Kallas, siger, at angrebet rejser alvorlige spørgsmål om det juridiske grundlag. Kommissionens formand, Ursula von der Leyen, opfordrer til »maksimal tilbageholdenhed«. Hun peger samtidig på årtiers undertrykkelse i Cuba. Mere end otte timer efter angrebet var de 27 EU-lande ikke enige om en fælles udtalelse."
+    },
+    {
+     "maerke": null,
+     "tekst": "Storbritannien oplyser, at landet ikke deltog. Regeringen kritiserer ikke angrebet direkte, men siger, at cubanerne frit skal kunne vælge deres styre."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ukraine skiller sig ud. Udenrigsministeriet i Kyiv undlod at kritisere USA og mindede i stedet om Cubas støtte til Rusland."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "USA siger, at angrebet var nødvendigt for landets sikkerhed. Udenrigsminister Marco Rubio kalder det et »målrettet og vellykket angreb« på et farligt droneprogram. Cuba afviser anklagen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": {
+    "tekst": "Hver gang folkeretten brydes, bliver verden et farligere sted.",
+    "kilde": "António Costa, formand for Det Europæiske Råd"
+   },
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+    },
+    {
+     "medie": "NewsinEnglish.no",
+     "land": "Norge",
+     "url": "https://www.newsinenglish.no/2026/12/28/norway-blasts-us-attack-on-cuba/"
+    },
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20261228/flagrant-violation-germany-reacts-to-us-attack-on-cuba"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Ukraine advarer om stort russisk angreb før nytårets våbenhvile",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland forbereder et nyt stort angreb på Ukraine, før en kort våbenhvile begynder 31. december, siger præsident Volodymyr Zelenskyj. Ifølge Ukraine kan op mod 70 missiler blive brugt."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Mindst ti mennesker blev dræbt i russiske angreb søndag og mandag, skriver Kyiv Independent på baggrund af lokale myndigheder. I byen Sjostka ramte en drone indgangen til et beskyttelsesrum og dræbte tre. Dele af Kyiv mistede strømmen."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ukraines generalstab mener, at tidspunktet er valgt, for at ingen skal lægge mærke til angrebet i helligdagene. De to lande beskylder hinanden for at have brudt den første våbenhvile omkring juledag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Den næste pause på 48 timer skal vare til 2. januar. Den tredje er planlagt til 6.–8. januar, når de ortodokse fejrer jul. USA har mæglet aftalerne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Onsdag skal 700 ukrainske krigsfanger vende hjem i en ny udveksling, oplyser Ukraines forhandler David Arakhamia."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Polen · Rusland",
+   "rubrik": "Rusland truer planlagte tyske radarer i Polen og Rumænien",
+   "sted": "Warszawa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Polen og Rumænien vil være de første mål, hvis Nato angriber Rusland, og de to lande har tyske radarer stående. Det skriver Ruslands udenrigsefterretningstjeneste, SVR, i en erklæring, som blev offentliggjort mandag."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tyskland forhandler med de to lande om at opstille radarer af typen TRL-4D LR, skrev Financial Times tidligere i december. De skal opdage russiske missiler tidligere og styrke Europas forsvar uden så stor hjælp fra USA. Ifølge avisens kilder skal oplysningerne sendes til Nato, som giver dem videre til Ukraine."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "SVR hævder, at Tyskland bruger sine »mindre værdifulde« allierede som »menneskeligt skjold«. Den polske netavis Notes from Poland skriver, at Rusland jævnligt bruger den slags udtalelser til at skabe splid mellem sine modstandere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Både Polen og Rumænien har i år haft russiske droner i deres luftrum. I september stoppede Polen 19."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/"
+    },
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264237?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Ulykke",
+   "rubrik": "Redningsfolk leder efter overlevende i sammenstyrtet boligblok",
+   "sted": "Leverkusen",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst to mennesker er døde og flere savnet, efter at en boligblok på fire etager styrtede sammen i Leverkusen nord for Köln. Det skete omkring kl. 3.30 natten til mandag. Flere naboer hørte eksplosioner."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Fire mennesker er fundet i live. Et døgn efter ulykken ledte mere end 200 redningsfolk stadig i murbrokkerne, som de fjerner lag for lag. Brandvæsenet håber fortsat at finde overlevende. Ifølge tyske medier boede der omkring 15 mennesker i bygningen."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Årsagen er ukendt. Politiet undersøger både, om nogen står bag, og om der var en teknisk fejl. Stationen WDR erfarer, at en ulykke bliver stadig mindre sandsynlig. Politiet siger, at der ikke er konkret mistanke mod en bestemt person."
+    },
+    {
+     "maerke": null,
+     "tekst": "De to døde er endnu ikke identificeret."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20261228/germany-building-collapse-leaves-two-dead-and-several-missing"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Rusland · Arktis",
+   "rubrik": "Arktisk by mangler stadig varme efter seks dage",
+   "sted": "Dudinka",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "I den russiske by Dudinka nord for polarcirklen er snesevis af boligblokke stadig uden varme og vand. Det er næsten en uge siden, at forsyningen brød sammen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Alle 19.000 indbyggere mistede 22. december strøm, vand og varme i omkring et døgn. Rør sprang i flere bygninger, da varmen kom tilbage. Mandag var 91 af byens 126 boligblokke igen koblet på fjernvarmen, oplyser de lokale myndigheder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Præsident Vladimir Putin kalder forløbet »klar forsømmelse«. Han siger, at hverken de ansvarlige selskaber eller de lokale myndigheder har været opmærksomme nok, selv om det altid er meget koldt i området om vinteren. Der er ifølge ham stadig meget arbejde at gøre."
+    },
+    {
+     "maerke": null,
+     "tekst": "Byen er i undtagelsestilstand, og der er indledt en straffesag. Dudinka ligger i den nordlige del af Krasnojarsk-regionen i Sibirien."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/28/nearly-a-week-after-an-arctic-russian-city-of-19-000-lost-heat-water-and-power-dozens-of-apartment-buildings-still-have-no-heat-or-water-putin-calls-it-clear-negligence"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Sudan · Etiopien",
+   "rubrik": "Sudan erklærer Etiopien for angriber, mens tusinder flygter fra grænsen",
+   "sted": "Gedaref",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sudans sikkerheds- og forsvarsråd har erklæret nabolandet Etiopien for en »angriberstat«. Det skete søndag efter et møde i Khartoum under ledelse af hærchefen, Abdel Fattah al-Burhan. Rådet mener, at Etiopien støtter militsen RSF, som hæren har kæmpet mod i den lange borgerkrig."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Kampene er rykket helt op til grænsen i delstaten Gedaref i det østlige Sudan. FN's migrationsorganisation, IOM, oplyser, at 3.550 mennesker flygtede på bare to dage. Fra området Basunda er 8.300 fordrevet siden 5. december. Grænseovergangen ved Gallabat er lukket."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Sudan siger, at landet har beviser for Etiopiens rolle, og vil have FN's Sikkerhedsråd og Den Afrikanske Union til at gribe ind. Etiopien afviser, at fredagens angreb på Gallabat kom fra etiopisk område. Getachew Reda, der er rådgiver for premierministeren, erkender dog, at RSF-folk tidligere har været i landet. Han forklarer det med åbne grænser og siger, at de har fået besked på at forlade Etiopien."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, hvem der kontrollerer Gallabat. Hæren siger, at den slog angrebet tilbage. RSF hævder at have indtaget området."
+    },
+    {
+     "maerke": null,
+     "tekst": "FN's generalsekretær, António Guterres, udtrykte mandag »alvorlig bekymring« over meldinger om landoffensiver og droneangreb hen over grænsen. Han advarer om, at en større konflikt vil få ødelæggende følger for civile på hele Afrikas Horn."
+    },
+    {
+     "maerke": null,
+     "tekst": "Også Den Afrikanske Union er bekymret. Seks lande, blandt dem Egypten, Saudi-Arabien og Tyrkiet, advarer i en fælles udtalelse om, at volden kan destabilisere regionen. EU opfordrer Etiopien til at holde sit løfte om at forhindre angreb over grænsen og tilbyder at hjælpe med at dæmpe spændingerne."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+    },
+    {
+     "medie": "NPR",
+     "land": "USA",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Gaza · Krig",
+   "rubrik": "Dødstallet i Gaza når 75.000 ifølge sundhedsministeriet",
+   "sted": "Deir al-Balah",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "75.000 palæstinensere er blevet dræbt i Gaza siden oktober 2023, oplyste områdets sundhedsministerium mandag. Af dem er 1.850 dræbt, efter at en våbenhvile trådte i kraft i oktober 2025."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ministeriet hører under den Hamas-ledede regering. FN-organer og uafhængige eksperter regner generelt dets tal for pålidelige. Det skelner ikke mellem civile og militante, men siger, at kvinder og børn udgør omkring halvdelen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det seneste offer var ifølge ministeriet en 43-årig sygeplejerske, som blev skudt i Gaza by. Israels militær siger, at soldater skød mod en mistænkt, der krydsede den linje, de har trukket sig tilbage til. Hændelsen bliver undersøgt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Krigen begyndte, da Hamas angreb Israel 7. oktober 2023. Omkring 1.200 mennesker blev dræbt og 251 taget som gidsler. Israels nye premierminister, Gadi Eisenkot, siger, at Hamas skal være afvæbnet inden for 18 måneder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    },
+    {
+     "medie": "CBC",
+     "land": "Canada",
+     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Thailand · Domstole",
+   "rubrik": "Thailands højesteret suspenderer 25 senatorer i valgsag",
+   "sted": "Bangkok",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Thailands højesteret har suspenderet 25 senatorer, som er anklaget for at have aftalt udfaldet af valget til Senatet i 2024. De må ikke stemme eller deltage i møder, før der er faldet endelig dom."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sagen omfatter i alt 77 personer og er rejst af landets valgkommission. Senatet har 200 medlemmer. De vælges ikke af befolkningen, men gennem flere runder blandt kandidater fra 20 dele af samfundet."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Efterforskere mener, at et netværk med forbindelse til regeringspartiet Bhumjaithai skaffede kandidater og styrede stemmerne. En tidligere undersøgelse pegede også på premierminister Anutin Charnvirakul. Han afviser enhver indblanding."
+    },
+    {
+     "maerke": null,
+     "tekst": "Bliver senatorerne dømt, mister de pladsen og kan ikke stille op i ti år. De risikerer også op til ti års fængsel for hvert forhold. Senatet kan fortsat arbejde. Kammeret gennemgår lovene og udpeger lederne af centrale myndigheder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Singapore · Chips",
+   "rubrik": "Singapore rejser tiltale mod firma i sag om Nvidia-chips",
+   "sted": "Singapore",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Singapore har som det første land rejst tiltale mod teknologifirmaet Megaspeed, der er mistænkt for at hjælpe avancerede Nvidia-chips til Kina. Firmaet fik mandag to anklager efter en lov mod korruption."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sagen handler om 576 servere med Nvidia-chips til en værdi af omkring 162 millioner dollar. Ifølge anklagen aftalte Megaspeed og firmaet Aperia i 2024 at flytte serverne til et tredje selskab, selv om de var skaffet ved kriminalitet."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke afgjort, om chips fra Megaspeed er endt i Kina. Tiltalen i Singapore handler om udbytte fra kriminalitet. USA undersøger, om firmaet har brudt de amerikanske eksportregler."
+    },
+    {
+     "maerke": null,
+     "tekst": "Megaspeed var engang den største køber af Nvidias chips i Sydøstasien. Firmaets advokater siger, at de har haft kort tid til at sætte sig ind i anklagerne. Retten har udsat sagen i otte uger. Et dømt firma kan få en bøde på op til det dobbelte af udbyttet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
