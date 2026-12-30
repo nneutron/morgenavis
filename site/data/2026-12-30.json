@@ -1,0 +1,898 @@
+{
+ "nr": 57,
+ "dato": "2026-12-30",
+ "navn": "Kyiv-Telegrafen",
+ "design": {
+  "forside": "A",
+  "hoved": "H1",
+  "fraktur": "maguntia",
+  "saet": "redaktion",
+  "margen": "lige",
+  "moduler": {
+   "norden": [
+    "M1",
+    "M3"
+   ],
+   "europa": [
+    "M3",
+    "M3"
+   ],
+   "verden": [
+    "M1",
+    "M2"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "700 krigsfanger fra hver side skal hjem inden nytår",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Rusland angriber Kyiv mindre end et døgn før nytårets våbenhvile",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rusland angreb natten til onsdag Kyiv og andre ukrainske byer med ballistiske missiler og droner. Mindst én person blev dræbt, og fire blev såret. Angrebet kom mindre end et døgn før en våbenhvile på 48 timer, som USA har forhandlet på plads."
+    },
+    {
+     "maerke": null,
+     "tekst": "De første eksplosioner lød omkring kl. 00.15 lokal tid, og flere fulgte godt to timer senere. Et missil ramte en bygning for sociale tjenester i bydelen Dniprovskyj, oplyser borgmester Vitalij Klytjko. Vragdele faldt ned over garager ved en boligblok i en anden bydel."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Tre personer blev såret i selve Kyiv, oplyser byens militæradministration. I nabobyen Brovary blev én dræbt og én såret, og en lagerbygning brød i brand, siger guvernøren i Kyiv-regionen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Industribyen Kryvyj Rih mistede al strøm efter angreb på energianlæg. 223 minearbejdere blev fanget under jorden, da minerne gik i sort, oplyser byens forsvarsråd. Redningsarbejdet var i gang, da nyheden kom frem."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Præsident Volodymyr Zelenskyj havde i dagevis advaret om et stort angreb. Han siger, at Rusland har gjort omkring 70 missiler klar, og henviser til efterretninger, som han ikke uddyber."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kyiv var hårdt presset i forvejen. Mange hjem er uden strøm i op til 21 timer i døgnet, og vandforsyningen råder indbyggerne til at have drikkevand til mindst tre dage. I løbet af tirsdagen blev mindst fem civile dræbt i russiske angreb i landet, ifølge myndighederne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Våbenhvilen skal begynde onsdag kl. 22.01 dansk tid og vare til fredag aften. Den er den anden af tre korte pauser hen over jul og nytår. Den sidste dækker den ortodokse jul i begyndelsen af januar."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Der var ingen store angreb under julens våbenhvile, men parterne beskylder hinanden for at have brudt den. Ukraines forsvarsministerium siger, at det har registreret 7.383 russiske brud."
+    },
+    {
+     "maerke": null,
+     "tekst": "Udvekslingen af krigsfanger er et af de få områder, hvor de to lande stadig samarbejder. Både den ukrainske og den russiske side har bekræftet, at 700 fanger fra hvert land frigives i løbet af to dage."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klart, om nattens angreb er begyndelsen på det større angreb, Zelenskyj har varslet. Der er heller ingen udsigt til en varig våbenhvile. Forhandlingerne har kun givet små fremskridt, og parterne står langt fra hinanden i spørgsmålet om territorium."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Udvekslingen af krigsfanger",
+    "punkter": [
+     "700 fra hver side skal frigives i Belarus onsdag og torsdag",
+     "1.702 fra hver side er dermed udvekslet i december",
+     "Aftalen blev indgået i Abu Dhabi i november med USA som mægler",
+     "Det er den største udveksling siden invasionen i 2022"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Angreb før og efter hver pause i krigen",
+    "note": "Datoer i december og januar; våbenhvilerne varer 48 timer",
+    "kilder": "Kyiv Independent, Euronews",
+    "punkter": [
+     {
+      "etiket": "23. dec.",
+      "tekst": "Mindst syv dræbt i angreb på Kyiv",
+      "vaerdi": "Mindst syv dræbt i angreb på Kyiv"
+     },
+     {
+      "etiket": "24.–25. dec.",
+      "tekst": "Første våbenhvile, julen",
+      "vaerdi": "Første våbenhvile, julen"
+     },
+     {
+      "etiket": "25.–27. dec.",
+      "tekst": "Nye angreb på Kyiv, mindst to dræbt",
+      "vaerdi": "Nye angreb på Kyiv, mindst to dræbt"
+     },
+     {
+      "etiket": "30. dec.",
+      "tekst": "Ballistiske missiler rammer Kyiv",
+      "vaerdi": "Ballistiske missiler rammer Kyiv"
+     },
+     {
+      "etiket": "30. dec.–1. jan.",
+      "tekst": "Anden våbenhvile, nytåret",
+      "vaerdi": "Anden våbenhvile, nytåret"
+     },
+     {
+      "etiket": "5.–7. jan.",
+      "tekst": "Tredje våbenhvile, den ortodokse jul",
+      "vaerdi": "Tredje våbenhvile, den ortodokse jul"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    },
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "forside",
+   "omraade": "verden",
+   "overset": false,
+   "kicker": "FN · Cuba",
+   "rubrik": "Både allierede og modstandere kritiserer USA i FN for angrebet på Havana",
+   "sted": "New York",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA måtte tirsdag forsvare sit angreb på Havana på et hastemøde i FN's Sikkerhedsråd. Både modstandere og allierede kritiserede bombningen af et skibsværft i den cubanske hovedstad. Ruslands ambassadør sagde, at intet kunne retfærdiggøre den."
+    },
+    {
+     "maerke": null,
+     "tekst": "Generalsekretær António Guterres kaldte angrebet et brud på folkeretten og en »farlig eskalering«. Det var hans sidste optræden i rådet efter ti år på posten. Det var også tredje gang på et år, at rådet drøftede en amerikansk militæraktion. De to første gjaldt Venezuela og Iran."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "USA's ambassadør, Mike Waltz, sagde, at Cuba var ved at bygge droner, der kunne ramme Florida og skibsfarten. Han fremlagde ifølge BBC ingen nye beviser. Cubas udsending kaldte begrundelsen »falsk« og afviste, at landet har udviklet angrebsvåben."
+    },
+    {
+     "maerke": null,
+     "tekst": "Storbritanniens premierminister, Andy Burnham, siger, at han ikke har set beviser, der retfærdiggør angrebet. Tysklands regering mener heller ikke at have fået oplysninger nok til at kalde det lovligt. Frankrigs præsident, Emmanuel Macron, taler om et brud på folkeretten."
+    },
+    {
+     "maerke": null,
+     "tekst": "Latinamerika er delt. Argentina og Colombia støtter USA, mens Brasilien og Mexico fordømmer angrebet. Chile opfordrer til dialog."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Præsident Donald Trump sagde tirsdag aften, at udenrigsminister Marco Rubio har »ekstremt gode samtaler« med personer i Cuba. Det fremgår ikke, hvem han taler med, eller hvad USA kræver."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece"
+    },
+    {
+     "medie": "MercoPress",
+     "land": "Uruguay",
+     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Sverige: Regeringen uenig om kvoteflygtninge",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sveriges nye regering er uenig om, hvor mange kvoteflygtninge landet skal tage imod. Centerpartiet gik til valg på at hæve tallet fra 900 til 5.000 om året, men er det eneste regeringsparti, der vil have flere. Migrationsminister Benjamin Dousa fra Moderaterne ønsker en meget restriktiv linje. Partierne skal nu forhandle om pengene."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Radio Sweden",
+     "land": "Sverige",
+     "url": "https://www.sverigesradio.se/artikel/9372683"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Litauen: Nej til Jehovas Vidner underkendt",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Litauens forfatningsdomstol har afgjort, at det var i strid med forfatningen, da parlamentet i 2024 nægtede at anerkende Jehovas Vidner. Parlamentet havde blandt andet henvist til trossamfundets forbud mod blodtransfusioner. Domstolen mener, at den slags afgørelser skal træffes af myndigheder og ikke af politikere, der kan lade politiske holdninger spille ind."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3159332/lithuania-s-top-court-rules-refusal-to-recognise-jehovah-s-witnesses-unconstitutional"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Rusland: Rabatten på olie vokser",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Russisk Urals-olie sælges nu mere end 40 dollar billigere pr. tønde end olie fra Nordsøen. Det er den største rabat siden 2022, viser tal fra prisbureauet Argus. Indien køber mindre russisk olie, og fragten er blevet dyrere. Ruslands indtægter fra olie og gas endte i år 1.000 milliarder rubler under det ventede."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/29/russian-urals-crude-is-selling-at-its-steepest-discount-since-2022-more-than-40-a-barrel-below-benchmark-oil-prices"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Storbritannien: Færre krydser kanalen i småbåde",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "25.636 migranter er i år kommet til Storbritannien i småbåde over Den Engelske Kanal. Det er næsten 40 procent færre end i 2025 og det laveste tal i fem år. Mindst 24 mennesker døde under forsøget. En forsker ved Oxford University peger på politik i både Storbritannien og EU og på udviklingen i resten af verden."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Nordkorea: Rekordstort tyveri af kryptovaluta",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Nordkorea har i år stjålet kryptovaluta for syv milliarder dollar, siger Sydkoreas efterretningstjeneste. Det er det højeste beløb nogensinde. Seks af milliarderne stammer fra et angreb på handelsplatformen Binance i oktober, som også FBI tilskriver nordkoreanske hackere. Nordkorea afviser anklagerne. Efterretningstjenestens samlede tal er uverificeret."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Norge · Gas",
+   "rubrik": "Gasskibe fra Rusland driver rundt ud for Nordnorge før EU-forbud",
+   "sted": "Vardø",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Seks gasskibe, der normalt sejler med gas fra Rusland, kredser i Barentshavet nord for den norske kyst. De samler sig, kort før EU 1. januar lukker for import af flydende naturgas fra Rusland. Det skriver Barents Observer på grundlag af skibsdata."
+    },
+    {
+     "maerke": null,
+     "tekst": "Skibene er bygget til arktiske forhold og sejler normalt til og fra anlægget Yamal LNG i Nordsibirien. LNG er naturgas, der er kølet ned til væske, så den kan fragtes med skib."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det ene af skibene, »Wen Cheng«, kom til området allerede 5. december. Det sejler under Hongkongs flag og har et kinesisk rederi som ejer. To gange har det været inde ved Vardø. Et andet, »Rudolf Samojlovitj«, anløb tirsdag Honningsvåg. Endnu et gasskib er på vej nordpå gennem Norskehavet."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Ingen af de nævnte skibe står på internationale sanktionslister. Det er heller ikke første gang, »Wen Cheng« er i norsk farvand. I februar sejlede det i flere uger frem og tilbage i blandt andet Nordsøen."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke oplyst, hvorfor skibene venter. »Wen Cheng« kan have været ved Vardø for at skifte besætning eller hente forsyninger, men det er ikke bekræftet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forbuddet rammer især det russiske selskab Novatek, som står bag Yamal LNG. Det sælger langt størstedelen af sin flydende gas til Europa. EU vedtog forbuddet i sin 19. sanktionspakke mod Rusland. »Det er tid til at lukke for hanen,« sagde kommissionsformand Ursula von der Leyen, da hun præsenterede pakken."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af et gastankskib på åbent hav",
+    "billedtekst": "Et gastankskib af den type, der sejler flydende gas gennem isfyldt farvand.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><path class=\"f-roed\" d=\"M22 138 L278 138 L262 172 L44 172 Z\"/><path class=\"f-graa\" d=\"M92 116 L252 116 L252 138 L92 138 Z\"/><path class=\"f-hvid\" d=\"M40 78 L80 78 L80 138 L40 138 Z\"/><rect class=\"f-okker\" x=\"50\" y=\"56\" width=\"16\" height=\"22\"/><path class=\"f-moerk\" d=\"M44 88 L76 88 L76 95 L44 95 Z\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M22 138 L278 138 L262 172 L44 172 Z\"/><path d=\"M92 138 L92 116 L252 116 L252 138\"/><path d=\"M40 138 L40 78 L80 78 L80 138\"/><path d=\"M34 78 L86 78\"/><path d=\"M50 78 L50 56 L66 56 L66 78\"/><path d=\"M44 88 L76 88 L76 95 L44 95 Z\"/><path d=\"M132 116 L132 138 M172 116 L172 138 M212 116 L212 138\"/><path d=\"M100 110 L246 110 M112 110 L112 116 M152 110 L152 116 M192 110 L192 116 M232 110 L232 116\"/><path d=\"M264 138 L264 104 M258 112 L270 112\"/><path d=\"M30 152 L272 152\"/><path d=\"M46 106 L74 106 M46 118 L74 118\"/><path d=\"M58 50 C62 40 74 44 78 34 C84 26 98 32 104 24\"/></g><path class=\"vand\" d=\"M8 180 C28 172 44 188 64 180 C84 172 100 188 120 180 C140 172 156 188 176 180 C196 172 212 188 232 180 C252 172 268 188 292 180\"/><path class=\"vand\" d=\"M26 194 C44 187 58 201 76 194 M112 196 C130 189 146 203 164 196 M204 194 C222 187 238 201 256 194\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/news/lng-carriers-zigzagging-off-norways-arctic-coast/464698"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Litauen · Sanktioner",
+   "rubrik": "Litauen sigter fem for at hjælpe russisk efterretningstjeneste",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tre russiske og to litauiske statsborgere er sigtet for at hjælpe en fremmed stat mod Litauen og for at omgå internationale sanktioner. Det oplyste landets tjeneste for økonomisk kriminalitet, FNTT, tirsdag. Alle fem er varetægtsfængslet."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Efterforskerne mener, at russerne brugte to litauiske selskaber som dække og løste opgaver for russiske efterretningstjenester. De skal have skaffet vigtigt udstyr til Ruslands militærindustri."
+    },
+    {
+     "maerke": null,
+     "tekst": "Handlen gik ifølge myndighederne gennem mellemled i Hongkong, Kina, Tyrkiet, Thailand og De Forenede Arabiske Emirater. Nogle af selskaberne kan have været fiktive. Kontrakterne blev indgået med firmaer i blandt andet Polen, Estland og Litauen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Politiet gennemførte 11 ransagninger i slutningen af december. Her fandt det over 100.000 euro i kontanter, omkring 750.000 kroner, samt guldmønter og smykker."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Norge · Rusland",
+   "rubrik": "Norge ser kun en bataljon tilbage ved grænsen",
+   "sted": "Kirkenes",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "De russiske landstyrker tæt på grænsen til Norge og Finland er skrumpet fra to brigader til én bataljon. Det siger Norges forsvarschef, Eirik Kristoffersen, i et interview med Forsvarets Forum, som Barents Observer omtaler."
+    },
+    {
+     "maerke": null,
+     "tekst": "Før 2022 lå to brigader med anslået 3.000 mand hver i Petsjenga-området. En russisk bataljon har normalt under 900 soldater. Det svarer til et fald på mere end 80 procent."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Kristoffersen ser det som et tegn på, at krigen i Ukraine også er dyr for Rusland. Tallene passer med oplysninger, som den norske efterretningstjeneste offentliggjorde i begyndelsen af 2023."
+    },
+    {
+     "maerke": null,
+     "tekst": "På papiret går udviklingen den modsatte vej. Rusland har opgraderet den ene brigade til en division, hvilket vil kræve mere end 10.000 soldater."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Barents Observer",
+     "land": "Norge",
+     "url": "https://www.thebarentsobserver.com/security/the-forces-in-pechenga-reduced-to-a-battalion/464627"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Finland · Forsvar",
+   "rubrik": "Finland og Letland køber udstyr mod droner",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Finland køber et nyt radarsystem til at opdage droner for 80 millioner euro, omkring 600 millioner kroner. Det oplyste forsvarsministeriet tirsdag. Leverandøren er det hollandske firma Robin Radar Systems."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Antti Häkkänen siger, at købet hurtigt gør Finland bedre til at finde og bekæmpe droner. Han fremhæver, at leverandøren er europæisk."
+    },
+    {
+     "maerke": null,
+     "tekst": "Letland er på vej med et lignende projekt til sine grænser. Det hedder SkyShield, skal gennemføres over tre år og koster godt 40 millioner euro. EU betaler de 30,3 millioner."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det lettiske grænseværn får både egne droner og faste og mobile anlæg, der kan finde og uskadeliggøre fremmede droner. Købene kommer, efter at flere lande på Natos østflanke har oplevet droner i deres luftrum."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264335?origin=rss"
+    },
+    {
+     "medie": "LSM",
+     "land": "Letland",
+     "url": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Polen · Rusland",
+   "rubrik": "Tusk viser fotos af drone og beskylder Rusland for at splitte Nato",
+   "sted": "Warszawa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Polens premierminister, Donald Tusk, viste tirsdag billeder af en nedstyrtet drone og afviste Vladimir Putins forklaring om, at den ikke var russisk. Dronen ramte Polen lørdag og beskadigede bygninger. Tusk vil sende beviserne til Kreml."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Dronen fløj ind i polsk luftrum fra Ukraine. Den polske anklagemyndighed og den militære kontraspionage er ikke i tvivl om, at den er russisk. Efter alt at dømme er det en jetdrevet angrebsdrone af typen Geran-5."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Putin sagde mandag, at Polens påstand er »usand«. Ifølge ham angreb russiske styrker den dag et mål i Rivne-regionen i det vestlige Ukraine, og målet blev ramt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Samme dag tog Putin ansvaret for det missil, der faldt ned i Finland tre dage før dronen. Han forklarede det med en teknisk fejl. Tusk mener, at de to svar er et forsøg på at behandle Nato-landene forskelligt og skabe splid mellem dem. Han ville tirsdag advare de andre Nato-ledere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Numre på vraget viser ifølge Tusk, at dronen er produceret for ganske nylig. Det taler efter hans mening imod, at andre kan have erobret den og sendt den mod Polen for at give Rusland skylden."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tusk er også optaget af USA's rolle. Han kalder det afgørende, at angrebet på Cuba ikke betyder, at USA mister interessen for Europa og Ukraine. Den russiske ambassade i Warszawa havde tirsdag ikke svaret på en henvendelse fra Reuters."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
+    },
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Holland · Banker",
+   "rubrik": "Sikkerhedshændelse i hollandsk bank forsinker sociale ydelser",
+   "sted": "Haag",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Flere hollandske kommuner kan ikke udbetale sociale ydelser til tiden, efter at BNG Bank har lukket centrale systemer ned. Banken melder om en »sikkerhedshændelse« mandag. Den er hovedbank for omkring 95 procent af landets kommuner."
+    },
+    {
+     "maerke": null,
+     "tekst": "Blandt de ramte er Leeuwarden, Zwolle og Almelo. Katwijk kan ikke garantere de udbetalinger, der skulle falde 31. december. Banken siger, at den hjælper kunderne med at få hastebetalinger igennem."
+    },
+    {
+     "maerke": null,
+     "tekst": "Også Ayvens Bank og NIBC har taget systemer ned. NIBC kalder det en forholdsregel. Banker i Belgien har ligeledes lukket deres hjemmesider midlertidigt."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Hollands nationale center for cybersikkerhed undersøger, om problemerne hænger sammen. Det er endnu ikke fastslået, og BNG har ikke oplyst, hvad hændelsen består i."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/29/dutch-municipalities-warn-delayed-benefit-payments-bng-bank-security-incident"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Våben",
+   "rubrik": "Tysk våbeneksport når rekord på 20,7 milliarder euro",
+   "sted": "Berlin",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Den tyske regering har i år godkendt våbeneksport for 20,71 milliarder euro, omkring 155 milliarder kroner. Det er cirka 55 procent mere end den hidtidige rekord fra 2024. Tallet går kun til 3. december og er foreløbigt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ukraine er den klart største modtager med 6,23 milliarder euro. Derefter følger USA, Holland, Tjekkiet og Litauen. EU, Nato, nære partnere og Ukraine står tilsammen for 82 procent."
+    },
+    {
+     "maerke": null,
+     "tekst": "Israel ligger nummer seks med 976 millioner euro og er dermed i top ti for første gang i flere år. Salget er omstridt på grund af krigen i Gaza. Regeringen forklarer, at en stor del skyldes et maritimt projekt."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Udenrigsminister Johann Wadephul kalder våbeneksport »en del af en velovervejet udenrigspolitik«. Tallene kom frem, efter at partiet Die Linke havde spurgt til dem i Forbundsdagen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20261229/germanys-arms-exports-hit-record-e20-7-billion"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Spanien · Regering",
+   "rubrik": "Spaniens konge beder Feijóo danne regering",
+   "sted": "Madrid",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Kong Felipe bad tirsdag den konservative leder Alberto Núñez Feijóo om at danne Spaniens næste regering. Det skete efter to dages samtaler med partierne i parlamentet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Feijóos Partido Popular blev størst ved valget 29. november med 134 af 350 pladser. Det er langt fra et flertal på 176. Vox, der ligger på den yderste højrefløj, har 52 pladser og vil støtte ham. Tilsammen har de to partier 186."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om Vox går med i en koalition eller støtter en mindretalsregering udefra. Datoen for afstemningen i parlamentet er heller ikke fastsat."
+    },
+    {
+     "maerke": null,
+     "tekst": "Valget afsluttede mere end otte år med socialistisk styre under Pedro Sánchez. Han leder et forretningsministerium, indtil en ny regering er på plads."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Yemen · Saudi-Arabien",
+   "rubrik": "Houthierne kræver syv saudiske havne evakueret efter angreb på olieanlæg",
+   "sted": "Sanaa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Houthi-bevægelsen i Yemen sagde sent tirsdag, at den har angrebet energianlæg og en lufthavn i Saudi-Arabien. Samtidig krævede den, at alle saudiske havne ved Det Røde Hav bliver evakueret med det samme. Havnene vil blive en krigsskueplads, lyder advarslen."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ifølge houthiernes talsmand ramte gruppen to energianlæg i Najran og Jazan samt lufthavnen i Abha. Også en pumpestation øst for Yanbu skal være angrebet. Den tilhører det statslige olieselskab Aramco."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Saudi-Arabien har ikke bekræftet angrebene, og omfanget af eventuelle skader er ukendt. Det saudiske civilforsvar udsendte tidligt onsdag en kort advarsel om mulig fare i Jazan."
+    },
+    {
+     "maerke": null,
+     "tekst": "Advarslen gælder syv havne, blandt dem Jeddah, Yanbu og Neom. Houthierne opfordrer rederier til at aflyse sejladser dertil og siger, at skibe, der ikke retter sig efter det, kan blive mål."
+    },
+    {
+     "maerke": null,
+     "tekst": "Gruppen, der er allieret med Iran, kalder skridtet et svar på saudiske angreb på yemenitiske havne og civile skibe. Den saudisk ledede koalition siger, at dens fly har ødelagt værksteder, hvor der blev samlet dele til missiler og droner."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kampene er taget til, siden houthierne i september erobrede strategiske områder ved Yemens kyst mod Det Røde Hav. Farvandet er vigtigt for olielandene ved Golfen, fordi det er alternativet til Hormuzstrædet. Yanbu er Saudi-Arabiens vigtigste havn for olieeksport til Det Røde Hav."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sydkorea · Iran",
+   "rubrik": "Sydkorea sender flådestyrke tættere på Hormuzstrædet",
+   "sted": "Seoul",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sydkoreas parlament godkendte tirsdag, at landets flådestyrke i Adenbugten må operere tættere på Hormuzstrædet. 215 stemte for, 14 imod, og fem undlod at stemme. Mandatet gælder til udgangen af 2027."
+    },
+    {
+     "maerke": null,
+     "tekst": "Styrken får et patruljefly og ubemandet udstyr mod miner. Den må højst være på 395 personer. Beslutningen kommer efter måneders pres fra USA's præsident, Donald Trump, som vil have Sydkorea til at bidrage i krigen mod Iran."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Regeringspartiet afviser, at der er tale om at sende tropper til strædet ad bagvejen. Små partier på venstrefløjen mener det modsatte."
+    },
+    {
+     "maerke": null,
+     "tekst": "Irans udenrigsministerium siger, at beslutningen er i strid med folkeretten. Det vil holde Sydkorea ansvarlig for følgerne. Parlamentet har bedt om, at styrken holder sig ude af krige mellem stater, men kravet er ikke juridisk bindende."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "USA · Cyberangreb",
+   "rubrik": "Hackere stjæler koden til to Google-modeller",
+   "sted": "Mountain View",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Google oplyste tirsdag, at hackere har stjålet kopier af koden bag to af selskabets nyeste modeller for kunstig intelligens. Indbruddet skete 24. og 25. december i et digitalt testmiljø."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det drejer sig om Gemini 4 Hydrogen og den mere avancerede Gemini 4 Carbon. Begge kom på markedet i november og er bygget til at løse opgaver selvstændigt for brugeren. Ifølge Google kom hackeren ind ved at udnytte en medarbejders adgangsoplysninger."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Google siger, at adgangen nu er spærret, og at der ikke er tegn på, at kundedata er berørt, eller at modellerne er ændret."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det vides ikke, hvem der står bag. Google samarbejder med det amerikanske forbundspoliti, FBI, som ikke vil kommentere sagen. En sikkerhedsekspert siger til BBC, at det formentlig er det første offentligt kendte kodetyveri fra et stort AI-selskab."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Mongoliet · Religion",
+   "rubrik": "Mongoliet indsætter dreng på 11 år som buddhistisk leder",
+   "sted": "Ulaanbaatar",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En 11-årig dreng blev tirsdag indsat som Mongoliets øverste buddhistiske leder ved en ceremoni i Gandan-klosteret i Ulaanbaatar. Han anses for at være den tiende genfødsel af Jebtsundamba Khutuktu, også kaldet Bogd."
+    },
+    {
+     "maerke": null,
+     "tekst": "Rækken af ledere går tilbage til 1600-tallet. Drengen er født i USA og har en tvillingebror. Dalai Lama, tibetansk buddhismes åndelige overhoved, har anerkendt ham."
+    },
+    {
+     "maerke": null,
+     "tekst": "Det er følsomt i Kina, som mener at have ret til at godkende lederne i tibetansk buddhisme. Udenrigsministeriet i Beijing opfordrede tirsdag Mongoliet til at afvise »indblanding« fra Dalai Lama. Ingen mongolske regeringsfolk deltog i ceremonien."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mongoliet har tidligere mærket Kinas vrede. Efter et besøg af Dalai Lama i 2016 udskød Kina ifølge medier møder og standsede lastbiler ved grænsen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+    },
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Niger · Nigeria",
+   "rubrik": "Niger udviser arabisk mindretal, og Nigeria lukker grænseovergange",
+   "sted": "Geidam",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Familier fra det arabiske mindretal mahamid flygter fra Niger til Nigeria, efter at myndighederne har beordret dem ud af Diffa-regionen inden årets udgang. Nigeria meddelte mandag, at udvalgte grænseovergange bliver lukket."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Niger beskylder medlemmer af mindretallet for at have forbindelse til væbnede grupper ved Tchadsøen. Det afviser de."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ankomsten deler befolkningen i det nordøstlige Nigeria. Nogle ønsker flere sikkerhedsfolk ved grænsen. Andre frygter, at lukningen skader handlen og skiller familier, der har levet på begge sider i generationer."
+    },
+    {
+     "maerke": null,
+     "tekst": "»At lukke grænsen er ikke løsningen,« siger Ya Mali Mommodu-Ajiya fra grænsebyen Geidam til Al Jazeera. Landene omkring Tchadsøen bør efter Mommodu-Ajiyas mening finde en fælles løsning. Nigerias regering understreger, at hele grænsen ikke er lukket."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
+    }
+   ]
+  }
+ ]
+}
