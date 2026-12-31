@@ -1,0 +1,933 @@
+{
+ "nr": 58,
+ "dato": "2026-12-31",
+ "navn": "Nytårs-Kureren",
+ "design": {
+  "forside": "C",
+  "hoved": "H2",
+  "fraktur": "cook",
+  "saet": "caslon",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M2"
+   ],
+   "europa": [
+    "M3",
+    "M3"
+   ],
+   "verden": [
+    "M2",
+    "M2"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "1.702 krigsfanger skal hver side have udleveret, når udvekslingen slutter i dag",
+ "kortnyt_titel": "Kort nyt",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "europa",
+   "overset": false,
+   "kicker": "Ukraine · Våbenhvile",
+   "rubrik": "Rusland og Ukraine udveksler 700 fanger og indleder ny våbenhvile",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En ny våbenhvile mellem Rusland og Ukraine trådte i kraft sent onsdag aften og skal vare til fredag aften. Få timer før udvekslede de to lande 350 krigsfanger hver ved grænsen mellem Belarus og Ukraine."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Udvekslingen fortsætter i dag, hvor hver side skal udlevere yderligere 350. Dermed når den samlede udveksling op på 1.702 fra hver side. Det er den største siden krigens begyndelse. Den tidligere rekord var fra maj 2025, da hver side udleverede 1.000."
+    },
+    {
+     "maerke": null,
+     "tekst": "Fangeaftalen blev indgået i november, da Rusland, Ukraine og USA forhandlede i Abu Dhabi. Det centrale spørgsmål om, hvem der skal have de omstridte landområder, blev ikke løst."
+    },
+    {
+     "maerke": null,
+     "tekst": "Våbenhvilen er den anden af tre korte pauser hen over højtiderne. Under den første, juleaften og juledag, holdt de langtrækkende angreb med droner og missiler næsten op. Begge sider meldte dog om brud, og der var fortsat kampe på dele af fronten."
+    },
+    {
+     "maerke": null,
+     "tekst": "Timerne op til den nye pause var blodige. Ifølge præsident Volodymyr Zelenskyj sendte Rusland 15 ballistiske missiler, op mod 40 krydsermissiler og omkring 350 droner mod Ukraine. Det meste af Kyiv var uden strøm onsdag aften."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Guvernøren i den russiske region Kursk siger, at et ukrainsk droneangreb på byen Lgov dræbte 18 mennesker og sårede 40. En fireårig pige og flere politifolk skal være blandt de dræbte. Ukraine har ikke udtalt sig offentligt om angrebet, og Kyiv Independent har ikke kunnet efterprøve oplysningerne."
+    },
+    {
+     "maerke": null,
+     "tekst": "Onsdag talte Ruslands præsident, Vladimir Putin, i telefon med USA's præsident, Donald Trump. Ifølge Kreml aftalte de en ny forhandlingsrunde i Abu Dhabi i januar med deltagelse af USA."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Trump skrev efter samtalen, at han har en stærk fornemmelse af, at Putin ønsker at afslutte krigen. Det afviser Zelenskyj. »Det eneste, han faktisk ønsker, er at påføre Ukraine og ukrainerne smerte,« skrev han om Putin. Moskva siger, at målet er en samlet løsning og ikke en kortvarig våbenhvile."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om de korte pauser bringer parterne nærmere en fred. Både før og efter julens våbenhvile var der kraftige russiske angreb. En dato for forhandlingerne i januar fremgår ikke af Kremls udmelding."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Det er aftalt",
+    "punkter": [
+     "Våbenhvile fra onsdag kl. 22.01 til fredag kl. 22.01 dansk tid",
+     "Yderligere 350 fanger fra hver side frigives i dag",
+     "En tredje våbenhvile er planlagt til 6.–7. januar",
+     "Ifølge Ukraine udveksles 500 fanger fra hver side den 7. januar"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Fra forhandlingsbord til fangeudveksling på syv uger",
+    "note": "Vigtige skridt siden november 2026",
+    "kilder": "Meduza, BBC, Tagesschau",
+    "punkter": [
+     {
+      "etiket": "10.–11. nov.",
+      "tekst": "Rusland, Ukraine og USA forhandler i Abu Dhabi",
+      "vaerdi": "Rusland, Ukraine og USA forhandler i Abu Dhabi"
+     },
+     {
+      "etiket": "15.–16. dec.",
+      "tekst": "Hver side udleverer 1.002 fanger",
+      "vaerdi": "Hver side udleverer 1.002 fanger"
+     },
+     {
+      "etiket": "24.–25. dec.",
+      "tekst": "Den første våbenhvile på to døgn",
+      "vaerdi": "Den første våbenhvile på to døgn"
+     },
+     {
+      "etiket": "30. dec.",
+      "tekst": "Hver side udleverer 350 fanger, og en ny våbenhvile begynder",
+      "vaerdi": "Hver side udleverer 350 fanger, og en ny våbenhvile begynder"
+     },
+     {
+      "etiket": "6.–7. jan.",
+      "tekst": "Den tredje våbenhvile er planlagt",
+      "vaerdi": "Den tredje våbenhvile er planlagt"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
+    },
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "forside",
+   "omraade": "norden",
+   "overset": true,
+   "kicker": "Litauen · Medier",
+   "rubrik": "Litauens public service-råd fyrer generaldirektøren, mens de ansatte protesterer",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Rådet bag Litauens public service-medie LRT afskedigede onsdag generaldirektør Monika Garbačiauskaitė-Budrienė. Otte af rådets 12 medlemmer stemte for, og dermed var kravet om to tredjedeles flertal netop opfyldt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Fyringen kommer kort før en ny lov udvider rådet fra 12 til 15 medlemmer. De tre nye skal udpeges af organisationer, som ikke før har haft indflydelse på LRT. I dag er de fleste medlemmer udpeget af parlamentet og præsidenten."
+    },
+    {
+     "maerke": null,
+     "tekst": "Loven er et kompromis efter protester, som begyndte i december 2025 og samlede titusinder. Det første forslag ville have gjort det lettere at fyre generaldirektøren. Kritikere mente, at det ville gøre mediet politisk styret."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Rådet bygger afgørelsen på en juridisk vurdering, det selv har bestilt. Den peger blandt andet på konflikter med rådet og bemærkninger fra rigsrevisionen. Den nævner også en beslutning om ikke at invitere en politiker fra partiet Nemunas Dagslys til en direkte udsendelse."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Garbačiauskaitė-Budrienė kalder fyringen ulovlig og vil gå til domstolene. Rådsmedlemmet Daiva Daugirdienė mener også, at loven er brudt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Snesevis af ansatte satte sig i protest uden for mødelokalet og spiste popcorn. De siger, at de hverken er for eller imod direktøren, men vil have arbejdsro."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, hvem der skal lede LRT nu. Ifølge Daugirdienė har ingen af de ansatte sagt ja til at være midlertidig chef."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3160217/lrt-council-fires-director-general-as-journalists-hold-protest"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Sverige: Ny spiontjeneste begynder",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sveriges nye civile efterretningstjeneste, UND, går i gang den 1. januar. Den skal gradvist overtage den civile spionage fra militærets tjeneste, MUST, og styrke landet mod hybridkrig. Idéen kom fra tidligere statsminister Carl Bildt. Han undersøgte området, efter at tjenesterne ikke havde forudset Ruslands invasion af Ukraine."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Sverige",
+     "url": "https://www.thelocal.se/20261230/today-in-sweden-new-spy-agency-to-launch-and-us-attack-on-cuba-broke-international-law"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Litauen: Køber ti sødroner",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Litauens regering har godkendt, at forsvaret uden almindeligt udbud kan købe ti ubemandede Magura-fartøjer. Fire er til angreb og rekognoscering, mens andre kan bære våben eller flyvende droner. De skal købes af den britiske producent Uforce og afprøves i Østersøen. Ifølge forsvarsministeriet er teknikken testet i kamp i Ukraine."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Holland: Milliardordre til ASML",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Sydkoreanske SK Hynix køber maskiner til chipproduktion for mere end 6,5 milliarder euro hos hollandske ASML. De skal leveres over to år og bruges til chips til kunstig intelligens. I marts bestilte selskabet for cirka 7,9 milliarder euro. ASML henter omkring en femtedel af sin omsætning i Kina, hvor nye amerikanske regler kan ramme salget."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Iran: Trump overvejer nye angreb",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA's præsident, Donald Trump, overvejer nye angreb på Iran, skriver Axios og New York Times med henvisning til unavngivne embedsmænd. Oplysningen er uverificeret. Formålet skal være at få Iran tilbage til forhandlingsbordet. Ifølge en kilde er intet besluttet. De store kamphandlinger har været på pause i nogle måneder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Panama: Ekspræsident idømt ti års fængsel",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "En domstol i Panama har idømt tidligere præsident Ricardo Martinelli ti års fængsel for hvidvask i sagen om bestikkelse fra det brasilianske byggefirma Odebrecht. Ti andre blev også dømt, heriblandt fire tidligere ministre. Martinelli, der nægter sig skyldig, har asyl i Colombia og var ikke til stede. Han skal desuden betale en bøde på 11 millioner dollar."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
+    },
+    {
+     "medie": "South China Morning Post",
+     "land": "Hongkong",
+     "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Estland · Rusland",
+   "rubrik": "Estland bygger 200 bunkere nær den russiske grænse",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Estland vil i 2027 bygge omkring 200 bunkere af armeret beton i grænseområdet mod Rusland. Det siger forsvarsminister Martin Herem i et interview med det polske medie Wirtualna Polska."
+    },
+    {
+     "maerke": null,
+     "tekst": "Landet vil også afprøve sine første tunneler af net mod droner. Den metode bruger Ukraine allerede."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ifølge Herem sætter Rusland gamle landingsbaner fra Anden Verdenskrig i stand mindre end 200 kilometer fra Estland. Han siger, at sådanne anlæg på under en måned kan blive til affyringssteder for angrebsdroner. Han kalder de russiske skridt i grænseområdet en »eksistentiel trussel«."
+    },
+    {
+     "maerke": null,
+     "tekst": "Estland vil desuden placere en bataljon i grænsebyen Narva. Den beslutning er to år gammel og er ifølge ministeren ikke et svar på det, Rusland gør nu."
+    },
+    {
+     "maerke": null,
+     "tekst": "I midten af december skrev estiske medier, at Rusland også bygger ud på øen Mosjtjnyj i Den Finske Bugt. Øen ligger omkring 30 kilometer fra finsk farvand."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Meduza",
+     "land": "Letland",
+     "url": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Baltikum · Energi",
+   "rubrik": "Estlands strømpris stiger til det højeste i fire år",
+   "sted": "Tallinn",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Strøm har i 2026 i gennemsnit kostet 91,5 euro pr. megawatttime i Estland uden moms. Det svarer til godt 9 cent pr. kilowatttime og er det højeste siden energikrisen i 2022, viser tal fra elbørsen Nord Pool."
+    },
+    {
+     "maerke": null,
+     "tekst": "Dermed er tre år med faldende priser slut. I 2025 var gennemsnittet 80,4 euro. I årets to første måneder pressede kulden prisen op på 154 euro. I november nåede den 163 euro på grund af kulde, dyr gas, svag vind og lidt vandkraft."
+    },
+    {
+     "maerke": null,
+     "tekst": "Naboerne mod syd betaler endnu mere. I Letland var gennemsnittet 117 euro og i Litauen 112 euro. Forskellen er vokset, fordi der har været mindre plads på elforbindelsen mellem Estland og Letland. Derfor bliver mere af den billige nordiske strøm i Estland."
+    },
+    {
+     "maerke": null,
+     "tekst": "I Finland kostede strømmen kun 60 euro. Ifølge energiselskabet Ignitis har konflikten mellem USA og Iran drevet gasprisen op, men den er begyndt at falde igen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610237077/estonia-s-electricity-prices-hit-four-year-high-in-2026"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Finland · FN",
+   "rubrik": "Finland får ti millioner euro tilbage fra FN-kontor",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Finland har fået alle de penge tilbage, som landet gav til et FN-kontor i Helsinki, oplyste udenrigsministeriet onsdag. Det drejer sig om 10 millioner euro."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pengene gik til FN's projektorganisation UNOPS og programmet S3i. Det skulle få private investorer til at sætte penge i bæredygtige projekter i udviklingslande. Programmet og kontoret blev lukket i 2023 efter omfattende mistanke om uregelmæssigheder."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Ministeriet hørte om mistanken mod programmets ledere i december 2021 og stoppede straks betalingerne. UNOPS gav de ubrugte midler tilbage, da kontoret lukkede. Brugen af resten blev undersøgt i Finland og FN indtil i sommer."
+    },
+    {
+     "maerke": null,
+     "tekst": "Finland har krævet, at de ansvarlige stilles til regnskab, og at UNOPS får bedre intern kontrol. Ministeriet siger, at landet fortsat vil arbejde for åbenhed om, hvordan FN-organisationer bruger deres penge."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264497?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Middelhavet · Migration",
+   "rubrik": "Færre krydser Middelhavet, men flere dør eller forsvinder undervejs",
+   "sted": "Geneve",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst 4.400 flygtninge og migranter er døde eller forsvundet på verdens seks største søruter i 2026. Det svarer til næsten 90 om ugen, viser en opgørelse, som FN's flygtningeorganisation, UNHCR, offentliggjorde onsdag."
+    },
+    {
+     "maerke": null,
+     "tekst": "På ruterne over Middelhavet er der registreret 2.233 døde og savnede. Det er 15 procent flere end året før. I det østlige Middelhav steg tallet med 87 procent til 625, det højeste siden målingerne begyndte i 2014."
+    },
+    {
+     "maerke": null,
+     "tekst": "Samtidig rejser færre. Omkring 78.500 mennesker nåede frem via Middelhavet og Vestafrikas atlanterhavskyst fra januar til september. Det er knap en tredjedel færre end i samme periode i 2025 og det laveste antal i seks år."
+    },
+    {
+     "maerke": null,
+     "tekst": "UNHCR peger på overfyldte både, menneskesmuglere og mangel på redningsskibe som mulige årsager. Organisationen mener også, at strengere grænsekontrol og færre lovlige veje kan presse folk ud på længere og farligere ruter."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Onsdag meldte den tyske redningsorganisation Sea-Watch om endnu en ulykke. Tre både ramte ifølge organisationen en forladt olieplatform ud for Tunesien. Mindst 25 mennesker, heriblandt børn, formodes druknet. Over 80 blev reddet fra platformen."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det reelle dødstal kendes ikke. UNHCR kalder tallene et minimum og regner med, at flere er omkommet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": {
+    "type": "soejler",
+    "titel": "Det centrale Middelhav er den dødeligste rute",
+    "note": "Døde og savnede til søs i 2026. Tallene er minimumsskøn",
+    "kilder": "UNHCR via Tagesschau og The Hindu",
+    "punkter": [
+     {
+      "etiket": "Centrale Middelhav",
+      "tekst": "1.133",
+      "vaerdi": "1.133"
+     },
+     {
+      "etiket": "Syd- og Sydøstasien",
+      "tekst": "820",
+      "vaerdi": "820"
+     },
+     {
+      "etiket": "Østlige Middelhav",
+      "tekst": "625",
+      "vaerdi": "625"
+     },
+     {
+      "etiket": "Vestlige Middelhav",
+      "tekst": "475",
+      "vaerdi": "475"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/nearly-90-people-a-week-died-or-went-missing-from-dangerous-sea-crossingsin-2026-un-refugee-agencysays/article71874185.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Polen · Regering",
+   "rubrik": "Polsk viceudenrigsminister går af efter nederlag i retten",
+   "sted": "Warszawa",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Polens viceudenrigsminister Władysław Teofil Bartoszewski er trådt ud af regeringen. Det skete onsdag, få timer efter at en appelret i Warszawa stadfæstede, at han skal betale 13,2 millioner zloty tilbage. Det svarer til omkring 3 millioner euro."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sagen begyndte, før han gik ind i politik. Fra 2004 forvaltede han formuen for kunstsamleren Andrzej Ciechanowiecki, der var hans gudfar. Samlerens fond anlagde senere sag og beskyldte ham for at have tilegnet sig værdier."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Premierminister Donald Tusk har accepteret afskedsbegæringen, siger regeringens talsmand. Tusk havde på forhånd sagt, at Bartoszewski måtte gå, hvis han tabte."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Bartoszewski afviser anklagerne. Han siger, at ejendomskøbene fulgte Ciechanowieckis ønske og skulle sikre familien økonomisk."
+    },
+    {
+     "maerke": null,
+     "tekst": "Han er også tiltalt i en straffesag om de samme penge. Den mest alvorlige anklage kan give op til ti års fængsel. Bartoszewski kommer fra det moderate Polske Folkeparti (PSL), som er med i Tusks koalition."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Notes from Poland",
+     "land": "Polen",
+     "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "EU · Handel",
+   "rubrik": "EU forbyder salg af varer fra ryddet skov",
+   "sted": "Bruxelles",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "EU's lov mod skovrydning trådte i kraft onsdag efter flere års forsinkelse. Den forbyder salg af kvæg, kakao, kaffe, palmeolie, gummi, soja og træ fra arealer, hvor skoven er ryddet siden 2020."
+    },
+    {
+     "maerke": null,
+     "tekst": "Virksomheder skal kunne vise, hvor varerne kommer fra, med GPS-koordinater og satellitbilleder. De oplysninger skal de hente hos eksportørerne. Reglerne gælder først for store og mellemstore virksomheder. De mindre følger efter den 30. juni 2027."
+    },
+    {
+     "maerke": null,
+     "tekst": "Loven blev vedtaget i 2023 og skulle have været indført i 2024. Den er blevet udskudt to gange efter modstand fra landbrugets store selskaber og flere regeringer. EU-Kommissionen har også lempet dele af reglerne, så blandt andet læder ikke længere er omfattet."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Miljøgrupper kalder loven et gennembrud for natur og klima. Brasiliens præsident, Luiz Inácio Lula da Silva, mener derimod, at den strider mod ånden i den nye handelsaftale mellem EU og Mercosur, det sydamerikanske handelsfællesskab."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyskland · Asyl",
+   "rubrik": "Tyskland giver 81 visa på knap halvandet år",
+   "sted": "Berlin",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tyskland har kun givet 81 visa til familiesammenføring for personer med såkaldt subsidiær beskyttelse, siden ordningen blev sat i bero i juli 2025. Det viser regeringens svar til partiet Die Linke. Tallet er gjort op den 2. december."
+    },
+    {
+     "maerke": null,
+     "tekst": "Statussen gives til mennesker, der ikke er anerkendt som flygtninge, men risikerer for eksempel tortur eller dødsstraf i hjemlandet. Knap 400.000 med den status boede i Tyskland i slutningen af oktober."
+    },
+    {
+     "maerke": null,
+     "tekst": "Før stoppet kunne der gives op til 1.000 visa om måneden til ægtefæller, mindreårige børn og forældre til uledsagede børn. Nu er der kun adgang i særligt hårde tilfælde. Den internationale migrationsorganisation IOM har modtaget omkring 5.800 ansøgninger."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Die Linkes ordfører Clara Bünger kalder tallene en hån mod retten til familieliv."
+    },
+    {
+     "maerke": null,
+     "tekst": "Stoppet udløber til sommer, og partierne er allerede uenige om, hvad der så skal ske. Af årets 73 visa gik de 62 til syrere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20261230/81-visas-in-16-months-what-germanys-freeze-on-family-reunification-means-in-practice"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Cuba · Menneskerettigheder",
+   "rubrik": "Cuba tilbageholder systemkritikere efter det amerikanske angreb på Havana",
+   "sted": "Havana",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Cubanske myndigheder har tilbageholdt og overvåget systemkritikere, siden USA mandag bombede et flådeanlæg i Havana. Det oplyser menneskerettighedsgrupper, som frygter en større bølge af anholdelser."
+    },
+    {
+     "maerke": null,
+     "tekst": "Gruppen Justicia 11J har registreret mindst syv tilbageholdte aktivister og religiøse personer. Den mest kendte er oppositionslederen Manuel Cuesta Morúa på 63 år. En video fra familien viser, at fire militærfolk fører ham ud af hans hjem få timer efter angrebet."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "FN's komité mod tvungne forsvindinger har bedt Cuba om straks at finde og beskytte ham. Ifølge fortalere for sagen har landet frist til den 13. januar til at svare."
+    },
+    {
+     "maerke": null,
+     "tekst": "Cuesta Morúa ønsker en fredelig overgang til demokrati uden indblanding udefra. Kort efter bomberne sagde han til Wall Street Journal, at angrebet bringer Cuba længere væk fra politisk forandring."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "De anholdte har ifølge Justicia 11J fået at vide, at landet er i en »krigssituation«, og at reglerne derfor håndhæves strengere. Journalisten Yoani Sánchez siger, at politiet spærrede hende inde i hendes hjem i et døgn."
+    },
+    {
+     "maerke": null,
+     "tekst": "USA begrunder angrebet med et cubansk droneprogram, men har ikke fremlagt beviser. I et brev til Kongressen kalder præsident Donald Trump angrebet »begrænset, afmålt og planlagt«. Han siger, at udenrigsminister Marco Rubio taler med Cubas regering hver dag."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det vides ikke, hvor Cuesta Morúa befinder sig, eller hvordan han har det."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Tyrkiet · Forsvar",
+   "rubrik": "Tyrkiet sender russiske luftforsvarssystemer ud af landet og nærmer sig F-35",
+   "sted": "Ankara",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Tyrkiet har fjernet alle sine russiske S-400-systemer fra landet, oplyste forsvarsministeriet onsdag. Dermed forsvinder en stor hindring for, at landet igen kan få adgang til det amerikanske kampfly F-35."
+    },
+    {
+     "maerke": null,
+     "tekst": "S-400 er et luftforsvar med lang rækkevidde. Natolandet Tyrkiet købte det af Rusland i 2017. USA frygtede, at følsomme oplysninger om F-35 kunne ende hos russerne. Derfor smed Washington Tyrkiet ud af flyprogrammet og indførte i 2020 sanktioner."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Ministeriet skriver, at systemerne er ude af landet, og at USA's forsvarsminister har fået besked i et brev. Præsident Donald Trump har flere gange sagt, at Tyrkiet kan komme tilbage i programmet, hvis systemerne forsvinder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forsvarsminister Yaşar Güler kalder det en af landets højeste prioriteter at vende tilbage og få de 100 fly, der oprindelig var bestilt. Efter bruddet har Tyrkiet brugt mange penge på sit eget kampfly, KAAN. Det ventes først klar om en årrække."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Tyrkiet har ikke sagt, hvor systemerne er sendt hen. Præsident Recep Tayyip Erdoğan har bekræftet samtaler med Indonesien. Forsvarsministeriet i Jakarta sagde til AFP, at der ikke var truffet nogen beslutning."
+    },
+    {
+     "maerke": null,
+     "tekst": "Sanktionerne kan kun ophæves med Kongressens medvirken. Den samles den 3. januar med Demokraterne i flertal, og det kan gøre sagen sværere for Tyrkiet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en lastbil med fire løftede affyringsrør til luftforsvarsmissiler",
+    "billedtekst": "En affyringsvogn til luftforsvarsmissiler, som S-400 bruger.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><rect class=\"f-groen\" x=\"40\" y=\"138\" width=\"200\" height=\"16\"/><path class=\"f-groen\" d=\"M196 138 L196 100 L228 100 L242 120 L242 138 Z\"/><path class=\"f-graa\" d=\"M52 132 L88 26 L128 40 L92 146 Z\"/><path class=\"f-hvid\" d=\"M204 106 L225 106 L234 120 L204 120 Z\"/><circle class=\"f-moerk\" cx=\"64\" cy=\"164\" r=\"14\"/><circle class=\"f-moerk\" cx=\"98\" cy=\"164\" r=\"14\"/><circle class=\"f-moerk\" cx=\"174\" cy=\"164\" r=\"14\"/><circle class=\"f-moerk\" cx=\"218\" cy=\"164\" r=\"14\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M40 138 L240 138 L240 154 L40 154 Z\"/><path d=\"M196 138 L196 100 L228 100 L242 120 L242 138\"/><path d=\"M204 106 L225 106 L234 120 L204 120 Z\"/><path d=\"M52 132 L88 26 L128 40 L92 146 Z\"/><path d=\"M62 136 L98 30\"/><path d=\"M72 139 L108 33\"/><path d=\"M82 142 L118 36\"/><path d=\"M58 114 L98 128\"/><path d=\"M76 61 L116 75\"/><path d=\"M108 104 L146 138\"/><path d=\"M140 138 L140 122 L186 122 L186 138\"/><circle cx=\"64\" cy=\"164\" r=\"14\"/><circle cx=\"98\" cy=\"164\" r=\"14\"/><circle cx=\"174\" cy=\"164\" r=\"14\"/><circle cx=\"218\" cy=\"164\" r=\"14\"/><circle cx=\"64\" cy=\"164\" r=\"5\"/><circle cx=\"98\" cy=\"164\" r=\"5\"/><circle cx=\"174\" cy=\"164\" r=\"5\"/><circle cx=\"218\" cy=\"164\" r=\"5\"/><path d=\"M136 154 L136 178 M126 178 L146 178\"/></g><path class=\"vand\" d=\"M16 182 Q80 178 150 182 T284 181\"/><path class=\"vand\" d=\"M40 192 Q90 189 130 192\"/><path class=\"vand\" d=\"M170 194 Q210 190 256 194\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "Euronews",
+     "land": "Frankrig",
+     "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Libanon · FN",
+   "rubrik": "FN's fredsstyrke i Libanon mister sit mandat efter 48 år",
+   "sted": "Beirut",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mandatet for FN's fredsbevarende styrke i Libanon, UNIFIL, udløber i dag. Styrken blev oprettet i marts 1978 efter Israels invasion af det sydlige Libanon. Soldater fra 72 lande har gjort tjeneste i den."
+    },
+    {
+     "maerke": null,
+     "tekst": "Den afsluttes, mens israelske styrker igen holder dele af det sydlige Libanon besat efter en invasion i marts. Samtidig forsøger Libanons regering at afvæbne den militante gruppe Hizbollah."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "De cirka 7.500 udsendte trækkes hjem i løbet af et år. Imens må de efter en ny FN-resolution blandt andet hjælpe den libanesiske hær med at rydde miner. Syv af styrkens soldater er dræbt, siden kampene mellem Israel og Hizbollah blussede op den 2. marts."
+    },
+    {
+     "maerke": null,
+     "tekst": "FN's generalsekretær, António Guterres, der selv har sidste arbejdsdag i dag, siger, at missionen har reddet utallige liv. Han opfordrer Israel til at trække sig ud og alle væbnede grupper til at nedlægge våbnene."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Der er ingen aftale om, hvad der skal afløse styrken. Sikkerhedsrådet vil tage stilling inden udgangen af marts."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Mozambique · Terror",
+   "rubrik": "Biskop melder om 34 halshuggede efter kirkeangreb i Mozambique",
+   "sted": "Lichinga",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "34 mennesker er fundet halshugget efter et angreb på tre kirker i en afsides landsby i det nordlige Mozambique. Det siger den katolske biskop i Lichinga, Atanásio Amosse Canira, til BBC."
+    },
+    {
+     "maerke": null,
+     "tekst": "Angrebet fandt sted under bøn den 20. december i Niassa-provinsen. To mennesker blev skudt i en af kirkerne. Derefter tog de bevæbnede mænd omkring 50 mænd med sig og lod kvinderne gå, fortæller en anden kirkeleder, António Juliasse."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Mozambiques regering har fordømt volden og taler om religiøs forfølgelse. Også Sydafrika og FN's generalsekretær har fordømt angrebet. Mere end 1.800 mennesker er flygtet fra deres hjem."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mozambique har i næsten ti år kæmpet mod et islamistisk oprør i naboprovinsen Cabo Delgado. Det har forbindelse til Islamisk Stat og har bredt sig til flere provinser. Landets islamiske råd har sendt sin medfølelse til de efterladte."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Skæbnen for resten af de bortførte er ukendt. Andre kirkeledere kunne ifølge AFP ikke straks bekræfte detaljerne."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "AllAfrica",
+     "land": "Sydafrika",
+     "url": "https://allafrica.com/stories/202612300219.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Sudan · Krig",
+   "rubrik": "Droner dræber tv-fotograf på hotel i det østlige Sudan",
+   "sted": "Gadarif",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Al Jazeeras fotograf Eltayib Hassan er blevet dræbt i et droneangreb på et hotel i byen Gadarif i det østlige Sudan. Han er den 25. journalist fra tv-stationen, der er dræbt under arbejdet siden 1996."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ifølge Al Jazeera ramte den første drone hans værelse. Den næste dræbte ham, mens kolleger forsøgte at få ham ud. Tv-stationen mener, at angrebet var målrettet. Også andre civile blev ramt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Byen ligger nær grænsen til Etiopien og har taget imod mange fordrevne. Området er et af landets vigtigste landbrugsområder og rummer en stor del af Sudans kornlagre. Kampe ved grænsen har skabt frygt for en ny front i borgerkrigen."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er ikke klarlagt, hvem der stod bag. En sudanesisk militærkilde siger, at dronerne tilhørte den paramilitære gruppe RSF og kom fra Etiopien. Etiopien har tidligere afvist at støtte gruppen."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Indien · Demokrati",
+   "rubrik": "Indien udvider parlamentet og tegner nyt valgkort",
+   "sted": "New Delhi",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Indien har nedsat en kommission, der på to år skal tegne landets valgkredse om. Reformen blev vedtaget af parlamentet i december. Den udvider underhuset, Lok Sabha, fra 543 til 816 pladser."
+    },
+    {
+     "maerke": null,
+     "tekst": "Fordelingen af pladser mellem delstaterne har været låst siden folketællingen i 1971. Det har beskyttet stater med lav befolkningsvækst, især i syd. Nu kan magten rykke mod de folkerige stater i nord, hvor premierminister Narendra Modis parti, BJP, står stærkest."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Oppositionen, ledet af Kongrespartiet, beskylder regeringen for at ville tegne grænserne til egen fordel. Regeringen afviser, at processen bliver brugt politisk."
+    },
+    {
+     "maerke": null,
+     "tekst": "Reformen skal også få en lov fra 2023 til at virke. Den reserverer en tredjedel af pladserne til kvinder, men er aldrig blevet gennemført. Med det nye antal vil 272 pladser gå til kvinder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Kommissionens formand er Satish Chandra Sharma, tidligere dommer ved højesteret."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  }
+ ]
+}
