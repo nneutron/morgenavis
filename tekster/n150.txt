@@ -1,0 +1,29 @@
+What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes
+Kyiv Independent (Ukraine) · 01.01.2027 kl. 15.55
+https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/
+
+What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes
+The Ukrainian-made RK-2PZ anti-aircraft missile (far left), displayed alongside other missiles at the MSPO defense exhibition in Kielce, Poland, September 2026. (UkrOboronProm)
+Ukraine and Norway presented their jointly developed "Desna" air defense system in late November, showcasing a new addition to Ukraine's efforts in countering Russia's growing use of jet-powered drones.
+Russian forces launch an average of several hundred long-range drones at Ukraine each night, nearly half of them jet-powered, according to recent reports from Ukraine's Air Force. These drones are harder to intercept due to their higher speeds and flight trajectories, placing them beyond the capabilities of conventional drone interceptors. 
+As a result, Ukrainian forces have to rely more on surface-to-air missiles and, in some cases, aircraft-mounted cannons to shoot them down.
+"When there is a critical shortage of missiles, Ukrainian and Western engineers are looking for solutions that can help protect our skies," Yurii Ihnat, head of the Air Force's communications department, told the Kyiv Independent.
+"Desna is one of those projects," he added.
+How does Desna operate?
+Desna was developed by Norwegian defense company Kongsberg Gruppen, the manufacturer of the NASAMS air defense system, in cooperation with an undisclosed Ukrainian partner.
+"The civilian population is bearing the heavy cost of Russia's invasion, which violates international law, while Ukraine faces an urgent need for additional air defense," Norwegian Defense Minister Tore Sandvik said at a meeting with his Ukrainian counterpart Yevhen Khmara on Nov. 24.
+Named after a river that stretches for more than 1,100 kilometers (over 680 miles) across Russia and Ukraine, Desna operates with Ukrainian-made missiles to significantly reduce interception costs, along with launchers integrated into Kongsberg's Norwegian fire-control system.
+While officials have not disclosed which fire-control system Desna uses, Ukrainian military aviation expert Andrii Kharuk believes it is most likely the Fire Distribution Center (FDC), the command-and-control component of Kongsberg's NASAMS air defense system that connects radars, launchers, and higher-level command structures into a coordinated network.
+The NASAMS air defense system has an engagement range of approximately 25 to 40 kilometers (15 to 25 miles) when using AIM-120 AMRAAM missiles, and up to 40 to 50 kilometers (25 to 31 miles) with the extended-range AMRAAM-ER variant.
+A source in Ukraine's Air Force told the Kyiv Independent that the new system uses Stuhna anti-tank guided (RK-2) missiles developed by the Kyiv-based Luch Design Bureau, which are also used in Ukraine's Barrier anti-tank missile system. The Stuhna missile has a range of approximately 5 kilometers (3 miles), uses laser-beam guidance, and features proximity sensors that trigger its detonation. The specific variant used in Desna and its technical specifications, however, remain unknown.
+"I can't say for certain, but a missile like this costs an order of magnitude less. We're talking tens of thousands of dollars, not hundreds of thousands," Kharuk told the Kyiv Independent.
+"You could buy a dozen of these for the price of a single (U.S.-made) Stinger missile."
+With Russia sustaining its large-scale aerial assaults on Ukraine, the ability to deploy effective but cheaper weapons has become increasingly important for Kyiv.
+Over the course of a week that included a 48-hour pause in hostilities, Russian forces launched more than 1,750 attack drones, nearly 1,000 glide bombs, and 87 missiles of various types at Ukraine, about half of them ballistic, President Volodymyr Zelensky said on Dec. 27.
+Yet Desna is intended to counter threats slower than high-speed ballistic missiles, including jet-powered drones and some slower-moving cruise missiles.
+"The missile (used in Desna) is based on an anti-tank guided missile, meaning it is relatively slow and cannot engage high-speed targets. But it can intercept relatively slow-moving drones and small cruise missiles," Kharuk said.
+Ihnat, head of the Air Force's communications department, said the new system has "its strengths and weaknesses." Like other systems of this type, Desna is weather-dependent, with cloud cover and fog potentially reducing its effectiveness. Still, the short-range air defense system had demonstrated "fairly good effectiveness" in combat, he added.
+Kharuk added that another advantage of Desna is its open architecture, which allows different components to be combined into configurations tailored to specific operational needs.
+"Given the capabilities of the RK-2 missile, some of the NASAMS components are more advanced than necessary," he said. "Put simply, this missile cannot engage targets at the ranges and altitudes that the Norwegian system is designed to cover."
+Kharuk did not rule out the possibility that Desna could be upgraded in the future to accommodate longer-range weapons by integrating additional components.
+"That is essentially how NASAMS was developed in the 1990s: existing solutions were brought together and integrated to meet specific requirements. And it works well in dozens of countries today," he said.

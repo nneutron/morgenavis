@@ -1,0 +1,17 @@
+Rabobank halts new savings accounts as NIBC takes site offline
+DutchNews (Holland) · 01.01.2027 kl. 10.56
+https://www.dutchnews.nl/2027/01/rabobank-halts-new-savings-accounts-as-nibc-takes-site-offline/
+
+See more DutchNews articles in your Google search results
+Rabobank customers are temporarily unable to open, change or close a savings account because of the ongoing cyber threat to Dutch banks, while savings bank NIBC has now taken its entire website offline after already having to lock some customers out earlier this week.
+Rabobank said its restrictions are a precaution, broadcaster NOS reported on Friday. Customers can still pay into their savings and withdraw money, and other services are working.
+NIBC, which is owned by ABN Amro and has about 329,000 savings customers, shut down its website on Thursday evening. Its customers had already been locked out of their accounts since Wednesday, for the second time this week.
+A spokesperson told NOS the bank was also playing it safe and could share little information while it investigates.
+Five banks affected
+Rabobank is the fifth bank to restrict services this week. ASN Bank stopped accepting new customers on Thursday, and savers at Ayvens Bank were locked out earlier in the week.
+BNG Bank, which handles payments for most local authorities, says its online banking portal will stay offline until at least Monday. The shutdown has left some councils unable to pay out benefits, and the bank has filed a police report.
+The Dutch central bank DNB said on Thursday that no common cause has been found for the incidents, but AI appears to be playing a role. There are no signs of wider disruption to payments, it said.
+The national cyber security centre NCSC said on Wednesday that attackers are using AI tools to register fake customers and explore banks’ systems. Many of the attempts fail, it said, but other sectors could be targeted soon.
+Thank you for donating to DutchNews.nl.
+We could not provide the Dutch News service, and keep it free of charge, without the generous support of our readers. Your donations allow us to report on issues you tell us matter, and provide you with a summary of the most important Dutch news each day.
+Make a donation

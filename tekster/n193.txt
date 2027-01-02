@@ -1,0 +1,15 @@
+China calls for strict controls on AI to curb 'extreme risks' in new draft law
+AP via PBS (USA) · 01.01.2027 kl. 16.22
+https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law
+
+BEIJING (AP) — China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence that sets legal and financial penalties for AI providers and requires them to control their models, while promoting the development of AI and its integration into government and society.
+"This Law is enacted to ensure that artificial intelligence (AI) remains human-centric, oriented toward the good, and is beneficial to humanity," according to Article 1 of the draft.
+The draft law was submitted at the end of December to the Standing Committee of the National People's Congress for its first reading. It will undergo multiple readings, and likely revisions, before it becomes law.
+The U.S. and China are in a tight race for the development of frontier AI models, with China rapidly catching up in artificial intelligence while the United States pushes to hold on to its AI lead.
+Meanwhile, tech leaders in the U.S. have openly warned that AI can escape human control, and there's a growing public call to regulate AI.
+The proposed Chinese law calls on AI companies, including those providing AI services in China, to be responsible for AI systems to prevent them from posing "extreme AI risks" such as loss of control, including autonomous escape and manipulation of humans. Companies and individuals may face legal penalties that include fines.
+While the draft law proposes penalties for misuse of AI and requires providers to take measures to keep it under tight control, it also states that it would support the development of new AI models.
+"The State shall support the development of new forms and models of AI-related business, provide support for innovation and entrepreneurship across the entire value chain," said the draft.
+China's proposed law has multiple sections focused on security. It also sets the definition of what it calls "critical AI" — systems that serve a significant foundational role and that perform tasks across multiple industries and domains. Those AI systems are to be controlled by the central government.
+In extreme cases, the draft proposal provides for the government to be able to order the "shutdown or destruction of AI," Kyle Chan, a fellow at the Brookings Institution and an expert on Chinese tech, said on X.
+The first draft proposal is now in a public comment period when experts can submit their opinions for changes. It will likely undergo a few more rounds of revisions before the government passes the new law.

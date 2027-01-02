@@ -1,0 +1,16 @@
+Hackers may have data on tens of thousands of job applicants
+DutchNews (Holland) · 01.01.2027 kl. 10.42
+https://www.dutchnews.nl/2027/01/hackers-may-have-data-on-tens-of-thousands-of-job-applicants/
+
+See more DutchNews articles in your Google search results
+Hackers may have stolen the personal details of tens of thousands of people who applied for jobs in the Netherlands, after an attack on recruitment software company Ubeeo.
+A ransom has been demanded, the Rotterdam firm told broadcaster NOS. It said the attack was claimed by someone who says they belong to hacking group ShinyHunters.
+National rail operator NS and supermarket chain Albert Heijn, where some franchisees use the system, both say tens of thousands of people may be affected. The chamber of commerce (KvK) put its figure at 3,000.
+People who applied for jobs in the Dutch court system are also affected, the judiciary said on Thursday. Its own systems are not linked to Ubeeo’s and were not hit.
+Ubeeo, which has at least 250 clients, said in a statement that it discovered the breach on December 24. It has informed the police and the privacy watchdog AP, and is still investigating what was taken.
+The hackers have threatened to publish the data unless they are paid, according to the local council in Veere, Zeeland, where about 80 applicants are affected.
+Telecoms company Odido also uses Ubeeo, but has not said whether its applicants’ details were stolen. ShinyHunters was linked to the hack on Odido in February, when data on 6.2 million customers was accessed.
+The judiciary warned applicants to watch out for scammers posing as recruiters or court staff, and to check who is contacting them using details they have looked up themselves.
+Thank you for donating to DutchNews.nl.
+We could not provide the Dutch News service, and keep it free of charge, without the generous support of our readers. Your donations allow us to report on issues you tell us matter, and provide you with a summary of the most important Dutch news each day.
+Make a donation
