@@ -1,0 +1,868 @@
+{
+ "nr": 60,
+ "dato": "2027-01-02",
+ "navn": "Teheran-Telegrafen",
+ "design": {
+  "forside": "B",
+  "hoved": "H4",
+  "fraktur": "cook",
+  "saet": "arkiv",
+  "margen": "venstre",
+  "moduler": {
+   "norden": [
+    "M3",
+    "M1"
+   ],
+   "europa": [
+    "M4",
+    "M3"
+   ],
+   "verden": [
+    "M3",
+    "M3"
+   ]
+  }
+ },
+ "motto": null,
+ "dagens_tal": "27 af Irans 31 provinser er ramt, oplyser Irans Røde Halvmåne",
+ "kortnyt_titel": "Også i dag",
+ "historier": [
+  {
+   "niveau": "T1",
+   "sektion": "forside",
+   "omraade": "verden",
+   "overset": false,
+   "kicker": "Iran · Krig",
+   "rubrik": "USA og Israel genoptager krigen mod Iran og går efter landets øverste leder",
+   "sted": "Teheran",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA og Israel indledte natten til lørdag en ny bølge af store luftangreb på Iran. Dermed er krigen, der begyndte i februar sidste år, brudt ud igen efter måneder med relativ ro. Iran svarede med missiler mod Israel og flere arabiske lande."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Eksplosioner er meldt fra Teheran, Mashhad og en lang række andre byer. Irans atomenergiorganisation oplyser, at det underjordiske atomanlæg Fordo er ramt, men at der ikke er fare for stråling. USA's militær har kastet sin kraftigste ikke-nukleare bombe over en iransk ø i Hormuzstrædet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Saeed Jalili, rådgiver for den øverste leder og tidligere chefforhandler i atomsagen, er dræbt, oplyser iransk stats-tv. Iranske medier melder også om dræbte civile, blandt dem et barn på to år. I havnebyen Bandar Abbas blev fire dræbt, heriblandt en etårig pige, ifølge stats-tv."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om den øverste leder, Mojtaba Khamenei, er i live. Donald Trump siger til New York Times, at angrebet gjaldt et møde mellem Khamenei og chefen for Revolutionsgarden. Han sætter chancen for, at begge er dræbt, til »50-50, måske 70-30«. Iranske medier har ikke oplyst noget om Khameneis tilstand."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Trump begrunder angrebet med, at Iran igen søger atomvåben og truer skibsfarten. Hans regering har frigivet efterretninger, der antyder, at Iran var få uger fra at kunne bevæbne et missil med et kemisk stof. Store dele af papirerne er streget over. Iran afviser at udvikle både atomvåben og kemiske våben."
+    },
+    {
+     "maerke": null,
+     "tekst": "Israels premierminister, Gadi Eisenkot, har haft posten i under en måned. Han siger, at målet er at svække Irans militær på langt sigt. En israelsk embedsmand understreger, at angrebet ikke skal vælte styret."
+    },
+    {
+     "maerke": null,
+     "tekst": "Saudi-Arabien siger, at landet har skudt fem iranske missiler ned, og Jordan melder om syv. Kuwait og Emiraterne aktiverede også luftforsvaret. I Israel kom 59 mennesker lettere til skade på vej til beskyttelsesrum. Flere lande har lukket luftrummet helt eller delvist, og fly er aflyst eller omdirigeret."
+    },
+    {
+     "maerke": null,
+     "tekst": "Saudi-Arabiens kronprins og den britiske premierminister, Andy Burnham, opfordrede fredag Trump til at vælge forhandling. Trump siger nu, at han ikke længere er interesseret i at forhandle. USA er klar til flere dages angreb, oplyser to kilder til nyhedsbureauet AP."
+    },
+    {
+     "maerke": null,
+     "tekst": "Angrebet kommer, få dage før Demokraterne overtager flertallet i begge Kongressens kamre. Partiets ledere vil afslutte krigen som et af deres første mål. Kongressen kan dog ikke direkte forhindre Trump i at beordre nye angreb, skriver finske Yle."
+    }
+   ],
+   "faktaboks": {
+    "titel": "Det ved vi om Mojtaba Khamenei",
+    "punkter": [
+     "Han er 57 år og søn af Ali Khamenei, der blev dræbt på krigens første dag",
+     "Han overtog posten som øverste leder 8. marts 2026",
+     "Han har ikke vist sig offentligt siden og udtaler sig kun skriftligt",
+     "Han har det sidste ord om udenrigspolitik, sikkerhed og atomprogram"
+    ]
+   },
+   "citat": null,
+   "grafik": {
+    "type": "tidslinje",
+    "titel": "Roen holdt i måneder, før krigen brød ud igen",
+    "note": "Vigtige datoer i krigen mellem USA, Israel og Iran",
+    "kilder": "Al Jazeera, DW, AP",
+    "punkter": [
+     {
+      "etiket": "28. feb. 2026",
+      "tekst": "USA og Israel indleder krigen; Ali Khamenei dræbes",
+      "vaerdi": "USA og Israel indleder krigen; Ali Khamenei dræbes"
+     },
+     {
+      "etiket": "8. marts",
+      "tekst": "Sønnen Mojtaba Khamenei bliver øverste leder",
+      "vaerdi": "Sønnen Mojtaba Khamenei bliver øverste leder"
+     },
+     {
+      "etiket": "November",
+      "tekst": "Republikanerne taber midtvejsvalget i USA",
+      "vaerdi": "Republikanerne taber midtvejsvalget i USA"
+     },
+     {
+      "etiket": "22. dec.",
+      "tekst": "Trump og Israels premierminister mødes i Florida",
+      "vaerdi": "Trump og Israels premierminister mødes i Florida"
+     },
+     {
+      "etiket": "2. jan. 2027",
+      "tekst": "Nye angreb over det meste af Iran",
+      "vaerdi": "Nye angreb over det meste af Iran"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    },
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+    },
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264805?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Østersøen: Færge går på grund ved Gedser",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Scandlines-færgen »Berlin« gik nytårsdag på grund omkring 300 meter fra kysten, kort efter at den havde forladt Gedser. Skibet mistede ifølge tyske NDR motorkraften under en vending. De 250 passagerer måtte vente i timevis, før færgen selv kom fri og lagde til. Årsagen er ukendt, og ruten til Rostock blev foreløbig indstillet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NDR",
+     "land": "Tyskland",
+     "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/ostsee-faehre-laeuft-vor-gedser-auf-grund,ostsee-232.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Bangladesh: Seks dræbt i sammenstød",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Mindst seks mennesker er dræbt og 20 såret i sammenstød mellem sikkerhedsstyrker og tilhængere af den afsatte premierminister Sheikh Hasina, skriver lokale medier. Det skete fredag i hendes hjemegn, Gopalganj. Uroen har bredt sig, siden Hasina 28. december forsøgte at vende hjem. Hendes parti, Awami League, er forbudt, og større forsamlinger er nu også forbudt i distriktet."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Hindu",
+     "land": "Indien",
+     "url": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Uganda: Første olie ventes 22. januar",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Uganda begynder at udvinde olie til salg 22. januar efter flere udskydelser, lover energiministeren. Kingfisher-feltet, der drives af kinesiske CNOOC, starter med omkring 20.000 tønder om dagen. Når også TotalEnergies' felt er i fuld drift, ventes 230.000. Olien skal eksporteres gennem en 1.443 kilometer lang rørledning til Tanzania, som er næsten færdig."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AllAfrica",
+     "land": "Sydafrika",
+     "url": "https://allafrica.com/stories/202701010022.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T4",
+   "sektion": "kortnyt",
+   "omraade": null,
+   "overset": false,
+   "kicker": "",
+   "rubrik": "Taiwan: Vicepræsident på sjældent besøg i Østrig",
+   "sted": "",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Taiwans vicepræsident, Hsiao Bi-khim, har i denne uge besøgt Østrig sammen med udenrigsministeren, oplyser en taiwansk embedsmand. Så højtstående ledere rejser sjældent til Europa, fordi værtslandet risikerer en reaktion fra Kina, der anser Taiwan for sit område. Kinas udenrigsministerium har endnu ikke svaret på spørgsmål om besøget."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "The Japan Times",
+     "land": "Japan",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "norden",
+   "omraade": "norden",
+   "overset": false,
+   "kicker": "Litauen · EU",
+   "rubrik": "Litauen overtager EU-formandskabet med kampen om budgettet som største prøve",
+   "sted": "Vilnius",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Litauen overtog 1. januar formandskabet for EU's ministerråd fra Irland. Frem til 30. juni skal landet lede forhandlingerne mellem de 27 medlemslande. Det sker, mens krigen i Ukraine nærmer sig sit femte år, og EU skal blive enig om et nyt langtidsbudget."
+    },
+    {
+     "maerke": null,
+     "tekst": "Budgettet for 2028–2034 bliver den sværeste opgave, vurderer de medlemmer af Europa-Parlamentet, som den litauiske public service-kanal LRT har talt med. EU's ledere ventes at drøfte det på et ekstraordinært topmøde i januar. António Costa, formand for Det Europæiske Råd, leder forhandlingerne mellem landene. Litauen får især en rolle over for Parlamentet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Regeringen i Vilnius har valgt fem hovedområder. Øverst står sikkerhed og forsvar samt udvidelse af EU med særlig vægt på Ukraine, Moldova og Vestbalkan. Desuden gælder det konkurrenceevne, beskyttelse af demokratiet og de ydre grænser samt sundhed og befolkningsudvikling."
+    },
+    {
+     "maerke": null,
+     "tekst": "Irland giver omkring 50 lovpakker videre til forhandling med Parlamentet. Det er Litauens anden tur som formand. Under den første, i 2013, fik landet vedtaget omkring 140 retsakter på et halvt år."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Manfred Weber, leder af Parlamentets største gruppe, EPP, siger, at litauerne af erfaring ved, hvad det vil sige at bo ved siden af en aggressiv nabo. Det kan EU lære af, mener han. Den litauiske liberale Dainius Žalimas advarer samtidig sit eget land mod at ville for meget. Et formandskab skal mægle og ikke fremme egne mærkesager, siger han."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LRT",
+     "land": "Litauen",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3161137/results-not-declarations-lithuania-takes-on-six-month-eu-presidency"
+    },
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Finland · Sikkerhed",
+   "rubrik": "Stubb kalder Rusland Finlands største trussel nu og fremover",
+   "sted": "Helsinki",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Finlands præsident, Alexander Stubb, kaldte i sin nytårstale Rusland for landets største sikkerhedstrussel, både nu og i fremtiden. Han lovede samtidig fortsat støtte til Ukraine og et stærkt finsk forsvar."
+    },
+    {
+     "maerke": null,
+     "tekst": "For et år siden sagde Stubb, at freden i Ukraine var »tættere på end nogensinde«. Nu ser han ingen hurtig afslutning på krigen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Talen kommer efter en urolig jul. Den 23. december skød Finland et russisk missil ned i sit eget luftrum, hvilket intet Nato-land havde gjort før. Ledelsen i Helsinki har sagt, at intet tyder på, at det var affyret med vilje mod Finland."
+    },
+    {
+     "maerke": null,
+     "tekst": "Stubb genoptog sidste år kontakten til Vladimir Putin efter næsten fem års tavshed. Opkaldene nævnte han ikke i talen. Til svensk SVT har han erkendt, at det var en fejl ikke at orientere de allierede om det første. Finsk udenrigspolitik »hopper ikke rundt«, forsikrede han i talen."
+    },
+    {
+     "maerke": null,
+     "tekst": "I diplomati er det bedre at tale blødt og have skarpt i løbet end omvendt, sagde præsidenten."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264702?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Letland · Sundhed",
+   "rubrik": "Letland samler de svære operationer på færre sygehuse",
+   "sted": "Riga",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Letland indfører i år en ny opdeling af landets sygehuse. Fem niveauer bliver til tre, og de mest komplicerede indgreb samles på de store hospitaler. Alle sygehuse skal fortsat tage imod akutte patienter døgnet rundt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Samtidig får apotekerne nye opgaver. De må nu vaccinere mod influenza og flåtbåren hjernebetændelse, tage hurtigtest for smitsomme sygdomme og fjerne flåter. Hvor mange steder det bliver muligt, afhænger af apotekernes lokaler og personale."
+    },
+    {
+     "maerke": null,
+     "tekst": "Flere andre ændringer hænger sammen med sikkerheden i regionen. Nye etageboliger med mere end fem etager skal have et beskyttelsesrum. Det samme gælder nye skoler, hospitaler og andre offentlige bygninger på mindst 2.500 kvadratmeter. Letter, der bor i udlandet, kan fra i år også blive indkaldt til værnepligt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Mindstelønnen stiger fra 780 til 820 euro om måneden, svarende til godt 6.000 kroner. I Riga må pensionister fra Rusland og Belarus ikke længere køre gratis med bus og sporvogn."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "LSM",
+     "land": "Letland",
+     "url": "https://eng.lsm.lv/article/features/features/01.01.2027-what-will-change-in-latvia-in-2027.a678041/?utm_source=rss&utm_campaign=rss&utm_medium=links"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "norden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Estland og Letland · Trafik",
+   "rubrik": "Estland og Letland redder to busruter over grænsen",
+   "sted": "Valga",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Estland og Letland betaler i år selv for to busruter, der forbinder byer på hver side af grænsen. EU har indtil nu finansieret dem som et forsøg, men det sluttede 31. december efter 18 måneder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Ruterne går mellem tvillingebyerne Valga og Valka og langs kysten fra Pärnu til lettiske Salacgrīva. De får tilsammen 88.000 euro om året. Estland betaler første halvår og Letland det næste."
+    },
+    {
+     "maerke": null,
+     "tekst": "Beløbet er lille, men ruterne løser et praktisk problem. Rejsende fra det sydlige Estland kan nu skifte bus i lettiske Ainaži, når de skal til Riga. Før måtte de først køre den modsatte vej til Pärnu, siger Estlands regionalminister, Hendrik Terras."
+    },
+    {
+     "maerke": null,
+     "tekst": "På de første 14 måneder havde grænsestykket ved kysten mere end 13.400 passagerer. I Valga og Valka blev det til over 10.600 ture, blandt andet til sygehuset i Valga. I løbet af året skal landene aftale, hvordan busserne organiseres fra 2028."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": {
+    "viewbox": "0 0 300 220",
+    "beskrivelse": "Tegning af en bus ved en grænsepæl",
+    "billedtekst": "En bus på vej over grænsen.",
+    "svg": "<g class=\"flader\" transform=\"translate(4 3)\"><rect class=\"f-blaa\" x=\"40\" y=\"75\" width=\"185\" height=\"82\" rx=\"8\"/><rect class=\"f-hvid\" x=\"52\" y=\"87\" width=\"30\" height=\"28\"/><rect class=\"f-hvid\" x=\"90\" y=\"87\" width=\"30\" height=\"28\"/><rect class=\"f-hvid\" x=\"128\" y=\"87\" width=\"30\" height=\"28\"/><rect class=\"f-hvid\" x=\"190\" y=\"87\" width=\"33\" height=\"34\"/><circle class=\"f-moerk\" cx=\"78\" cy=\"160\" r=\"16\"/><circle class=\"f-moerk\" cx=\"188\" cy=\"160\" r=\"16\"/><rect class=\"f-okker\" x=\"258\" y=\"70\" width=\"12\" height=\"104\"/></g><g class=\"streg\" filter=\"x\"><path d=\"M48 75 H217 Q225 75 226 84 L228 150 Q228 157 220 157 H206 M170 157 H96 M60 157 H46 Q40 157 40 150 V84 Q40 75 48 75\"/><path d=\"M52 87 H82 V115 H52 Z M90 87 H120 V115 H90 Z M128 87 H158 V115 H128 Z M190 87 H224 L226 121 H190 Z\"/><path d=\"M166 87 H182 V155 H166 Z M174 87 V155\"/><circle cx=\"78\" cy=\"160\" r=\"16\"/><circle cx=\"188\" cy=\"160\" r=\"16\"/><circle cx=\"78\" cy=\"160\" r=\"6\"/><circle cx=\"188\" cy=\"160\" r=\"6\"/><path d=\"M40 130 H166 M182 130 H227\"/><path d=\"M258 70 H270 V176 H258 Z M258 92 H270 M258 114 H270 M258 136 H270\"/></g><path class=\"vand\" d=\"M14 178 Q60 174 110 178 T210 178 T288 177 M30 190 Q70 187 105 190 M150 192 Q190 188 235 192 M80 202 Q120 199 160 202\"/>"
+   },
+   "kildeliste": [
+    {
+     "medie": "ERR",
+     "land": "Estland",
+     "url": "https://news.err.ee/1610238277/estonia-and-latvia-extend-funding-for-2-cross-border-bus-routes"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "EU · Energi",
+   "rubrik": "EU lukker for flydende gas fra Rusland efter flere års afvikling",
+   "sted": "Bruxelles",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "EU forbød fra nytår al import af flydende naturgas fra Rusland. Forbuddet trådte i kraft ved midnat og fjerner Ruslands største marked for LNG, som er naturgas, der er kølet ned til væske, så den kan sejles."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Russisk gas udgjorde omkring 12 procent af EU's import af LNG i 2026. Kun USA leverede mere. Siden 2021 er den samlede import af fossile brændsler fra Rusland faldet fra 30 til 4 procent af Europas behov."
+    },
+    {
+     "maerke": null,
+     "tekst": "Salget til EU var omkring 11 milliarder euro værd i 2026, anslår organisationen Urgewald, der arbejder for sanktioner. I dagene op til forbuddet var der tegn på, at russiske gasskibe manglede nye købere, skriver Kyiv Independent."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "EU's energikommissær, danske Dan Jørgensen, siger, at Rusland alt for længe har brugt energi som våben og pressionsmiddel. Slovakiets premierminister, Robert Fico, kalder derimod loven forkert og understreger, at hans land ikke har godkendt den. Slovakiet og Ungarn har lagt sag an mod den."
+    },
+    {
+     "maerke": null,
+     "tekst": "Forbindelsen til russisk energi er ikke helt brudt. Gas gennem rørledninger må stadig komme ind i en del af 2027, og Ungarn og Slovakiet får fortsat olie gennem Druzjba-ledningen. EU-landene er politisk enige om at stoppe den sidste russiske olie inden årets udgang, men aftalen er ikke juridisk bindende."
+    },
+    {
+     "maerke": null,
+     "tekst": "Atomkraft er slet ikke omfattet. Ukraine vil have det russiske atomselskab Rosatom med i EU's næste sanktionspakke, som ventes i februar. Det kræver enighed blandt alle 27 lande."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": {
+    "type": "soejler",
+    "titel": "Ruslands andel af Europas fossile brændsler er næsten forsvundet",
+    "note": "Russisk import i procent af Europas behov for fossile brændsler",
+    "kilder": "AFP via The Local",
+    "punkter": [
+     {
+      "etiket": "2021",
+      "tekst": "30 %",
+      "vaerdi": "30 %"
+     },
+     {
+      "etiket": "* 2026",
+      "tekst": "4 %",
+      "vaerdi": "4 %"
+     }
+    ],
+    "svg": ""
+   },
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Kyiv Independent",
+     "land": "Ukraine",
+     "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+    },
+    {
+     "medie": "The Local",
+     "land": "Sverige",
+     "url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Ukraine · Krig",
+   "rubrik": "Luftalarmer lyder i Ukraine straks efter våbenhvilens udløb",
+   "sted": "Kyiv",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Våbenhvilen mellem Rusland og Ukraine over nytår udløb fredag aften kl. 22.01 dansk tid. Næsten samtidig lød der missilalarm i Kyiv og flere andre områder. Alarmen i hovedstaden blev afblæst efter få minutter."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "De to døgn gik uden store angreb med langtrækkende våben, oplyser både USA's militær i Europa og nyhedsbureauer. Ved fronten fortsatte kampene derimod."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Ukraine siger, at russiske angreb dræbte seks civile og sårede 15 under pausen, og at Rusland brød aftalen over 5.000 gange. Rusland beskylder Ukraine for 4.007 brud. I den russiske region Belgorod blev fem såret, ifølge guvernøren. Tallene er ikke efterprøvet af uafhængige."
+    },
+    {
+     "maerke": null,
+     "tekst": "Pausen var den anden af tre, som USA har forhandlet på plads. Den sidste er planlagt til den ortodokse jul omkring 6. og 7. januar. Da den første sluttede i julen, fulgte russiske missilangreb på Kyiv en time senere."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "France 24",
+     "land": "Frankrig",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    },
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Frankrig · Storm",
+   "rubrik": "Stormen Eric afbryder strømmen til 550.000 franske hjem",
+   "sted": "Paris",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Stormen Eric ramte Frankrig nytårsdag med kraftig vind, regn og sne. Fredag aften var 550.000 husstande uden strøm, oplyste premierminister Sébastien Lecornu. Mindst tre mennesker er kommet til skade, to af dem alvorligt."
+    },
+    {
+     "maerke": null,
+     "tekst": "Værst gik det ud over strømnettet i den nordlige, nordvestlige og østlige del af landet. I nord blev der målt vindstød på over 100 kilometer i timen. I sydvest gælder det højeste varsel for regn og oversvømmelse i Gironde og Landes frem til lørdag morgen."
+    },
+    {
+     "maerke": null,
+     "tekst": "Myndighederne i Gironde kalder mængden af regn, vind og vand fra havet uden fortilfælde. Omkring 40 veje blev oversvømmet eller spærret, og i Bordeaux åbnede byen et nødcenter for udsatte borgere."
+    },
+    {
+     "maerke": null,
+     "tekst": "Togselskabet SNCF indstillede trafikken i store dele af vest og nord. Bilister rådes til at blive hjemme til søndag. Eric bevæger sig mod øst, og også Tyskland og dele af Storbritannien har udsendt varsler."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "medie": "Tagesschau",
+     "land": "Tyskland",
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Holland og Tyskland · Nytår",
+   "rubrik": "Holland får færre fyrværkeriskader i første nytår med forbud",
+   "sted": "Amsterdam",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Hollandske sygehuse behandlede færre for fyrværkeriskader end sidste år, viser de første tal. Det var landets første nytår, hvor private ikke måtte fyre fyrværkeri af."
+    },
+    {
+     "maerke": null,
+     "tekst": "Øjenhospitalet i Rotterdam havde fredag morgen behandlet seks patienter mod 14 året før. En 40-årig mand døde, da en stor fyrværkeribombe eksploderede i Oldenzaal."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er for tidligt at sige, om forbuddet er årsagen til faldet, understreger formanden for landets akutlæger. Meget fyrværkeri blev sendt op trods forbuddet."
+    },
+    {
+     "maerke": null,
+     "tekst": "Politiet anholdt flere hundrede personer, flere end sidste år. Betjente og brandfolk blev angrebet med fyrværkeri i flere byer, og politiet brugte vandkanoner fire steder."
+    },
+    {
+     "maerke": null,
+     "tekst": "I Tyskland, hvor fyrværkeri stadig er tilladt, døde to mænd ifølge lokale medier. Mere end 1,5 millioner har skrevet under på et krav om et landsdækkende forbud. Fyrværkeribranchen afviser det og siger, at millioner fejrer nytår ansvarligt."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "DutchNews",
+     "land": "Holland",
+     "url": "https://www.dutchnews.nl/2027/01/one-dead-dozens-arrested-in-first-new-year-under-fireworks-ban/"
+    },
+    {
+     "medie": "NL Times",
+     "land": "Holland",
+     "url": "https://nltimes.nl/2027/01/01/dutch-hospitals-report-fewer-fireworks-injuries-new-years-celebrations"
+    },
+    {
+     "medie": "The Local",
+     "land": "Tyskland",
+     "url": "https://www.thelocal.de/20270101/germany-debates-ban-after-fireworks-kill-two-over-new-year"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "europa",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Storbritannien · Migration",
+   "rubrik": "Antallet af migranter over Den Engelske Kanal falder 38 procent",
+   "sted": "London",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "I alt 25.636 mennesker nåede til Storbritannien over Den Engelske Kanal i 2026, viser tal fra det britiske indenrigsministerium. Det er 38 procent færre end året før, hvor 41.472 kom, og det laveste antal siden 2020."
+    },
+    {
+     "maerke": null,
+     "tekst": "Bådene er til gengæld blevet mere fyldte. I gennemsnit var der 68 om bord, det højeste siden målingerne begyndte i 2018. Smuglerne mangler både og bruger derfor større gummibåde. De sejler også oftere ud fra andre steder end Calais og Dunkerque, hvor turen er kortest."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Premierminister Andy Burnham siger, at faldet skyldes regeringens politik. De Konservative mener, at højere bølger er forklaringen. Der var 141 dage med gunstigt vejr fra januar til november mod 151 året før."
+    },
+    {
+     "maerke": null,
+     "tekst": "Storbritannien indgik i april en treårig aftale med Frankrig til 662 millioner pund om patruljer på strandene. En ny fransk politienhed skal desuden gribe ind over for bådene langs kysten."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026"
+    }
+   ]
+  },
+  {
+   "niveau": "T2",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Cuba · USA",
+   "rubrik": "USA's efterretningschefer beskriver ikke Cuba som en umiddelbar trussel",
+   "sted": "Havana",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "USA's efterretningschefer beskriver ikke Cuba som en umiddelbar trussel i et brev, der blev offentliggjort fredag. Brevet handler om Cubas droner, som var præsident Donald Trumps begrundelse for at bombe et militært anlæg i Havana mandag."
+    },
+    {
+     "maerke": "bekraeftet",
+     "tekst": "Ifølge brevet har Cuba udviklet droner siden mindst 2023 og styrket sit forsvar fra begyndelsen af 2026. Cheferne nævner ingen konkrete planer om at angribe USA. De vurderer dog, at landet hurtigt kan udvide programmet og blive en trussel, hvis regeringen føler sig presset."
+    },
+    {
+     "maerke": null,
+     "tekst": "Cuba er stærkt afhængigt af teknologi fra Kina og muligvis Rusland, står der. Efterretningstjenesterne tilføjer, at deres viden om de cubanske droner er begrænset."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Trump har sagt, at anlægget byggede og opbevarede angrebsdroner, der var en »direkte trussel« mod USA. Cuba siger, at dronerne er små og kun til forsvar."
+    },
+    {
+     "maerke": null,
+     "tekst": "Fredag viste de cubanske myndigheder for første gang journalister rundt på det ramte anlæg. Chefen, Lázaro Hernández Gómez, fortalte, at der er bygget 20–30 flyvende droner og omkring 50 til brug på havet. To bygninger blev helt ødelagt og to delvist, og 16 bomber ramte området, oplyste han."
+    },
+    {
+     "maerke": "uvist",
+     "tekst": "Det er uklart, om der kommer flere angreb. USA flytter militært udstyr på plads til en mulig ny runde, skriver Wall Street Journal ud fra unavngivne embedsmænd. Flere af dem siger, at Trump ikke har besluttet sig og foretrækker en diplomatisk løsning. Cubas viceudenrigsminister siger til AP, at en seriøs dialog er mulig, hvis USA vil respektere Cuba."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "NPR",
+     "land": "USA",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+    },
+    {
+     "medie": "Polsat News",
+     "land": "Polen",
+     "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/amerykanski-wywiad-o-powiazaniach-kuby-wskazano-dwa-mocarstwa/"
+    },
+    {
+     "medie": "South China Morning Post",
+     "land": "Hongkong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones"
+    },
+    {
+     "medie": "Yle",
+     "land": "Finland",
+     "url": "https://yle.fi/a/74-20264801?origin=rss"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Libanon · FN",
+   "rubrik": "FN begynder tilbagetrækningen fra Libanon efter 48 år",
+   "sted": "Beirut",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "FN's fredsbevarende styrke i Libanon, UNIFIL, begyndte fredag at trække sig ud af landet. Mandatet udløb nytårsaften, og de omkring 7.500 udsendte skal være væk inden udgangen af 2027."
+    },
+    {
+     "maerke": null,
+     "tekst": "Styrken har siden 1978 stået mellem Israel og Libanon. I år må den stadig hjælpe den libanesiske hær med at rydde miner, rapportere til FN's Sikkerhedsråd og holde kontakten mellem de to landes militær. Det skal forhindre, at der pludselig opstår et tomrum."
+    },
+    {
+     "maerke": null,
+     "tekst": "Israel og USA ønskede styrken ud, mens Frankrig ville bevare en del af opgaverne. Libanons egen hær skal nu tage et større ansvar. EU har godkendt en mission, der skal træne og rådgive den, men ingen ny styrke afløser UNIFIL direkte."
+    },
+    {
+     "maerke": null,
+     "tekst": "Tilbagetrækningen sker i en urolig tid. Trods en aftale om våbenhvile angreb Israel igen fredag flere byer i det sydlige Libanon, ifølge libanesiske medier."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "Al Jazeera",
+     "land": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+    },
+    {
+     "medie": "DW",
+     "land": "Tyskland",
+     "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": false,
+   "kicker": "Gaza · Konflikt",
+   "rubrik": "Israelske angreb dræber 20 i Gaza på årets første dag",
+   "sted": "Gaza by",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Israelske luftangreb og artilleri dræbte fredag 20 palæstinensere i Gaza, oplyser medicinske kilder. Syv medlemmer af samme familie, blandt dem to børn, mistede livet, da deres hjem i Gaza by blev ramt minutter efter midnat, siger slægtninge og vidner til BBC."
+    },
+    {
+     "maerke": "paastand",
+     "tekst": "Israels militær siger, at det gik efter mere end fem »terrorister«. Fem af de dræbte mænd var medlemmer af Hamas' væbnede gren, ifølge militæret. En af dem skal have været snigskytte under angrebet på Israel 7. oktober 2023."
+    },
+    {
+     "maerke": null,
+     "tekst": "Hamas beskylder Israel for at bruge våbenhvilen som dække for nye angreb på civile."
+    },
+    {
+     "maerke": null,
+     "tekst": "Der har været angreb næsten dagligt, siden Gadi Eisenkot blev Israels premierminister i december. Han har lovet at afslutte Hamas' styre i Gaza. Dusinvis af palæstinensere er dræbt i perioden, heriblandt mindst otte børn og fire kvinder, ifølge palæstinensiske sundhedsmyndigheder."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "BBC",
+     "land": "Storbritannien",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+    }
+   ]
+  },
+  {
+   "niveau": "T3",
+   "sektion": "verden",
+   "omraade": null,
+   "overset": true,
+   "kicker": "Kina · Kunstig intelligens",
+   "rubrik": "Kina vil kunne lukke farlig kunstig intelligens ned",
+   "sted": "Beijing",
+   "afsnit": [
+    {
+     "maerke": null,
+     "tekst": "Kina offentliggjorde fredag et udkast til en ny, samlet lov om kunstig intelligens. Den skal gøre selskaberne ansvarlige for at holde deres systemer under kontrol og giver mulighed for bøder."
+    },
+    {
+     "maerke": null,
+     "tekst": "Loven nævner »ekstreme risici«. Det gælder blandt andet systemer, der slipper fri af menneskers kontrol eller manipulerer mennesker. Kravene omfatter også udenlandske selskaber, der tilbyder tjenester i Kina."
+    },
+    {
+     "maerke": null,
+     "tekst": "Systemer med en bærende rolle på tværs af samfundet skal styres af centralregeringen. I yderste fald kan staten beordre kunstig intelligens lukket ned eller ødelagt, vurderer Kyle Chan, der forsker i kinesisk teknologi ved tænketanken Brookings i USA."
+    },
+    {
+     "maerke": null,
+     "tekst": "Samtidig lover staten at støtte udviklingen af nye modeller. Kina og USA konkurrerer tæt om at føre på området."
+    },
+    {
+     "maerke": null,
+     "tekst": "Udkastet er sendt i offentlig høring. Det skal behandles flere gange i Folkekongressens faste udvalg og ventes at blive ændret undervejs, før det bliver til lov."
+    }
+   ],
+   "faktaboks": null,
+   "citat": null,
+   "grafik": null,
+   "tegning": null,
+   "kildeliste": [
+    {
+     "medie": "AP via PBS",
+     "land": "USA",
+     "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law"
+    }
+   ]
+  }
+ ]
+}
